@@ -1,0 +1,7 @@
+@ Generated; do not edit.
+.equ IMAGE_VIEW_WIDTH,  800
+.equ IMAGE_VIEW_HEIGHT, 480
+.equ IMAGE_WIDTH,  800
+.equ IMAGE_HEIGHT, 293
+.equ IMAGE_BPP,    1
+.equ IMAGE_PALETTE_BYTES, 512

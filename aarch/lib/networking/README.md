@@ -1,0 +1,36 @@
+# IPv4 helpers
+
+[local.s](local.s) ports the [x86 loopback routines](../../../x86_64/lib/networking/README.md).
+No DNS or remote address selection is involved. Callers must bound
+blocking operations. The helpers use AAPCS64 volatile state.
+
+| Entry | Input | Result in x0 |
+|---|---|---|
+| local_address | x0 terminated decimal port, x1 writable 16-byte sockaddr_in | Zero or −EINVAL with destination unchanged |
+| local_connect | x0 terminated decimal port | Owned TCP descriptor or negative errno |
+| send_request | x0 connected descriptor, x1 bytes, x2 length | Zero or negative errno, possibly after partial transfer |
+
+Use at most five digits and ports 1024 through 65535 on 127.0.0.1.
+The send loop handles short writes and EINTR and suppresses SIGPIPE.
+
+Run `make -j4 test-all` to build local.a and local.so, inspect the
+shared library and run the archive probe under QEMU. Both modes
+passed eleven guarded address cases and a 2,048-byte synthetic
+transfer including a zero-length call and EPIPE after write shutdown.
+
+## IPv4 text and byte order
+
+[ipv4.s](ipv4.s) follows [the x86 implementation](../../../x86_64/lib/networking/README.md).
+ipv4_parse and IP2Hex take a terminated ASCII string in x0. Supply
+four decimal groups of one to three digits in 0 through 255. The
+parser scans through NUL or 16 bytes, leaving input unchanged. The
+first octet is most significant in the zero-extended x0 result.
+Malformed input returns signed −1, distinct from 0xffffffff.
+
+ipv4_reverse, htond and ntohd reverse w0 using two low-half byte
+swaps around a halfword rotation. These entries use x1 as scratch.
+The parser may change x1–x7 and NZCV. No sockets are involved.
+
+The same Makefile builds ipv4.a and ipv4.so. Both QEMU archive
+probes passed 1,054 cases including all octets at each position,
+malformed groups, both address extremes and inverse reversal.

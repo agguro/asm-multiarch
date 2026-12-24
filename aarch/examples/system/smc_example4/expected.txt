@@ -1,0 +1,2 @@
+mprotect output value 0.
+copied code executed!

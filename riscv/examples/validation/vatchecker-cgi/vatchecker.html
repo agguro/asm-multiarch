@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>Local VAT fixture</title>
+<h1>Local VAT fixture</h1>
+<p>Use synthetic data only. This demonstration requires a local CGI wrapper.</p>
+<form action="/bin/vatchecker" method="post">
+<label>Fixture country <select name="countrycode"><option>XX</option></select></label>
+<label>Number <input name="number" value="0000000001" pattern="[0-9]{10}" required></label>
+<button>Send</button>
+</form>
+<pre id="result"></pre>
+<script>
+document.querySelector("form").addEventListener("submit", async event => {
+  event.preventDefault()
+  const form = event.target
+  const result = document.getElementById("result")
+  try {
+    const reply = await fetch(form.action, {
+      method: "POST",
+      body: new URLSearchParams(new FormData(form)),
+      mode: "same-origin",
+      credentials: "omit"
+    })
+    result.textContent = JSON.stringify(await reply.json(), null, 2)
+  } catch {
+    result.textContent = "Fixture unavailable or invalid JSON."
+  }
+})
+</script>
+</html>

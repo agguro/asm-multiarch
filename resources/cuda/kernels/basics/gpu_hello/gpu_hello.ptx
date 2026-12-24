@@ -1,0 +1,41 @@
+/*
+ * gpu_hello.ptx
+ *
+ * This kernel retrieves the unique Thread ID (TID) from the GPU hardware 
+ * and writes it to a specific location in global memory based on that ID.
+ */
+
+.version 6.5
+.target sm_61
+.address_size 64
+
+.visible .entry gpu_hello(
+    .param .u64 result_ptr   // Pointer to the start of the output buffer in global memory
+) {
+    .reg .u64 %base;         // Register to hold the base memory address
+    .reg .u32 %t;            // Register for the 32-bit Thread ID
+    .reg .u64 %off;          // Register for the 64-bit byte offset
+    .reg .u64 %dest;         // Register for the final calculated destination address
+
+    // 1. Load the actual GPU memory address from the parameter buffer into %base
+    ld.param.u64 %base, [result_ptr];
+    
+    // 2. Query the special register %tid.x to get the current thread's index
+    // In a 1D block, this uniquely identifies the thread within the block
+    mov.u32 %t, %tid.x;
+    
+    // 3. Calculate the memory offset
+    // Since we store a .u32 (4 bytes), we multiply the thread index by 4.
+    // mul.wide.u32 promotes the 32-bit result to 64-bit for safe pointer arithmetic.
+    mul.wide.u32 %off, %t, 4;
+
+    // 4. Compute final destination: base_address + (thread_id * 4)
+    add.u64 %dest, %base, %off;
+
+    // 5. Store the thread ID into global memory
+    // Each thread writes its own ID to its unique slot in the buffer
+    st.global.u32 [%dest], %t;
+
+    // 6. Return control to the host orchestrator
+    ret;
+}

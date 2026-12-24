@@ -1,0 +1,41 @@
+/*
+ * gpu_pointertest.ptx
+ *
+ * This kernel takes three memory addresses and stores those actual 
+ * addresses into the memory pointed to by the third parameter.
+ * Useful for debugging pointer passing between Host and Device.
+ */
+
+.version 7.8
+.target sm_61
+.address_size 64
+
+.visible .entry gpu_pointertest(
+    .param .u64 a,    // First source pointer
+    .param .u64 b,    // Second source pointer
+    .param .u64 c,    // Destination pointer (where we store the addresses)
+    .param .u64 n     // Unused size parameter
+) {
+    .reg .u64 %ptr_a, %ptr_b, %ptr_c;
+
+    // 1. Load the actual 64-bit memory addresses (pointers) 
+    // from the parameter state space into registers.
+    ld.param.u64 %ptr_a, [a];
+    ld.param.u64 %ptr_b, [b];
+    ld.param.u64 %ptr_c, [c];
+
+    // 2. Store the captured addresses into the destination buffer 'c'
+    // We treat 'c' as an array of 64-bit pointers.
+    
+    // Store pointer 'a' at offset 0
+    st.global.u64 [%ptr_c], %ptr_a;
+
+    // Store pointer 'b' at offset 8 bytes (size of a 64-bit pointer)
+    st.global.u64 [%ptr_c+8], %ptr_b;
+
+    // Store pointer 'c' itself at offset 16 bytes
+    st.global.u64 [%ptr_c+16], %ptr_c;
+    
+    // 3. Exit kernel
+    ret;
+}

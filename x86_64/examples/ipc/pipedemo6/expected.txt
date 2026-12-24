@@ -1,0 +1,9 @@
+
+One of the fundamental features that makes Linux and other Unices useful is the 'pipe'.
+Pipes allow separate processes to communicate without having been designed explicitly to work together.
+This allows tools quite narrow in their function to be combined in complex ways.
+In this example the child process reads this message and writes it into the write end of the first pipe, one by one.
+The parent process will read the bytes from the read end of the first pipe and writes it to STDOUT, one by one.
+When all bytes are read the parent informs the child that it can terminate by writing into the second pipe.
+
+--- end of data ---

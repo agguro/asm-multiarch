@@ -1,0 +1,36 @@
+/*
+ * gpu_write.ptx
+ *
+ * Minimal "Sanity Check" kernel.
+ * It writes a constant floating-point value (42.0) to the first 
+ * element of the provided destination buffer.
+ */
+
+.version 6.5
+.target sm_61
+.address_size 64
+
+.visible .entry gpu_write(
+    .param .u64 a,    // Unused source pointer
+    .param .u64 b,    // Unused source pointer
+    .param .u64 c,    // Destination pointer (output buffer)
+    .param .u32 n     // Unused size parameter
+) {
+    .reg .u64 %base_ptr;
+    .reg .f32 %test_val;
+
+    // 1. Load the destination base address from the parameter buffer
+    // Even for a single write, we treat the pointer as a 64-bit address.
+    ld.param.u64 %base_ptr, [c];
+
+    // 2. Prepare the constant value 42.0
+    // Using a float (f32) to match standard buffer types.
+    mov.f32 %test_val, 42.0;
+
+    // 3. Perform a single store to global memory
+    // This writes the value 42.0 to the memory address stored in %base_ptr.
+    st.global.f32 [%base_ptr], %test_val;
+
+    // 4. Return control to the host
+    ret;
+}

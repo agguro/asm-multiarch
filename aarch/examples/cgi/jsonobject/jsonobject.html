@@ -1,0 +1,17 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Get a JSON object</title>
+<h1>Get a JSON object</h1>
+<button type="button">Request data</button>
+<pre></pre>
+<script>
+document.querySelector("button").onclick = async () => {
+    const response = await fetch("/bin/jsonobject", {method: "POST"})
+    const text = await response.text()
+    const result = JSON.parse(text)
+    const field = "avalue" in result ? "avalue" : "value"
+    document.querySelector("pre").textContent = [
+        text, result.name, result.website, result.email, field + " = " + result[field]
+    ].join("\n")
+}
+</script>

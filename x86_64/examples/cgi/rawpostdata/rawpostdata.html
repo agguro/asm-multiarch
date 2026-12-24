@@ -1,0 +1,9 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Raw POST data</title>
+<h1>Raw POST data</h1>
+<p>Choose a synthetic sample. The entire multipart body must fit in 5120 bytes.</p>
+<form action="/bin/rawpostdata" method="post" enctype="multipart/form-data">
+  <input type="file" name="file" required>
+  <button type="submit" name="action" value="Upload File">Show bytes</button>
+</form>

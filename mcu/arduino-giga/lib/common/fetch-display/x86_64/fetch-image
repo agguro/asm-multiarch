@@ -1,0 +1,58 @@
+#!/usr/bin/env bash
+# SPDX-License-Identifier: Apache-2.0
+# ImageMagick is used only for image decoding/encoding, size and rotation.
+set -euo pipefail
+
+usage() {
+    echo 'Usage: fetch-image upload PORT IMAGE [auto|0|90|180|270]'
+    echo '       fetch-image download PORT OUTPUT.png'
+    exit 2
+}
+
+[[ $# -ge 3 && $# -le 4 ]] || usage
+operation=$1 port=$2 image=$3 rotation=${4:-auto}
+bin="$(dirname "$(realpath "$0")")/build/fetch-display"
+[[ -x $bin ]] || { echo "Run make first." >&2; exit 2; }
+if command -v magick >/dev/null; then
+    convert=(magick)
+elif command -v convert >/dev/null; then
+    convert=(convert)
+else
+    echo "Install ImageMagick for image files." >&2
+    exit 2
+fi
+[[ $operation == upload || $operation == download ]] || usage
+[[ $operation != download || $# == 3 ]] || usage
+case "$rotation" in auto|0|90|180|270) ;; *) usage ;; esac
+temp=$(mktemp -d)
+trap 'rm -rf -- "$temp"' EXIT
+descriptor=$("$bin" info "$port")
+read -r width height pitch format <<< "$descriptor"
+[[ $format == RGB565 && $width =~ ^[0-9]+$ && $height =~ ^[0-9]+$ ]] || exit 2
+
+if [[ $operation == download ]]; then
+    "$bin" get "$port" "$temp/frame.rgb565" 0 0 "$width" "$height"
+    "$bin" unpack "$temp/frame.rgb565" "$temp/frame.rgb"
+    "${convert[@]}" -size "${width}x${height}" -depth 8 "rgb:$temp/frame.rgb" "$image"
+    exit
+fi
+[[ -f $image ]] || { echo "Input image not found." >&2; exit 2; }
+# Decode a single image into a temporary MIFF; auto-orient before measuring.
+"${convert[@]}" "$image[0]" -auto-orient "$temp/source.miff"
+read -r iw ih <<< "$("${convert[@]}" "$temp/source.miff" -format '%w %h' info:)"
+if [[ $rotation == auto ]]; then
+    rotation=0
+    if (( width == 480 && height == 800 && iw > ih )); then
+        rotation=90
+    fi
+fi
+visual_width=$width visual_height=$height
+if [[ $rotation == 90 || $rotation == 270 ]]; then
+    visual_width=$height visual_height=$width
+fi
+"${convert[@]}" "$temp/source.miff" -colorspace sRGB -resize "${visual_width}x${visual_height}" \
+    -background black -alpha remove -alpha off -gravity center \
+    -extent "${visual_width}x${visual_height}" -rotate "$rotation" \
+    -depth 8 "rgb:$temp/frame.rgb"
+"$bin" pack "$temp/frame.rgb" "$temp/frame.rgb565"
+"$bin" put "$port" "$temp/frame.rgb565" 0 0 "$width" "$height"

@@ -1,0 +1,42 @@
+.version 6.5
+.target sm_61
+.address_size 64
+
+// Kernel to capture GPU clock cycles for performance monitoring
+.visible .entry gpu_clock(
+    .param .u64 a,    // Unused parameter a
+    .param .u64 b,    // Unused parameter b
+    .param .u64 c,    // Pointer to destination memory (output)
+    .param .u32 n     // Unused size parameter
+) {
+    .reg .u32 %t1, %t2;     // 32-bit registers for clock cycles
+    .reg .u64 %rd1;         // 64-bit register for the memory address
+    .reg .f32 %f1, %f2;     // 32-bit float registers for conversion
+
+    // 1. Capture the start clock cycle of the GPU
+    // %clock is a special register that increments every cycle
+    mov.u32 %t1, %clock;
+
+    // 2. Load the destination memory address 'c' from parameters into %rd1
+    ld.param.u64 %rd1, [c];
+
+    // 3. Capture the end clock cycle
+    // Note: In real scenarios, you would place work between t1 and t2
+    mov.u32 %t2, %clock;
+
+    // 4. Convert unsigned 32-bit integers to floating point
+    // This allows for easier manipulation or printing in the host orchestrator
+    // .rn indicates rounding to nearest even
+    cvt.rn.f32.u32 %f1, %t1;
+    cvt.rn.f32.u32 %f2, %t2;
+
+    // 5. Store the results to global memory at the address in %rd1
+    // First clock value at base address
+    st.global.f32 [%rd1], %f1;
+    
+    // Second clock value at base address + 4 bytes (offset for next float)
+    st.global.f32 [%rd1+4], %f2;
+
+    // 6. Terminate the kernel thread
+    ret;
+}

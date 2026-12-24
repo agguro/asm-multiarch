@@ -1,0 +1,95 @@
+# Source: nasm-archive/examples/conversion-routines/qwordbin2hexascii.asm
+# description: branch free conversion of qword in rax to ascii in rdx:rax
+.intel_syntax noprefix
+.code64
+.global qwordbin2hexascii
+
+.section .text
+__base.text:
+qwordbin2hexascii:
+    push rcx
+    push r8
+    push r9
+    push r10
+    push r11
+    push r12
+    push r13
+    push r14
+    push r15
+    movq r10,xmm0
+    movhlps xmm0,xmm0
+    movq r11,xmm0
+    movq r12,xmm1
+    movhlps xmm1,xmm1
+    movq r13,xmm1
+    movq r14,xmm2
+    movhlps xmm2,xmm2
+    movq r15,xmm2
+    mov rax,rdi
+    mov edx,eax
+    shr rax,32
+    mov r8,rax
+    mov r9,rdx
+    shl r8,16
+    shl r9,16
+    or rax,r8
+    or rdx,r9
+    mov rcx,0x0000FFFF0000FFFF
+    and rax,rcx
+    and rdx,rcx
+    mov r8,rax
+    mov r9,rdx
+    shl r8,8
+    shl r9,8
+    or rax,r8
+    or rdx,r9
+    mov rcx,0x00FF00FF00FF00FF
+    and rax,rcx
+    and rdx,rcx
+    mov r8,rax
+    mov r9,rdx
+    shl r8,4
+    shl r9,4
+    or rax,r8
+    or rdx,r9
+    mov rcx,0x0F0F0F0F0F0F0F0F
+    and rax,rcx
+    and rdx,rcx
+    movq xmm0,rdx
+    pinsrq xmm0,rax,0x01
+    shl rcx,4
+    movq xmm1,rcx
+    pinsrq xmm1,rcx,0x01
+    mov rax,0x0606060606060606
+    movq xmm2,rax
+    pinsrq xmm2,rax,0x01
+    paddb xmm0,xmm2
+    pand xmm1,xmm0
+    psubb xmm0,xmm2
+    psrlw xmm1,1
+    psubb xmm0,xmm1
+    psrlw xmm1,3
+    psubb xmm0,xmm1
+    psrlw xmm2,1
+    paddb xmm1,xmm2
+    psllw xmm1,4
+    paddb xmm0,xmm1
+    movq rax,xmm0
+    movhlps xmm0,xmm0
+    movq rdx,xmm0
+    movq xmm0,r10
+    pinsrq xmm0,r11,0x01
+    movq xmm1,r12
+    pinsrq xmm1,r13,0x01
+    movq xmm2,r14
+    pinsrq xmm2,r15,0x01
+    pop r15
+    pop r14
+    pop r13
+    pop r12
+    pop r11
+    pop r10
+    pop r9
+    pop r8
+    pop rcx
+    ret

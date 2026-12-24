@@ -1,0 +1,22 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>POST and receive a JSON object</title>
+<h1>POST and receive a JSON object</h1>
+<form action="/bin/parsejsonobject" method="post">
+  <label>Sample name <input name="name" value="Example One"></label>
+  <label>Sample age <input name="age" value="42"></label>
+  <button>Get the object</button>
+</form>
+<pre></pre>
+<script>
+document.querySelector("form").onsubmit = async event => {
+    event.preventDefault()
+    const form = event.target
+    const response = await fetch(form.action, {
+        method: "POST", body: new URLSearchParams(new FormData(form))
+    })
+    const text = await response.text()
+    const result = JSON.parse(text)
+    document.querySelector("pre").textContent = [text, result.name, result.age].join("\n")
+}
+</script>

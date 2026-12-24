@@ -1,0 +1,24 @@
+cat << 'EOF' > .gitignore
+# Build artefacts & compiled binaries
+bin/
+build/
+
+# Python & Virtual Environments
+test/venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Test outputs & temporary data
+test/output.csv
+output.csv
+test/data/
+data/
+
+# IDE & Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+EOF

@@ -1,0 +1,148 @@
+# ==============================================================================
+# LOW-LEVEL FRAMEWORK: TEMPLATE_LEAF (Bare-Metal Assembler & Linker Blueprint)
+# ==============================================================================
+
+# 1. VARIABLES: Dynamic position identification
+CURRENT_DIR  := $(patsubst %/,%,$(dir $(abspath $(lastword $(MAKEFILE_LIST)))))
+ROOT         := $(shell echo "$(CURRENT_DIR)" | sed -E 's/\/(src|source)\/.*/\//')
+NAME         := $(notdir $(CURRENT_DIR))
+CATEGORY     := $(shell echo "$(CURRENT_DIR)" | sed -E 's/.*\/src\/(source\/)?([^\/]+)\/.*/\2/')
+
+ARCHITECTURE := sm_61
+MODE         ?= debug
+
+# 2. SYSTEM PATHS (Overruled indien aangeroepen vanuit verzamelrepo met PARENTROOT)
+ifdef PARENTROOT
+	# Bouw via de verzamelrepo: dump alles gecentraliseerd
+	BIN_DIR      := $(PARENTROOT)bin/$(MODE)/$(CATEGORY)/$(NAME)
+	BUILD_DIR    := $(PARENTROOT)build/$(MODE)/$(CATEGORY)/$(NAME)
+else
+	# Standalone build: isoleer alles binnen de eigen submodule-map
+	BIN_DIR      := $(ROOT)bin/$(MODE)/$(CATEGORY)/$(NAME)
+	BUILD_DIR    := $(ROOT)build/$(MODE)/$(CATEGORY)/$(NAME)
+endif
+
+INC_DIR      := $(ROOT)src/include
+LIB_DIR      := $(ROOT)src/lib
+INSTALL_DIR  := $(HOME)/agguro/bin/cuda/$(CATEGORY)/$(NAME)
+
+# 3. FILENAMES & TARGETS
+SRC_HOST     := $(NAME).s
+SRC_PTX      := $(NAME).ptx
+CUBIN        := $(BUILD_DIR)/$(NAME).cubin
+SASS         := $(BUILD_DIR)/$(NAME).sass
+OBJ          := $(BUILD_DIR)/$(NAME).o
+LST          := $(BUILD_DIR)/$(NAME).lst
+TARGET       := $(BIN_DIR)/$(NAME)
+
+# --- DYNAMISCHE CONFIGURATIE VIA MAKEFILELISTS.MK ---
+-include MakefileLists.mk
+
+# Strip eventuele handmatige paden van de input om misbruik te voorkomen, en dwing de dynamische LIB_DIR af
+LIB_SOURCES_BARE := $(notdir $(LIB_SOURCES))
+LIB_SOURCES_FULL := $(addprefix $(LIB_DIR)/,$(LIB_SOURCES_BARE))
+
+# Vertaal de library sources naar unieke objectbestanden in de BUILD_DIR
+EXTRA_OBJS   := $(patsubst $(LIB_DIR)/%.s,$(BUILD_DIR)/lib_%.o,$(LIB_SOURCES_FULL))
+ALL_OBJS     := $(OBJ) $(EXTRA_OBJS)
+# --------------------------------------------------------------------
+
+# 4. TOOLCHAIN & FLAGS
+AS           := as
+LD           := ld
+PTXAS        := ptxas
+NVDISASM     := nvdisasm
+
+ASFLAGS      := --64 -msyntax=att -mmnemonic=att -I$(BUILD_DIR) -I$(INC_DIR) -I$(LIB_DIR)
+LDFLAGS      := -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -L/usr/local/cuda/lib64 -L/usr/lib/x86_64-linux-gnu -lcuda -lc
+PTXASFLAGS   := -v -arch=$(ARCHITECTURE)
+NVFLAGS      :=
+
+# 5. MODE CONFIGURATION
+ifeq ($(MODE),debug)
+	ASFLAGS    += -g
+	LDFLAGS    += -g
+	PTXASFLAGS += -lineinfo
+	NVFLAGS    += -g
+	MSG        := "Build Mode: DEBUG (Isolated in bin/debug/$(CATEGORY)/)"
+	PIPELINE_SASS := $(SASS)
+else
+	LDFLAGS    += -s
+	PTXASFLAGS += -O3
+	MSG        := "Build Mode: RELEASE (Isolated in bin/release/$(CATEGORY)/)"
+	PIPELINE_SASS :=
+endif
+
+all: build_pipeline
+
+debug:
+	@$(MAKE) MODE=debug build_pipeline
+
+release:
+	@$(MAKE) MODE=release build_pipeline
+
+test: build_pipeline
+	@echo "=============================================================================="
+	@echo "Running $(MODE) test for $(CATEGORY)/$(NAME)..."
+	@echo "=============================================================================="
+	@$(TARGET)
+
+install:
+	@$(MAKE) MODE=release build_pipeline
+	@echo "=============================================================================="
+	@echo " Installing $(NAME) (RELEASE) to system target..."
+	@echo " Target: $(INSTALL_DIR)/$(NAME)"
+	@echo "=============================================================================="
+	@mkdir -p $(INSTALL_DIR)
+	@cp $(TARGET) $(INSTALL_DIR)/$(NAME)
+	@echo "--> Installation completed successfully!"
+
+build_pipeline: info directories $(CUBIN) $(PIPELINE_SASS) $(TARGET)
+
+# 6. COMPILATION RULES
+info:
+	@echo "=============================================================================="
+	@echo $(MSG)
+	@echo "Category:     $(CATEGORY)"
+	@echo "Architecture: $(ARCHITECTURE)"
+	@echo "Host Source:  $(SRC_HOST)"
+	@if [ -n "$(LIB_SOURCES_BARE)" ]; then echo "Lib Sources:  $(LIB_SOURCES_BARE) (resolved via $(LIB_DIR)/)"; fi
+	@echo "GPU Source:   $(SRC_PTX) -> $(CUBIN)"
+	@if [ "$(MODE)" = "debug" ]; then echo "SASS Dump:    $(SASS)"; fi
+	@echo "Target:       $(TARGET)"
+	@echo "=============================================================================="
+
+directories:
+	@mkdir -p $(BIN_DIR)
+	@mkdir -p $(BUILD_DIR)
+
+$(CUBIN): $(SRC_PTX)
+	$(PTXAS) $(PTXASFLAGS) $(SRC_PTX) -o $(CUBIN)
+	@echo "--> GPU Kernel assembled successfully via ptxas to $(CUBIN)"
+
+$(SASS): $(CUBIN)
+	$(NVDISASM) $(NVFLAGS) $(CUBIN) > $(SASS)
+	@echo "--> SASS source disassembled successfully to $(SASS)"
+
+# Regel voor het hoofdprogramma van het project
+$(OBJ): $(SRC_HOST) $(CUBIN)
+	$(AS) $(ASFLAGS) -c $(SRC_HOST) -o $(OBJ) -a=$(LST)
+
+# Dynamische regel om de snippets op te pikken uit de berekende LIB_DIR
+$(BUILD_DIR)/lib_%.o: $(LIB_DIR)/%.s
+	@mkdir -p $(BUILD_DIR)
+	$(AS) $(ASFLAGS) -c $< -o $@
+
+# De linker pakt nu ALL_OBJS
+$(TARGET): $(ALL_OBJS)
+	$(LD) $(LDFLAGS) $(ALL_OBJS) -o $(TARGET)
+	@echo "--> Host Binary linked successfully!"
+	@echo "--> Build completed successfully!"
+
+# 7. CLEANUP
+.PHONY: all debug release test build_pipeline info directories clean install
+
+clean:
+	@echo "Cleaning up all build modes for $(CATEGORY)/$(NAME)..."
+	rm -rf $(BUILD_DIR)
+	rm -rf $(BIN_DIR)

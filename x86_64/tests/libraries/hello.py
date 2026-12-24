@@ -1,0 +1,19 @@
+"""Run the archive client from a fresh directory, optionally under Callgrind."""
+from pathlib import Path
+import subprocess
+import sys
+import tempfile
+
+binary = Path(sys.argv[1]).resolve()
+with tempfile.TemporaryDirectory() as work:
+    command = [binary]
+    if "--callgrind" in sys.argv:
+        command = ["valgrind", "--quiet", "--tool=callgrind", "--dump-instr=yes",
+                   "--collect-jumps=yes", "--callgrind-out-file=profile", binary]
+    run = subprocess.run(command, cwd=work, capture_output=True, timeout=10)
+    assert run.returncode == 0 and run.stdout == b"Hello world!\n" and not run.stderr, run
+    if "--callgrind" in sys.argv:
+        assert "events: Ir" in (Path(work) / "profile").read_text()
+    with open("/dev/full", "wb") as full:
+        run = subprocess.run([binary], cwd=work, stdout=full, stderr=subprocess.PIPE, timeout=1)
+        assert run.returncode == 1 and not run.stderr

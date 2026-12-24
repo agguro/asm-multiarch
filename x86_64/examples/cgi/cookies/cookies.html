@@ -1,0 +1,13 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Set Cookies Demo</title>
+<h1>Set Cookies</h1>
+<p>Use only with a disposable local browser profile.</p>
+<button type="button">Set Cookies</button>
+<output></output>
+<script>
+document.querySelector("button").onclick = async () => {
+    const response = await fetch("/bin/cookies")
+    document.querySelector("output").textContent = (await response.text()).replace(/<\/?pre>/g, "")
+}
+</script>

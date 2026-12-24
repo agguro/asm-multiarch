@@ -1,0 +1,1381 @@
+input	baseline_group	destination	status
+nasm-review/projects/Bubblesort/bubblesort.s	algorithms/bubblesort	examples/algorithms/bubblesort	COMPLETE
+nasm-archive/projects/Bubblesort/bubblesort.asm	algorithms/bubblesort	examples/algorithms/bubblesort	COMPLETE
+nasm-review/projects/Bubblesort/optimizingstep0.s	algorithms/bubblesort	examples/algorithms/bubblesort	COMPLETE
+nasm-archive/projects/Bubblesort/optimizingstep0.asm	algorithms/bubblesort	examples/algorithms/bubblesort	COMPLETE
+nasm-review/projects/Bubblesort/optimizingstep1.s	algorithms/bubblesort	examples/algorithms/bubblesort	COMPLETE
+nasm-archive/projects/Bubblesort/optimizingstep1.asm	algorithms/bubblesort	examples/algorithms/bubblesort	COMPLETE
+nasm-review/projects/Bubblesort/optimizingstep2.s	algorithms/bubblesort	examples/algorithms/bubblesort	COMPLETE
+nasm-archive/projects/Bubblesort/optimizingstep2.asm	algorithms/bubblesort	examples/algorithms/bubblesort	COMPLETE
+nasm-review/projects/bubblesort/bubblesort.s	algorithms/bubblesort	examples/algorithms/bubblesort	COMPLETE
+nasm-archive/projects/bubblesort/bubblesort.asm	algorithms/bubblesort	examples/algorithms/bubblesort	COMPLETE
+nasm-review/projects/bubblesort/optimizingstep0.s	algorithms/bubblesort	examples/algorithms/bubblesort	COMPLETE
+nasm-archive/projects/bubblesort/optimizingstep0.asm	algorithms/bubblesort	examples/algorithms/bubblesort	COMPLETE
+nasm-review/projects/bubblesort/optimizingstep1.s	algorithms/bubblesort	examples/algorithms/bubblesort	COMPLETE
+nasm-archive/projects/bubblesort/optimizingstep1.asm	algorithms/bubblesort	examples/algorithms/bubblesort	COMPLETE
+nasm-review/projects/bubblesort/optimizingstep2.s	algorithms/bubblesort	examples/algorithms/bubblesort	COMPLETE
+nasm-archive/projects/bubblesort/optimizingstep2.asm	algorithms/bubblesort	examples/algorithms/bubblesort	COMPLETE
+x86_64/examples/tui/basics/bubblesort/bubblesort.asm	algorithms/bubblesort	examples/algorithms/bubblesort	COMPLETE
+nasm-review/projects/Josephus-Problem/josephus_problem.s	algorithms/josephus	examples/algorithms/josephus	COMPLETE
+nasm-archive/projects/Josephus-Problem/josephus_problem.asm	algorithms/josephus	examples/algorithms/josephus	COMPLETE
+nasm-review/projects/josephus-problem/josephus.s	algorithms/josephus	examples/algorithms/josephus	COMPLETE
+nasm-archive/projects/josephus-problem/josephus.asm	algorithms/josephus	examples/algorithms/josephus	COMPLETE
+nasm-review/projects/sudoku_solver/sudoku_solver.s	algorithms/sudoku_solver	examples/algorithms/sudoku_solver	COMPLETE
+nasm-archive/projects/sudoku_solver/sudoku_solver.asm	algorithms/sudoku_solver	examples/algorithms/sudoku_solver	COMPLETE
+x86_64/examples/tui/python_module/libpyfunctions.asm	bindings/libpyfunctions	examples/bindings/libpyfunctions	COMPLETE
+x86_64/examples/tui/basics/bluetooth/hci_inquiry_scan/hci_inquiry_scan.asm	bluetooth/hci_inquiry_scan	examples/bluetooth/hci_inquiry_scan	OWNER_IMPLEMENTATION_PENDING, NOT_RUN / OWNER_TEST_PENDING, offline decoder retained
+x86_64/examples/tui/basics/bluetooth/logical-link-control-and-adaptation-protocol/l2cap-client/l2cap-client.asm	bluetooth/l2cap-client	examples/bluetooth/l2cap-client	COMPLETE
+x86_64/examples/tui/basics/bluetooth/radio-frequency-communication/rfcomm-client/rfcomm_client.asm	bluetooth/rfcomm_client	examples/bluetooth/rfcomm_client	COMPLETE
+x86_64/examples/tui/basics/bluetooth/radio-frequency-communication/rfcomm-server/rfcomm_server.asm	bluetooth/rfcomm_server	examples/bluetooth/rfcomm_server	COMPLETE
+x86_64/examples/tui/basics/bluetooth/logical-link-control-and-adaptation-protocol/l2cap-server/l2cap_server.asm	bluetooth/set_flush_timeout	examples/bluetooth/set_flush_timeout	COMPLETE
+x86_64/examples/tui/basics/bluetooth/set_flush_timeout/set_flush_timout.asm	bluetooth/set_flush_timeout	examples/bluetooth/set_flush_timeout	COMPLETE
+nasm-review/examples/common-gateway-interface/cgiroot.s	cgi/cgiroot	examples/cgi/cgiroot	COMPLETE
+nasm-archive/examples/common-gateway-interface/cgiroot.asm	cgi/cgiroot	examples/cgi/cgiroot	COMPLETE
+x86_64/examples/tui/basics/common-gateway-interface/get-CGI-root/cgiroot.asm	cgi/cgiroot	examples/cgi/cgiroot	COMPLETE
+x86_64/examples/tui/cgi/cgiroot/cgiroot.asm	cgi/cgiroot	examples/cgi/cgiroot	COMPLETE
+nasm-review/examples/common-gateway-interface/cookies.s	cgi/cookies	examples/cgi/cookies	COMPLETE
+nasm-archive/examples/common-gateway-interface/cookies.asm	cgi/cookies	examples/cgi/cookies	COMPLETE
+x86_64/examples/tui/basics/common-gateway-interface/set-cookies/setcookie.asm	cgi/cookies	examples/cgi/cookies	COMPLETE
+x86_64/examples/tui/cgi/cookies/cookies.asm	cgi/cookies	examples/cgi/cookies	COMPLETE
+nasm-review/examples/common-gateway-interface/downloaddata.s	cgi/downloaddata	examples/cgi/downloaddata	COMPLETE
+nasm-archive/examples/common-gateway-interface/downloaddata.asm	cgi/downloaddata	examples/cgi/downloaddata	COMPLETE
+x86_64/examples/tui/basics/common-gateway-interface/download-data/downloaddata.asm	cgi/downloaddata	examples/cgi/downloaddata	COMPLETE
+x86_64/examples/tui/cgi/downloaddata/downloaddata.asm	cgi/downloaddata	examples/cgi/downloaddata	COMPLETE
+nasm-review/examples/common-gateway-interface/downloadfile.s	cgi/downloadfile	examples/cgi/downloadfile	COMPLETE
+nasm-archive/examples/common-gateway-interface/downloadfile.asm	cgi/downloadfile	examples/cgi/downloadfile	COMPLETE
+x86_64/examples/tui/basics/common-gateway-interface/download-a-file/downloadfile.asm	cgi/downloadfile	examples/cgi/downloadfile	COMPLETE
+x86_64/examples/tui/cgi/downloadfile/downloadfile.asm	cgi/downloadfile	examples/cgi/downloadfile	COMPLETE
+nasm-review/projects/hexdump/hexdump.s	cgi/hexdump	examples/cgi/hexdump	COMPLETE
+nasm-archive/projects/hexdump/hexdump.asm	cgi/hexdump	examples/cgi/hexdump	COMPLETE
+nasm-review/examples/common-gateway-interface/jsonobject.s	cgi/jsonobject	examples/cgi/jsonobject	COMPLETE
+nasm-archive/examples/common-gateway-interface/jsonobject.asm	cgi/jsonobject	examples/cgi/jsonobject	COMPLETE
+x86_64/examples/tui/basics/common-gateway-interface/get-JSON-object/jsonobject.asm	cgi/jsonobject	examples/cgi/jsonobject	COMPLETE
+x86_64/examples/tui/cgi/jsonobject/jsonobject.asm	cgi/jsonobject	examples/cgi/jsonobject	COMPLETE
+nasm-review/examples/common-gateway-interface/parsejsonobject.s	cgi/parsejsonobject	examples/cgi/parsejsonobject	COMPLETE
+nasm-archive/examples/common-gateway-interface/parsejsonobject.asm	cgi/parsejsonobject	examples/cgi/parsejsonobject	COMPLETE
+x86_64/examples/tui/basics/common-gateway-interface/send-and-receive-JSON-object/parsejsonobject.asm	cgi/parsejsonobject	examples/cgi/parsejsonobject	COMPLETE
+x86_64/examples/tui/cgi/parsejsonobject/parsejsonobject.asm	cgi/parsejsonobject	examples/cgi/parsejsonobject	COMPLETE
+nasm-review/examples/common-gateway-interface/postrequest.s	cgi/postrequest	examples/cgi/postrequest	COMPLETE
+nasm-archive/examples/common-gateway-interface/postrequest.asm	cgi/postrequest	examples/cgi/postrequest	COMPLETE
+x86_64/examples/tui/basics/common-gateway-interface/get-POST-parameters/getpostparams.asm	cgi/postrequest	examples/cgi/postrequest	COMPLETE
+x86_64/examples/tui/cgi/postrequest/postrequest.asm	cgi/postrequest	examples/cgi/postrequest	COMPLETE
+nasm-review/examples/common-gateway-interface/querystring.s	cgi/querystring	examples/cgi/querystring	COMPLETE
+nasm-archive/examples/common-gateway-interface/querystring.asm	cgi/querystring	examples/cgi/querystring	COMPLETE
+x86_64/examples/tui/basics/common-gateway-interface/get-GET-parameters/geturlparams.asm	cgi/querystring	examples/cgi/querystring	COMPLETE
+x86_64/examples/tui/cgi/querystring/querystring.asm	cgi/querystring	examples/cgi/querystring	COMPLETE
+x86_64/examples/tui/basics/common-gateway-interface/view-raw-POSTed-data/rawpostdata.asm	cgi/rawpostdata	examples/cgi/rawpostdata	COMPLETE
+nasm-review/examples/common-gateway-interface/webvars.s	cgi/webvars	examples/cgi/webvars	COMPLETE
+nasm-archive/examples/common-gateway-interface/webvars.asm	cgi/webvars	examples/cgi/webvars	COMPLETE
+x86_64/examples/tui/basics/common-gateway-interface/view-web-variables/webvars.asm	cgi/webvars	examples/cgi/webvars	COMPLETE
+x86_64/examples/tui/cgi/webvars/webvars.asm	cgi/webvars	examples/cgi/webvars	COMPLETE
+x86_64/examples/tui/compressing/unzip/unzip.asm	compression/unzip	examples/compression/unzip	COMPLETE
+x86_64/examples/tui/basics/compressing/unzip_docx_hack/unzip_docx_hack.asm	compression/unzip_docx_hack	examples/compression/unzip_docx_hack	COMPLETE
+x86_64/examples/tui/compressing/zip/zip.asm	compression/zip	examples/compression/zip	COMPLETE
+x86_64/examples/tui/basics/compressing/zip_docx_hack/zip_docx_hack.asm	compression/zip_docx_hack	examples/compression/zip_docx_hack	COMPLETE
+x86_64/examples/tui/basics/bcd2bin/bcd2bin.asm	conversion/bcd2bin	examples/conversion/bcd2bin	COMPLETE
+x86_64/examples/tui/basics/bin2bcd/bin2bcd.asm	conversion/bin2bcd	examples/conversion/bin2bcd	COMPLETE
+x86_64/examples/tui/basics/bits128tobinary/bits128tobinary.asm	conversion/bits128tobinary	examples/conversion/bits128tobinary	COMPLETE
+x86_64/examples/tui/basics/bits128todecimal/bits128todecimal.asm	conversion/bits128todecimal	examples/conversion/bits128todecimal	COMPLETE
+x86_64/examples/tui/basics/bits128tohexadecimal/bits128tohexadecimal.asm	conversion/bits128tohexadecimal	examples/conversion/bits128tohexadecimal	COMPLETE
+x86_64/examples/tui/basics/bits128tooctal/bits128tooctal.asm	conversion/bits128tooctal	examples/conversion/bits128tooctal	COMPLETE
+x86_64/examples/tui/basics/rotatenbitsleft/rotatenbitsleft.asm	conversion/rotatenbitsleft	examples/conversion/rotatenbitsleft	COMPLETE
+nasm-review/examples/database/mysqlclientinfo.s	database/mysqlclientinfo	examples/database/mysqlclientinfo	COMPLETE
+nasm-archive/examples/database/mysqlclientinfo.asm	database/mysqlclientinfo	examples/database/mysqlclientinfo	COMPLETE
+x86_64/examples/tui/database/MySQLClientInfo/mysqlclientinfo.asm	database/mysqlclientinfo	examples/database/mysqlclientinfo	COMPLETE
+nasm-review/examples/database/mysqldatabase.s	database/mysqldatabase	examples/database/mysqldatabase	COMPLETE
+nasm-archive/examples/database/mysqldatabase.asm	database/mysqldatabase	examples/database/mysqldatabase	COMPLETE
+x86_64/examples/tui/database/MySQLDatabase/mysqldatabase.asm	database/mysqldatabase	examples/database/mysqldatabase	COMPLETE
+nasm-review/examples/database/mysqlserverinfo.s	database/mysqlserverinfo	examples/database/mysqlserverinfo	COMPLETE
+nasm-archive/examples/database/mysqlserverinfo.asm	database/mysqlserverinfo	examples/database/mysqlserverinfo	COMPLETE
+x86_64/examples/tui/database/MySQLServerInfo/mysqlserverinfo.asm	database/mysqlserverinfo	examples/database/mysqlserverinfo	COMPLETE
+nasm-review/examples/database/mysqluuid.s	database/mysqluuid	examples/database/mysqluuid	COMPLETE
+nasm-archive/examples/database/mysqluuid.asm	database/mysqluuid	examples/database/mysqluuid	COMPLETE
+x86_64/examples/tui/database/MySQLUUID/mysqluuid.asm	database/mysqluuid	examples/database/mysqluuid	COMPLETE
+nasm-review/support/Examples/Builds/qmake/mysqlversion/mysqlversion.s	database/mysqlversion	examples/database/mysqlversion	COMPLETE; qmake RETIRED (obsolete NASM build generator)
+nasm-archive/support/Examples/Builds/qmake/mysqlversion/mysqlversion.asm	database/mysqlversion	examples/database/mysqlversion	COMPLETE; qmake RETIRED (obsolete NASM build generator)
+x86_64/examples/tui/basics/database/sqlite/sqlite-open-a-database/sqlite-opendatabase.asm	database/sqlite-opendatabase	examples/database/sqlite-opendatabase	COMPLETE
+nasm-review/examples/error-checking-correcting/calculateparity.s	ecc/calculateparity	examples/ecc/calculateparity	COMPLETE
+nasm-archive/examples/error-checking-correcting/calculateparity.asm	ecc/calculateparity	examples/ecc/calculateparity	COMPLETE
+x86_64/examples/tui/basics/calculateparity/calculateparity.asm	ecc/calculateparity	examples/ecc/calculateparity	COMPLETE
+x86_64/examples/tui/ecc/calculateparity/calculateparity.asm	ecc/calculateparity	examples/ecc/calculateparity	COMPLETE
+nasm-review/examples/error-checking-correcting/checkparitybit.s	ecc/checkparitybit	examples/ecc/checkparitybit	COMPLETE
+nasm-archive/examples/error-checking-correcting/checkparitybit.asm	ecc/checkparitybit	examples/ecc/checkparitybit	COMPLETE
+x86_64/examples/tui/basics/checkparity/checkparity.asm	ecc/checkparitybit	examples/ecc/checkparitybit	COMPLETE
+x86_64/examples/tui/ecc/checkparity/checkparity.asm	ecc/checkparitybit	examples/ecc/checkparitybit	COMPLETE
+nasm-review/examples/error-checking-correcting/hammingcode.s	ecc/hammingcode	examples/ecc/hammingcode	COMPLETE
+nasm-archive/examples/error-checking-correcting/hammingcode.asm	ecc/hammingcode	examples/ecc/hammingcode	COMPLETE
+x86_64/examples/tui/basics/hammingcode/hammingcode.asm	ecc/hammingcode	examples/ecc/hammingcode	COMPLETE
+x86_64/examples/tui/ecc/hammingcode/hammingcode.asm	ecc/hammingcode	examples/ecc/hammingcode	COMPLETE
+nasm-archive/cracks/crackmes.one/level-2/BinaryNewbie/SmallKeygenme/little_cracke_keygen.asm	excluded/nasm-archive/cracks/crackmes.one/level-2/BinaryNewbie/SmallKeygenme/little_cracke_keygen.asm	-	excluded challenge
+nasm-archive/cracks/crackmes.one/level-2/BinaryNewbie/SmallKeygenme/little_crackme_keygen.asm	excluded/nasm-archive/cracks/crackmes.one/level-2/BinaryNewbie/SmallKeygenme/little_crackme_keygen.asm	-	excluded challenge
+nasm-archive/cracks/crackmes.one/level-2/tim0tei/timo#1/brute_force_answer.asm	excluded/nasm-archive/cracks/crackmes.one/level-2/tim0tei/timo#1/brute_force_answer.asm	-	excluded challenge
+nasm-archive/cracks/crackmes.one/level-2/tim0tei/timo#1/brute_force_pincode.asm	excluded/nasm-archive/cracks/crackmes.one/level-2/tim0tei/timo#1/brute_force_pincode.asm	-	excluded challenge
+nasm-archive/cracks/crackmes.one/level-2/tim0tei/timo#4/brute_force.asm	excluded/nasm-archive/cracks/crackmes.one/level-2/tim0tei/timo#4/brute_force.asm	-	excluded challenge
+nasm-archive/support/Automake/templates/glib2.0/template.asm	excluded/nasm-archive/support/Automake/templates/glib2.0/template.asm	-	tooling template
+nasm-archive/support/Automake/templates/gtk2.0/template.asm	excluded/nasm-archive/support/Automake/templates/gtk2.0/template.asm	-	tooling template
+nasm-archive/support/Automake/templates/gtk3.0/template.asm	excluded/nasm-archive/support/Automake/templates/gtk3.0/template.asm	-	tooling template
+nasm-archive/support/Nasm-source/version-2.15.05/rdoff/test/rdfseg.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/rdoff/test/rdfseg.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/rdoff/test/rdfseg2.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/rdoff/test/rdfseg2.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/rdoff/test/rdftest1.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/rdoff/test/rdftest1.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/rdoff/test/rdftest2.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/rdoff/test/rdftest2.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/rdoff/test/rdtlib.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/rdoff/test/rdtlib.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/rdoff/test/rdtmain.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/rdoff/test/rdtmain.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/rdoff/test/testlib.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/rdoff/test/testlib.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/_file_.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/_file_.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/_version.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/_version.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/a32offs.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/a32offs.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/a64.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/a64.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/absolute.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/absolute.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/addr64x.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/addr64x.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/align13.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/align13.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/align13s.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/align13s.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/alonesym-obj.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/alonesym-obj.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/amx.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/amx.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/andbyte.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/andbyte.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/aoutso.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/aoutso.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/aouttest.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/aouttest.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/avx.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/avx.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/avx005.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/avx005.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/avx2.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/avx2.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/avx512cd.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/avx512cd.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/avx512er.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/avx512er.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/avx512f.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/avx512f.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/avx512pf.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/avx512pf.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/bcd.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/bcd.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/binexe.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/binexe.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/binoverflow.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/binoverflow.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/bintest.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/bintest.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/br1879590.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/br1879590.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/br2003451.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/br2003451.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/br2030823.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/br2030823.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/br2148476.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/br2148476.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/br2222615.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/br2222615.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/br2496848.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/br2496848.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/br3005117.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/br3005117.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/br3026808.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/br3026808.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/br3028880.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/br3028880.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/br3041451.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/br3041451.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/br3058845.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/br3058845.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/br3066383.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/br3066383.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/br3074517.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/br3074517.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/br3092924.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/br3092924.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/br3104312.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/br3104312.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/br3109604.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/br3109604.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/br3174983.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/br3174983.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/br3187743.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/br3187743.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/br3189064.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/br3189064.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/br3200749.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/br3200749.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/br3385573.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/br3385573.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/br3392252.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/br3392252.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/br3392259.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/br3392259.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/br3392363.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/br3392363.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/br3392392.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/br3392392.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/br3392396.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/br3392396.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/br3392411.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/br3392411.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/br3392418.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/br3392418.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/br3392439.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/br3392439.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/br3392442.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/br3392442.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/br3392472.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/br3392472.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/br3392538.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/br3392538.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/br3392586.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/br3392586.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/br3392607.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/br3392607.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/br3392626.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/br3392626.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/br3392640.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/br3392640.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/br3392660.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/br3392660.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/br3392661.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/br3392661.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/br3392667.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/br3392667.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/br3392668-3.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/br3392668-3.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/br3392669-57.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/br3392669-57.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/br3392707.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/br3392707.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/br3392708.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/br3392708.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/br560575.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/br560575.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/br560873.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/br560873.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/br890790.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/br890790.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/br890790_i.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/br890790_i.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/br978756.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/br978756.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/changed.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/changed.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/clzero.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/clzero.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/coffalign.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/coffalign.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/cofftest.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/cofftest.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/crc32.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/crc32.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/ctxlocal.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/ctxlocal.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/cv8struc.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/cv8struc.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/defalias.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/defalias.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/dtbcd.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/dtbcd.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/dup.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/dup.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/elf64so.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/elf64so.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/elf_visibility.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/elf_visibility.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/elfso.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/elfso.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/elftest.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/elftest.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/elif.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/elif.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/emptyarg.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/emptyarg.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/evalmacro.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/evalmacro.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/exitrep.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/exitrep.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/expimp.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/expimp.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/far64.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/far64.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/fewsecs.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/fewsecs.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/float.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/float.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/float8.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/float8.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/floatb.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/floatb.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/floatexp.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/floatexp.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/floatize.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/floatize.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/floattest.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/floattest.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/floatx.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/floatx.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/fpu.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/fpu.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/fwdopt.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/fwdopt.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/fwdoptpp.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/fwdoptpp.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/gather.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/gather.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/gotoff64.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/gotoff64.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/gsmacro.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/gsmacro.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/hexfp.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/hexfp.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/hle.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/hle.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/ifdef.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/ifdef.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/ifelse.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/ifelse.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/ifenv.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/ifenv.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/ifmacro.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/ifmacro.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/iftoken.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/iftoken.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/ilog2.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/ilog2.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/imacro.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/imacro.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/imm.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/imm.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/imm64.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/imm64.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/immsize.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/immsize.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/immwarn.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/immwarn.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/imul.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/imul.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/inc1.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/inc1.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/inc2.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/inc2.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/incbin.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/incbin.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/include-self.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/include-self.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/inctest.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/inctest.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/insertps.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/insertps.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/insnlbl.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/insnlbl.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/invlpga.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/invlpga.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/jmp64.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/jmp64.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/k_test.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/k_test.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/lar_lsl.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/lar_lsl.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/larlsl.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/larlsl.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/lnxhello.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/lnxhello.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/local.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/local.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/loopoffs.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/loopoffs.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/lwp.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/lwp.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/macro-defaults.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/macro-defaults.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/macroerr.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/macroerr.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/manysecs.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/manysecs.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/masmdisp.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/masmdisp.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/mmxsize.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/mmxsize.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/moresecs.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/moresecs.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/mostsecs.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/mostsecs.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/movd.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/movd.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/movd64.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/movd64.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/movhpd.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/movhpd.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/movimm.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/movimm.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/movnti.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/movnti.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/mpx-64.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/mpx-64.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/mpx.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/mpx.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/multisection.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/multisection.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/nasmformat.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/nasmformat.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/newrdwr.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/newrdwr.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/nop.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/nop.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/nullfile.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/nullfile.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/objexe.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/objexe.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/objtest.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/objtest.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/obsolete.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/obsolete.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/optimization.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/optimization.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/org.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/org.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/paste.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/paste.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/pcrel.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/pcrel.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/pextrw.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/pextrw.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/pinsr16.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/pinsr16.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/pinsr32.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/pinsr32.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/pinsr64.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/pinsr64.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/popcnt.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/popcnt.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/ppindirect.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/ppindirect.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/pragma.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/pragma.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/prefix66.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/prefix66.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/prefixsym.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/prefixsym.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/ptr.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/ptr.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/pushseg.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/pushseg.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/r13.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/r13.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/radix.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/radix.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/rdpid.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/rdpid.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/reldef.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/reldef.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/relocs.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/relocs.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/ret.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/ret.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/riprel.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/riprel.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/riprel2.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/riprel2.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/selfref.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/selfref.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/sha-64.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/sha-64.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/sha.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/sha.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/smartalign16.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/smartalign16.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/smartalign32.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/smartalign32.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/smartalign64.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/smartalign64.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/splitea.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/splitea.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/sreg.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/sreg.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/ssesize.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/ssesize.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/strlen.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/strlen.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/struc.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/struc.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/subsection.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/subsection.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/test67.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/test67.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/testdos.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/testdos.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/testnos3.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/testnos3.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/time.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/time.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/times.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/times.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/timesneg.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/timesneg.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/uscore.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/uscore.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/utf.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/utf.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/v4.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/v4.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/vaesenc.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/vaesenc.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/vex.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/vex.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/vgather.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/vgather.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/vmread.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/vmread.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/vpcmp.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/vpcmp.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/warnstack.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/warnstack.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/weirdpaste.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/weirdpaste.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/winalign.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/winalign.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/xchg.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/xchg.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/xcrypt.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/xcrypt.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/xdefine.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/xdefine.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/xmm0.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/xmm0.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/xpaste.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/xpaste.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/test/zerobyte.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/test/zerobyte.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/_file_.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/_file_.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/a32offs.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/a32offs.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/a64.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/a64.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/absolute.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/absolute.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/addr64x.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/addr64x.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/align13.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/align13.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/align13s.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/align13s.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/alonesym-obj.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/alonesym-obj.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/amx.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/amx.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/andbyte.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/andbyte.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/aoutso.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/aoutso.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/aouttest.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/aouttest.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/avx.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/avx.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/avx005.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/avx005.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/avx2.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/avx2.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/avx512cd.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/avx512cd.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/avx512er.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/avx512er.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/avx512f.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/avx512f.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/avx512pf.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/avx512pf.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/bcd.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/bcd.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/binexe.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/binexe.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/bintest.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/bintest.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/br1879590.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/br1879590.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/br2003451.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/br2003451.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/br2030823.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/br2030823.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/br2148476.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/br2148476.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/br2222615.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/br2222615.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/br2496848.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/br2496848.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/br3005117.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/br3005117.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/br3026808.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/br3026808.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/br3028880.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/br3028880.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/br3041451.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/br3041451.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/br3058845.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/br3058845.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/br3066383.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/br3066383.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/br3104312.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/br3104312.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/br3109604.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/br3109604.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/br3174983.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/br3174983.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/br3187743.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/br3187743.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/br3189064.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/br3189064.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/br3200749.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/br3200749.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/br3385573.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/br3385573.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/br3392252.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/br3392252.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/br3392259.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/br3392259.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/br3392275.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/br3392275.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/br3392363.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/br3392363.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/br3392392.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/br3392392.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/br3392396.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/br3392396.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/br3392411.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/br3392411.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/br3392528.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/br3392528.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/br3392643.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/br3392643.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/br3392711.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/br3392711.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/br560575.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/br560575.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/br890790.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/br890790.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/br890790_i.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/br890790_i.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/br978756.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/br978756.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/clzero.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/clzero.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/crc32.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/crc32.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/elfso.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/elfso.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/elif.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/elif.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/expimp.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/expimp.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/far64.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/far64.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/float.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/float.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/float8.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/float8.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/floatb.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/floatb.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/floatexp.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/floatexp.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/floatize.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/floatize.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/floattest.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/floattest.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/fpu.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/fpu.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/fwdopt.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/fwdopt.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/fwdoptpp.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/fwdoptpp.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/gotoff64.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/gotoff64.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/ifelse.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/ifelse.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/ifid.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/ifid.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/ifmacro.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/ifmacro.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/iftoken.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/iftoken.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/imacro.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/imacro.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/imm64.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/imm64.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/immwarn.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/immwarn.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/imul.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/imul.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/inc1.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/inc1.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/inc2.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/inc2.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/inc3.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/inc3.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/inctest.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/inctest.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/insnlbl.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/insnlbl.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/invlpga.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/invlpga.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/jmp64.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/jmp64.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/lar_lsl.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/lar_lsl.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/larlsl.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/larlsl.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/lnxhello.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/lnxhello.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/local.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/local.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/loopoffs.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/loopoffs.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/lwp.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/lwp.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/macro-defaults.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/macro-defaults.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/mmxsize.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/mmxsize.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/movd.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/movd.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/movimm.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/movimm.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/movnti.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/movnti.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/mpx-64.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/mpx-64.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/mpx.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/mpx.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/multisection.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/multisection.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/nasmformat.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/nasmformat.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/newrdwr.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/newrdwr.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/nop.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/nop.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/null.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/null.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/obj.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/obj.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/optimization.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/optimization.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/org.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/org.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/pinsr16.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/pinsr16.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/pinsr32.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/pinsr32.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/pinsr64.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/pinsr64.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/popcnt.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/popcnt.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/prefix66.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/prefix66.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/pushseg.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/pushseg.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/r13.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/r13.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/radix.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/radix.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/ret.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/ret.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/riprel.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/riprel.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/riprel2.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/riprel2.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/sha-64.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/sha-64.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/sha.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/sha.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/smartalign16.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/smartalign16.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/smartalign32.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/smartalign32.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/smartalign64.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/smartalign64.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/sreg.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/sreg.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/struc.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/struc.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/test67.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/test67.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/testdos.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/testdos.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/testnos3.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/testnos3.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/tmap.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/tmap.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/uscore.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/uscore.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/utf.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/utf.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/v4.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/v4.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/vaesenc.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/vaesenc.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/vex.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/vex.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/vgather.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/vgather.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/vmread.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/vmread.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/vpcmp.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/vpcmp.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/warnstack.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/warnstack.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/weirdpaste.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/weirdpaste.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/winalign.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/winalign.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/xchg.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/xchg.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/xcrypt.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/xcrypt.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/xdefine.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/xdefine.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/xpaste.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/xpaste.asm	-	vendored NASM fixtures
+nasm-archive/support/Nasm-source/version-2.15.05/travis/test/zerobyte.asm	excluded/nasm-archive/support/Nasm-source/version-2.15.05/travis/test/zerobyte.asm	-	vendored NASM fixtures
+nasm-archive/support/QtCreator/share/qtcreator/templates/wizards/files/qt-nasmroutine/file.asm	excluded/nasm-archive/support/QtCreator/share/qtcreator/templates/wizards/files/qt-nasmroutine/file.asm	-	tooling template
+nasm-archive/support/QtCreator/share/qtcreator/templates/wizards/files/qt-nasmsource/file.asm	excluded/nasm-archive/support/QtCreator/share/qtcreator/templates/wizards/files/qt-nasmsource/file.asm	-	tooling template
+nasm-archive/support/QtCreator/share/qtcreator/templates/wizards/projects/cnasm/file.asm	excluded/nasm-archive/support/QtCreator/share/qtcreator/templates/wizards/projects/cnasm/file.asm	-	tooling template
+nasm-archive/support/QtCreator/share/qtcreator/templates/wizards/projects/cppnasm/file.asm	excluded/nasm-archive/support/QtCreator/share/qtcreator/templates/wizards/projects/cppnasm/file.asm	-	tooling template
+nasm-archive/support/QtCreator/share/qtcreator/templates/wizards/projects/nasm/file.asm	excluded/nasm-archive/support/QtCreator/share/qtcreator/templates/wizards/projects/nasm/file.asm	-	tooling template
+nasm-archive/support/QtCreator/share/qtcreator/templates/wizards/projects/nasmarchive/file.asm	excluded/nasm-archive/support/QtCreator/share/qtcreator/templates/wizards/projects/nasmarchive/file.asm	-	tooling template
+nasm-archive/support/QtCreator/share/qtcreator/templates/wizards/projects/nasmsharedlib/file.asm	excluded/nasm-archive/support/QtCreator/share/qtcreator/templates/wizards/projects/nasmsharedlib/file.asm	-	tooling template
+nasm-review/examples/gimp-toolkit/glib2.0/hash.s	glib/hash	examples/glib/hash	COMPLETE
+nasm-archive/examples/gimp-toolkit/glib2.0/hash.asm	glib/hash	examples/glib/hash	COMPLETE
+nasm-review/examples/gimp-toolkit/glib2.0/list.s	glib/list	examples/glib/list	COMPLETE
+nasm-archive/examples/gimp-toolkit/glib2.0/list.asm	glib/list	examples/glib/list	COMPLETE
+nasm-review/examples/gimp-toolkit/glib2.0/tree.s	glib/tree	examples/glib/tree	COMPLETE
+nasm-archive/examples/gimp-toolkit/glib2.0/tree.asm	glib/tree	examples/glib/tree	COMPLETE
+nasm-review/projects/agguro/AboutBox/aboutbox.s	gui/aboutbox	examples/gui/aboutbox	COMPLETE
+nasm-archive/projects/agguro/AboutBox/aboutbox.asm	gui/aboutbox	examples/gui/aboutbox	COMPLETE
+x86_64/examples/gui/gtk3/aboutbox/aboutbox.asm	gui/aboutbox	examples/gui/aboutbox	COMPLETE
+nasm-review/projects/agguro/AppIconMemory/appiconmem.s	gui/appiconmemory	examples/gui/appiconmemory	COMPLETE
+nasm-archive/projects/agguro/AppIconMemory/appiconmem.asm	gui/appiconmemory	examples/gui/appiconmemory	COMPLETE
+x86_64/examples/gui/gtk3/appiconmemory/appiconmemory.asm	gui/appiconmemory	examples/gui/appiconmemory	COMPLETE
+x86_64/examples/gui/gtk3/applicationicon/applicationicon.asm	gui/applicationicon	examples/gui/applicationicon	COMPLETE
+x86_64/examples/gui/gtk3/centeredwindow/centeredwindow.asm	gui/centeredwindow	examples/gui/centeredwindow	COMPLETE
+x86_64/examples/gui/gtk3/colorselection/colorselection.asm	gui/colorselection	examples/gui/colorselection	COMPLETE
+x86_64/examples/gui/gtk3/disconncallback/disconncallback.asm	gui/disconncallback	examples/gui/disconncallback	COMPLETE
+x86_64/examples/gui/gtk3/dragndrop/dragndrop.asm	gui/dragndrop	examples/gui/dragndrop	COMPLETE
+x86_64/examples/gui/gtk3/entersignal/entersignal.asm	gui/entersignal	examples/gui/entersignal	COMPLETE
+x86_64/examples/gui/gtk3/eventssignals/eventssignals.asm	gui/eventssignals	examples/gui/eventssignals	COMPLETE
+x86_64/examples/gui/gtk3/fontselection/fontselection.asm	gui/fontselection	examples/gui/fontselection	COMPLETE
+nasm-review/support/Examples/Builds/automake/gtk3_window/main.s	gui/gtk3-window	examples/gui/gtk3-window	COMPLETE
+nasm-archive/support/Examples/Builds/automake/gtk3_window/main.asm	gui/gtk3-window	examples/gui/gtk3-window	COMPLETE
+nasm-review/support/Examples/Builds/automake/gtk3_window/mainwindow.s	gui/gtk3-window	examples/gui/gtk3-window	COMPLETE
+nasm-archive/support/Examples/Builds/automake/gtk3_window/mainwindow.asm	gui/gtk3-window	examples/gui/gtk3-window	COMPLETE
+x86_64/examples/gui/gtk3/gtkalignment/gtkalignment.asm	gui/gtkalignment	examples/gui/gtkalignment	COMPLETE
+x86_64/examples/gui/gtk3/gtkbutton/gtkbutton.asm	gui/gtkbutton	examples/gui/gtkbutton	COMPLETE
+x86_64/examples/gui/gtk3/gtkcheckbutton/gtkcheckbutton.asm	gui/gtkcheckbutton	examples/gui/gtkcheckbutton	COMPLETE
+x86_64/examples/gui/gtk3/gtkcombobox/gtkcombobox.asm	gui/gtkcombobox	examples/gui/gtkcombobox	COMPLETE
+x86_64/examples/gui/gtk3/gtkentry/gtkentry.asm	gui/gtkentry	examples/gui/gtkentry	COMPLETE
+x86_64/examples/gui/gtk3/gtkfixed/gtkfixed.asm	gui/gtkfixed	examples/gui/gtkfixed	COMPLETE
+x86_64/examples/gui/gtk3/gtkframe/gtkframe.asm	gui/gtkframe	examples/gui/gtkframe	COMPLETE
+x86_64/examples/gui/gtk3/gtkiconview/gtkiconview.asm	gui/gtkiconview	examples/gui/gtkiconview	COMPLETE
+x86_64/examples/gui/gtk3/gtkmarkuplabel/gtkmarkuplabel.asm	gui/gtkmarkuplabel	examples/gui/gtkmarkuplabel	COMPLETE
+x86_64/examples/gui/gtk3/gtkseparators/gtkseparators.asm	gui/gtkseparators	examples/gui/gtkseparators	COMPLETE
+x86_64/examples/gui/gtk3/gtkstatusbar/gtkstatusbar.asm	gui/gtkstatusbar	examples/gui/gtkstatusbar	COMPLETE
+x86_64/examples/gui/gtk3/gtktable/gtktable.asm	gui/gtktable	examples/gui/gtktable	COMPLETE
+x86_64/examples/gui/gtk3/gtkvbox/gtkvbox.asm	gui/gtkvbox	examples/gui/gtkvbox	COMPLETE
+x86_64/examples/gui/gtk3/imagemenu/imagemenu.asm	gui/imagemenu	examples/gui/imagemenu	COMPLETE
+x86_64/examples/gui/gtk3/inc-dec/inc-dec.asm	gui/inc-dec	examples/gui/inc-dec	COMPLETE
+x86_64/examples/gui/gtk3/move-event/move-event.asm	gui/move-event	examples/gui/move-event	COMPLETE
+x86_64/examples/gui/gtk3/msgdialogs/msgdialogs.asm	gui/msgdialogs	examples/gui/msgdialogs	COMPLETE
+nasm-review/examples/qt/qtwidgetnasm/asm/qchar.s	gui/qchar	lib/qchar	COMPLETE
+nasm-archive/examples/qt/qtwidgetnasm/asm/qchar.asm	gui/qchar	lib/qchar	COMPLETE
+x86_64/examples/tui/basics/QT/qtwidgetnasm/asm/qchar.asm	gui/qchar	lib/qchar	COMPLETE
+nasm-review/examples/qt/qtwidgetnasm/asm/sayhello.s	gui/sayhello	lib/sayhello	COMPLETE; qmake RETIRED (obsolete NASM build generator)
+nasm-archive/examples/qt/qtwidgetnasm/asm/sayhello.asm	gui/sayhello	lib/sayhello	COMPLETE; qmake RETIRED (obsolete NASM build generator)
+x86_64/examples/tui/basics/QT/qtwidgetnasm/asm/sayhello.asm	gui/sayhello	lib/sayhello	COMPLETE; qmake RETIRED (obsolete NASM build generator)
+x86_64/examples/gui/gtk3/simplemenu/simplemenu.asm	gui/simplemenu	examples/gui/simplemenu	COMPLETE
+x86_64/examples/gui/gtk3/simplewindow/simplewindow.asm	gui/simplewindow	examples/gui/simplewindow	COMPLETE
+x86_64/examples/gui/gtk3/statusbar/statusbar.asm	gui/statusbar	examples/gui/statusbar	COMPLETE
+x86_64/examples/gui/gtk3/timer/timer.asm	gui/timer	examples/gui/timer	COMPLETE
+x86_64/examples/gui/gtk3/toolbar/toolbar.asm	gui/toolbar	examples/gui/toolbar	COMPLETE
+x86_64/examples/gui/gtk3/undoredo/undoredo.asm	gui/undoredo	examples/gui/undoredo	COMPLETE
+x86_64/examples/gui/gtk3/windows/windows.asm	gui/windows	examples/gui/windows	COMPLETE
+nasm-review/examples/X11/x11hello.s	gui/x11hello	examples/gui/x11hello	COMPLETE
+nasm-archive/examples/X11/x11hello.asm	gui/x11hello	examples/gui/x11hello	COMPLETE
+x86_64/examples/gui/X11/x11hello/x11hello.asm	gui/x11hello	examples/gui/x11hello	COMPLETE
+nasm-review/examples/X11/x11info.s	gui/x11info	examples/gui/x11info	COMPLETE
+nasm-archive/examples/X11/x11info.asm	gui/x11info	examples/gui/x11info	COMPLETE
+x86_64/examples/gui/X11/x11info/x11info.asm	gui/x11info	examples/gui/x11info	COMPLETE
+x86_64/examples/tui/basics/x11info/x11info.asm	gui/x11info	examples/gui/x11info	COMPLETE
+nasm-review/examples/interprocess-communication/exeapp1.s	ipc/exeapp1	examples/ipc/exeapp1	COMPLETE
+nasm-archive/examples/interprocess-communication/exeapp1.asm	ipc/exeapp1	examples/ipc/exeapp1	COMPLETE
+x86_64/examples/tui/inter-process-communication/execve/exeapp1/exeapp1.asm	ipc/exeapp1	examples/ipc/exeapp1	COMPLETE
+nasm-review/examples/interprocess-communication/exeapp2.s	ipc/exeapp2	examples/ipc/exeapp2	COMPLETE
+nasm-archive/examples/interprocess-communication/exeapp2.asm	ipc/exeapp2	examples/ipc/exeapp2	COMPLETE
+x86_64/examples/tui/inter-process-communication/execve/exeapp2/exeapp2.asm	ipc/exeapp2	examples/ipc/exeapp2	COMPLETE
+nasm-review/examples/interprocess-communication/exeapp3.s	ipc/exeapp3	examples/ipc/exeapp3	COMPLETE
+nasm-archive/examples/interprocess-communication/exeapp3.asm	ipc/exeapp3	examples/ipc/exeapp3	COMPLETE
+x86_64/examples/tui/inter-process-communication/execve/exeapp3/exeapp3.asm	ipc/exeapp3	examples/ipc/exeapp3	COMPLETE
+nasm-review/examples/interprocess-communication/exeapp4.s	ipc/exeapp4	examples/ipc/exeapp4	COMPLETE
+nasm-archive/examples/interprocess-communication/exeapp4.asm	ipc/exeapp4	examples/ipc/exeapp4	COMPLETE
+x86_64/examples/tui/inter-process-communication/execve/exeapp4/exeapp4.asm	ipc/exeapp4	examples/ipc/exeapp4	COMPLETE
+nasm-review/examples/interprocess-communication/extxterm.s	ipc/extxterm	examples/ipc/extxterm	COMPLETE; qmake RETIRED (obsolete NASM build generator)
+nasm-archive/examples/interprocess-communication/extxterm.asm	ipc/extxterm	examples/ipc/extxterm	COMPLETE; qmake RETIRED (obsolete NASM build generator)
+nasm-review/projects/ExtXTerm/extxterm.s	ipc/extxterm	examples/ipc/extxterm	COMPLETE; qmake RETIRED (obsolete NASM build generator)
+nasm-archive/projects/ExtXTerm/extxterm.asm	ipc/extxterm	examples/ipc/extxterm	COMPLETE; qmake RETIRED (obsolete NASM build generator)
+nasm-review/projects/extxterm/extxterm.s	ipc/extxterm	examples/ipc/extxterm	COMPLETE; qmake RETIRED (obsolete NASM build generator)
+nasm-archive/projects/extxterm/extxterm.asm	ipc/extxterm	examples/ipc/extxterm	COMPLETE; qmake RETIRED (obsolete NASM build generator)
+nasm-review/projects/redirect-stdout-and-stderr/extxterm.s	ipc/extxterm	examples/ipc/extxterm	COMPLETE; qmake RETIRED (obsolete NASM build generator)
+nasm-archive/projects/redirect-stdout-and-stderr/extxterm.asm	ipc/extxterm	examples/ipc/extxterm	COMPLETE; qmake RETIRED (obsolete NASM build generator)
+x86_64/examples/tui/inter-process-communication/ext_xterm/extxterm.asm	ipc/extxterm	examples/ipc/extxterm	COMPLETE; qmake RETIRED (obsolete NASM build generator)
+nasm-review/examples/interprocess-communication/forkdemo.s	ipc/forkdemo	examples/ipc/forkdemo	COMPLETE
+nasm-archive/examples/interprocess-communication/forkdemo.asm	ipc/forkdemo	examples/ipc/forkdemo	COMPLETE
+x86_64/examples/tui/inter-process-communication/fork/forkdemo/forkdemo.asm	ipc/forkdemo	examples/ipc/forkdemo	COMPLETE
+x86_64/examples/tui/inter-process-communication/fork/forkprimer/forkprimer.asm	ipc/forkprimer	examples/ipc/forkprimer	COMPLETE
+x86_64/examples/tui/inter-process-communication/execve/exeapp1/hello.asm	ipc/hello	examples/ipc/hello	COMPLETE
+x86_64/examples/tui/inter-process-communication/message-queues/kirk.asm	ipc/kirk	examples/ipc/queues	COMPLETE
+x86_64/examples/tui/inter-process-communication/file-locking/lockdemo.asm	ipc/lockdemo	examples/ipc/lockdemo	COMPLETE
+nasm-review/examples/interprocess-communication/notify/notify.s	ipc/notify	examples/ipc/notify	COMPLETE
+nasm-archive/examples/interprocess-communication/notify/notify.asm	ipc/notify	examples/ipc/notify	COMPLETE
+x86_64/examples/tui/basics/notify/notify.asm	ipc/notify	examples/ipc/notify	COMPLETE
+nasm-review/examples/interprocess-communication/pipedemo1.s	ipc/pipedemo1	examples/ipc/pipedemo1	COMPLETE
+nasm-archive/examples/interprocess-communication/pipedemo1.asm	ipc/pipedemo1	examples/ipc/pipedemo1	COMPLETE
+x86_64/examples/tui/inter-process-communication/pipes/pipedemo1/pipedemo1.asm	ipc/pipedemo1	examples/ipc/pipedemo1	COMPLETE
+nasm-review/examples/interprocess-communication/pipedemo2.s	ipc/pipedemo2	examples/ipc/pipedemo2	COMPLETE
+nasm-archive/examples/interprocess-communication/pipedemo2.asm	ipc/pipedemo2	examples/ipc/pipedemo2	COMPLETE
+x86_64/examples/tui/inter-process-communication/pipes/pipedemo2/pipedemo2.asm	ipc/pipedemo2	examples/ipc/pipedemo2	COMPLETE
+nasm-review/examples/interprocess-communication/pipedemo3.s	ipc/pipedemo3	examples/ipc/pipedemo3	COMPLETE
+nasm-archive/examples/interprocess-communication/pipedemo3.asm	ipc/pipedemo3	examples/ipc/pipedemo3	COMPLETE
+x86_64/examples/tui/inter-process-communication/pipes/pipedemo3/pipedemo3.asm	ipc/pipedemo3	examples/ipc/pipedemo3	COMPLETE
+nasm-review/examples/interprocess-communication/pipedemo4.s	ipc/pipedemo4	examples/ipc/pipedemo4	COMPLETE
+nasm-archive/examples/interprocess-communication/pipedemo4.asm	ipc/pipedemo4	examples/ipc/pipedemo4	COMPLETE
+x86_64/examples/tui/inter-process-communication/pipes/pipedemo4/pipedemo4.asm	ipc/pipedemo4	examples/ipc/pipedemo4	COMPLETE
+nasm-review/examples/interprocess-communication/pipedemo5.s	ipc/pipedemo5	examples/ipc/pipedemo5	COMPLETE
+nasm-archive/examples/interprocess-communication/pipedemo5.asm	ipc/pipedemo5	examples/ipc/pipedemo5	COMPLETE
+x86_64/examples/tui/inter-process-communication/pipes/pipedemo5/pipedemo5.asm	ipc/pipedemo5	examples/ipc/pipedemo5	COMPLETE
+nasm-review/examples/interprocess-communication/pipedemo6.s	ipc/pipedemo6	examples/ipc/pipedemo6	COMPLETE
+nasm-archive/examples/interprocess-communication/pipedemo6.asm	ipc/pipedemo6	examples/ipc/pipedemo6	COMPLETE
+x86_64/examples/tui/inter-process-communication/pipes/pipedemo6/pipedemo6.asm	ipc/pipedemo6	examples/ipc/pipedemo6	COMPLETE
+x86_64/examples/tui/inter-process-communication/semaphores/sem-demo/semdemo.asm	ipc/semdemo	examples/ipc/semaphores	COMPLETE
+x86_64/examples/tui/inter-process-communication/semaphores/sem-demo/semrm.asm	ipc/semrm	examples/ipc/semaphores	COMPLETE
+nasm-review/examples/interprocess-communication/sigfpe.s	ipc/sigfpe	examples/ipc/sigfpe	COMPLETE
+nasm-archive/examples/interprocess-communication/sigfpe.asm	ipc/sigfpe	examples/ipc/sigfpe	COMPLETE
+x86_64/examples/tui/inter-process-communication/signals/sigFPE/sigfpe.asm	ipc/sigfpe	examples/ipc/sigfpe	COMPLETE
+x86_64/examples/tui/inter-process-communication/signals/sigint/sigint.asm	ipc/sigint	examples/ipc/sigint	COMPLETE
+x86_64/examples/tui/inter-process-communication/signals/sigusr1/sigusr.asm	ipc/sigusr	examples/ipc/sigusr	COMPLETE
+x86_64/examples/tui/inter-process-communication/fifos-named-pipes/speak.asm	ipc/speak	examples/ipc/fifo	COMPLETE
+x86_64/examples/tui/inter-process-communication/message-queues/spock.asm	ipc/spock	examples/ipc/queues	COMPLETE
+nasm-review/examples/interprocess-communication/threads.s	ipc/threads	examples/ipc/threads	COMPLETE
+nasm-archive/examples/interprocess-communication/threads.asm	ipc/threads	examples/ipc/threads	COMPLETE
+x86_64/examples/tui/inter-process-communication/threads/threads.asm	ipc/threads	examples/ipc/threads	COMPLETE
+x86_64/examples/tui/inter-process-communication/fifos-named-pipes/tick.asm	ipc/tick	examples/ipc/fifo	COMPLETE
+x86_64/lib/conversion/bcd2ascii_uint128.s	lib/conversion/bcd2ascii	lib/conversion/bcd2ascii.s	COMPLETE
+x86_64/lib/conversion/bcd2ascii_uint16.s	lib/conversion/bcd2ascii	lib/conversion/bcd2ascii.s	COMPLETE
+x86_64/lib/conversion/bcd2ascii_uint256.s	lib/conversion/bcd2ascii	lib/conversion/bcd2ascii.s	COMPLETE
+x86_64/lib/conversion/bcd2ascii_uint32.s	lib/conversion/bcd2ascii	lib/conversion/bcd2ascii.s	COMPLETE
+x86_64/lib/conversion/bcd2ascii_uint4.s	lib/conversion/bcd2ascii	lib/conversion/bcd2ascii.s	COMPLETE
+x86_64/lib/conversion/bcd2ascii_uint64.s	lib/conversion/bcd2ascii	lib/conversion/bcd2ascii.s	COMPLETE
+x86_64/lib/conversion/bcd2ascii_uint8.s	lib/conversion/bcd2ascii	lib/conversion/bcd2ascii.s	COMPLETE
+x86_64/lib/conversion/bcd2bin_uint128.s	lib/conversion/bcd2bin_uint128	lib/conversion/bcd2bin_uint128.s	COMPLETE
+x86_64/lib/conversion/bcd2bin_uint16.s	lib/conversion/bcd2bin_uint16	lib/conversion/bcd2bin_uint16.s	COMPLETE
+x86_64/lib/conversion/bcd2bin_uint32.s	lib/conversion/bcd2bin_uint32	lib/conversion/bcd2bin_uint32.s	COMPLETE
+x86_64/lib/conversion/bcd2bin_uint4.s	lib/conversion/bcd2bin_uint4	lib/conversion/bcd2bin_uint4.s	COMPLETE
+x86_64/lib/conversion/bcd2bin_uint64.s	lib/conversion/bcd2bin_uint64	lib/conversion/bcd2bin_uint64.s	COMPLETE
+x86_64/lib/conversion/bcd2bin_uint8.s	lib/conversion/bcd2bin_uint8	lib/conversion/bcd2bin_uint8.s	COMPLETE
+x86_64/lib/conversion/bin2bcd_big.s	lib/conversion/bin2bcd_big	lib/conversion/bin2bcd_big.s	COMPLETE
+x86_64/lib/conversion/bin2bcd_uint128.s	lib/conversion/bin2bcd_uint128	lib/conversion/bin2bcd_lanes.s	COMPLETE
+x86_64/lib/conversion/bin2bcd_uint16.s	lib/conversion/bin2bcd_uint16	lib/conversion/bin2bcd.s;lib/conversion/bin2bcd_lanes.s	COMPLETE
+x86_64/lib/conversion/bin2bcd_uint32.s	lib/conversion/bin2bcd_uint16	lib/conversion/bin2bcd.s;lib/conversion/bin2bcd_lanes.s	COMPLETE
+x86_64/lib/conversion/bcd2bin_uint256.s	lib/conversion/bin2bcd_uint256	lib/conversion/bin2bcd_lanes.s	COMPLETE
+x86_64/lib/conversion/bin2bcd_uint256.s	lib/conversion/bin2bcd_uint256	lib/conversion/bin2bcd_lanes.s	COMPLETE
+x86_64/lib/conversion/bin2bcd_uint4.s	lib/conversion/bin2bcd_uint4	lib/conversion/bin2bcd.s	COMPLETE
+x86_64/lib/conversion/bin2bcd_uint64.s	lib/conversion/bin2bcd_uint64	lib/conversion/bin2bcd.s;lib/conversion/bin2bcd_lanes.s	COMPLETE
+x86_64/lib/conversion/bin2bcd_uint8.s	lib/conversion/bin2bcd_uint8	lib/conversion/bin2bcd.s	COMPLETE
+x86_64/lib/conversion/bin2bcdU_uint128.s	lib/conversion/bin2bcd_uint8_unpacked	lib/conversion/bin2bcdU.s	COMPLETE
+x86_64/lib/conversion/bin2bcdU_uint256.s	lib/conversion/bin2bcd_uint8_unpacked	lib/conversion/bin2bcdU.s	COMPLETE
+x86_64/lib/conversion/bin2bcdP_uint16.s	lib/conversion/bin2bcdp_uint16	lib/conversion/bin2bcdP.s	COMPLETE
+x86_64/lib/conversion/bin2bcdP_uint32.s	lib/conversion/bin2bcdp_uint32	lib/conversion/bin2bcdP.s	COMPLETE
+x86_64/lib/conversion/bin2bcdP_uint4.s	lib/conversion/bin2bcdp_uint4	lib/conversion/bin2bcdP.s	COMPLETE
+x86_64/lib/conversion/bin2bcdP_uint64.s	lib/conversion/bin2bcdp_uint64	lib/conversion/bin2bcdP.s	COMPLETE
+x86_64/lib/conversion/bin2bcdP_uint128.s	lib/conversion/bin2bcdp_uint8	lib/conversion/bin2bcdP.s	COMPLETE
+x86_64/lib/conversion/bin2bcdP_uint256.s	lib/conversion/bin2bcdp_uint8	lib/conversion/bin2bcdP.s	COMPLETE
+x86_64/lib/conversion/bin2bcdP_uint8.s	lib/conversion/bin2bcdp_uint8	lib/conversion/bin2bcdP.s	COMPLETE
+x86_64/lib/conversion/bin2bcdU_uint16.s	lib/conversion/bin2bcdu_uint16	lib/conversion/bin2bcdU.s	COMPLETE
+x86_64/lib/conversion/bin2bcdU_uint32.s	lib/conversion/bin2bcdu_uint32	lib/conversion/bin2bcdU.s	COMPLETE
+x86_64/lib/conversion/bin2bcdU_uint4.s	lib/conversion/bin2bcdu_uint4	lib/conversion/bin2bcdU.s	COMPLETE
+x86_64/lib/conversion/bin2bcdU_uint64.s	lib/conversion/bin2bcdu_uint64	lib/conversion/bin2bcdU.s	COMPLETE
+x86_64/lib/conversion/bin2bcdU_uint8.s	lib/conversion/bin2bcdu_uint8	lib/conversion/bin2bcdU.s	COMPLETE
+x86_64/lib/conversion/bin2hex_uint128.s	lib/conversion/bin2hex_uint128	lib/conversion/bin2hex_vectors.s	COMPLETE
+x86_64/lib/conversion/bin2hex_uint256.s	lib/conversion/bin2hex_uint256	lib/conversion/bin2hex_vectors.s	COMPLETE
+x86_64/lib/conversion/bin2hexascii_uint128.s	lib/conversion/bin2hexascii_uint128	lib/conversion/bin2hex_vectors.s	COMPLETE
+x86_64/lib/conversion/bin2hexascii_uint16.s	lib/conversion/bin2hexascii_uint16	lib/conversion/bin2hexascii.s	COMPLETE
+x86_64/lib/conversion/bin2hexascii_uint256.s	lib/conversion/bin2hexascii_uint256	lib/conversion/bin2hex_vectors.s	COMPLETE
+x86_64/lib/conversion/bin2hexascii_uint32.s	lib/conversion/bin2hexascii_uint32	lib/conversion/bin2hexascii.s	COMPLETE
+x86_64/lib/conversion/bin2hexascii_uint4.s	lib/conversion/bin2hexascii_uint4	lib/conversion/bin2hexascii.s;lib/conversion/bin2hexascii_uint8.s;lib/conversion/bin2hex_vectors.s	COMPLETE
+x86_64/lib/conversion/bin2hexascii_uint64.s	lib/conversion/bin2hexascii_uint64	lib/conversion/bin2hexascii.s	COMPLETE
+x86_64/lib/conversion/bin2hexascii_uint8.s	lib/conversion/bin2hexascii_uint8	lib/conversion/bin2hexascii_uint8.s	COMPLETE
+x86_64/lib/conversion/u64toa.s	lib/conversion/u64toa	lib/conversion/u64toa.s	COMPLETE
+x86_64/lib/conversion/u64tobin.s	lib/conversion/u64tobin	lib/conversion/u64tobin.s	COMPLETE
+x86_64/lib/conversion/u64tohex.s	lib/conversion/u64tohex	lib/conversion/u64tohex.s	COMPLETE
+x86_64/lib/io/print_stringz.s	lib/io/print_stringz	lib/io/print_stringz.s;lib/io/write_span.s	COMPLETE
+x86_64/lib/io/print_uint8array.s	lib/io/print_uint8array	lib/io/print_uint8array.s;lib/io/write_span.s	COMPLETE
+nasm-review/examples/conversion-routines/bytebcd2ascii.s	lib/legacy/bytebcd2ascii	lib/conversion/bcd2ascii.s	COMPLETE
+nasm-archive/examples/conversion-routines/bytebcd2ascii.asm	lib/legacy/bytebcd2ascii	lib/conversion/bcd2ascii.s	COMPLETE
+nasm-review/snippets/Conversion-routines/Number-bases/bytebcd2ascii.s	lib/legacy/bytebcd2ascii	lib/conversion/bcd2ascii.s	COMPLETE
+nasm-archive/snippets/Conversion-routines/Number-bases/bytebcd2ascii.asm	lib/legacy/bytebcd2ascii	lib/conversion/bcd2ascii.s	COMPLETE
+nasm-review/examples/conversion-routines/bytebcd2bin.s	lib/legacy/bytebcd2bin	lib/conversion/bcd_reverse.s	COMPLETE
+nasm-archive/examples/conversion-routines/bytebcd2bin.asm	lib/legacy/bytebcd2bin	lib/conversion/bcd_reverse.s	COMPLETE
+nasm-review/snippets/Conversion-routines/Number-bases/bytebcd2bin.s	lib/legacy/bytebcd2bin	lib/conversion/bcd_reverse.s	COMPLETE
+nasm-archive/snippets/Conversion-routines/Number-bases/bytebcd2bin.asm	lib/legacy/bytebcd2bin	lib/conversion/bcd_reverse.s	COMPLETE
+nasm-review/examples/conversion-routines/bytebin2bcd.s	lib/legacy/bytebin2bcd	lib/conversion/bcd_rotate.s	COMPLETE
+nasm-archive/examples/conversion-routines/bytebin2bcd.asm	lib/legacy/bytebin2bcd	lib/conversion/bcd_rotate.s	COMPLETE
+nasm-review/snippets/Conversion-routines/Number-bases/bytebin2bcd.s	lib/legacy/bytebin2bcd	lib/conversion/bcd_rotate.s	COMPLETE
+nasm-archive/snippets/Conversion-routines/Number-bases/bytebin2bcd.asm	lib/legacy/bytebin2bcd	lib/conversion/bcd_rotate.s	COMPLETE
+nasm-review/examples/conversion-routines/bytebin2hexascii.s	lib/legacy/bytebin2hexascii	lib/conversion/hex_legacy.s	COMPLETE
+nasm-archive/examples/conversion-routines/bytebin2hexascii.asm	lib/legacy/bytebin2hexascii	lib/conversion/hex_legacy.s	COMPLETE
+nasm-review/snippets/Conversion-routines/Number-bases/bytebin2hexascii.s	lib/legacy/bytebin2hexascii	lib/conversion/hex_legacy.s	COMPLETE
+nasm-archive/snippets/Conversion-routines/Number-bases/bytebin2hexascii.asm	lib/legacy/bytebin2hexascii	lib/conversion/hex_legacy.s	COMPLETE
+nasm-review/examples/conversion-routines/dwordbcd2ascii.s	lib/legacy/dwordbcd2ascii	lib/conversion/bcd2ascii.s	COMPLETE
+nasm-archive/examples/conversion-routines/dwordbcd2ascii.asm	lib/legacy/dwordbcd2ascii	lib/conversion/bcd2ascii.s	COMPLETE
+nasm-review/snippets/Conversion-routines/Number-bases/dwordbcd2ascii.s	lib/legacy/dwordbcd2ascii	lib/conversion/bcd2ascii.s	COMPLETE
+nasm-archive/snippets/Conversion-routines/Number-bases/dwordbcd2ascii.asm	lib/legacy/dwordbcd2ascii	lib/conversion/bcd2ascii.s	COMPLETE
+nasm-review/examples/conversion-routines/dwordbcd2bin.s	lib/legacy/dwordbcd2bin	lib/conversion/bcd_reverse.s	COMPLETE
+nasm-archive/examples/conversion-routines/dwordbcd2bin.asm	lib/legacy/dwordbcd2bin	lib/conversion/bcd_reverse.s	COMPLETE
+nasm-review/snippets/Conversion-routines/Number-bases/dwordbcd2bin.s	lib/legacy/dwordbcd2bin	lib/conversion/bcd_reverse.s	COMPLETE
+nasm-archive/snippets/Conversion-routines/Number-bases/dwordbcd2bin.asm	lib/legacy/dwordbcd2bin	lib/conversion/bcd_reverse.s	COMPLETE
+nasm-review/examples/conversion-routines/dwordbin2bcd.s	lib/legacy/dwordbin2bcd	lib/conversion/bcd_rotate.s	COMPLETE
+nasm-archive/examples/conversion-routines/dwordbin2bcd.asm	lib/legacy/dwordbin2bcd	lib/conversion/bcd_rotate.s	COMPLETE
+nasm-review/snippets/Conversion-routines/Number-bases/dwordbin2bcd.s	lib/legacy/dwordbin2bcd	lib/conversion/bcd_rotate.s	COMPLETE
+nasm-archive/snippets/Conversion-routines/Number-bases/dwordbin2bcd.asm	lib/legacy/dwordbin2bcd	lib/conversion/bcd_rotate.s	COMPLETE
+nasm-review/examples/conversion-routines/dwordbin2hexascii.s	lib/legacy/dwordbin2hexascii	lib/conversion/hex_legacy.s	COMPLETE
+nasm-archive/examples/conversion-routines/dwordbin2hexascii.asm	lib/legacy/dwordbin2hexascii	lib/conversion/hex_legacy.s	COMPLETE
+nasm-review/snippets/Conversion-routines/Number-bases/dwordbin2hexascii.s	lib/legacy/dwordbin2hexascii	lib/conversion/hex_legacy.s	COMPLETE
+nasm-archive/snippets/Conversion-routines/Number-bases/dwordbin2hexascii.asm	lib/legacy/dwordbin2hexascii	lib/conversion/hex_legacy.s	COMPLETE
+nasm-review/examples/conversion-routines/fpubcd2hex.s	lib/legacy/fpubcd2hex	lib/conversion/bcd_x87.s	COMPLETE
+nasm-archive/examples/conversion-routines/fpubcd2hex.asm	lib/legacy/fpubcd2hex	lib/conversion/bcd_x87.s	COMPLETE
+nasm-review/snippets/Conversion-routines/Number-bases/fpubcd2hex.s	lib/legacy/fpubcd2hex	lib/conversion/bcd_x87.s	COMPLETE
+nasm-archive/snippets/Conversion-routines/Number-bases/fpubcd2hex.asm	lib/legacy/fpubcd2hex	lib/conversion/bcd_x87.s	COMPLETE
+nasm-review/examples/conversion-routines/fpuhex2bcd.s	lib/legacy/fpuhex2bcd	lib/conversion/bcd_x87.s	COMPLETE
+nasm-archive/examples/conversion-routines/fpuhex2bcd.asm	lib/legacy/fpuhex2bcd	lib/conversion/bcd_x87.s	COMPLETE
+nasm-review/snippets/Conversion-routines/Number-bases/fpuhex2bcd.s	lib/legacy/fpuhex2bcd	lib/conversion/bcd_x87.s	COMPLETE
+nasm-archive/snippets/Conversion-routines/Number-bases/fpuhex2bcd.asm	lib/legacy/fpuhex2bcd	lib/conversion/bcd_x87.s	COMPLETE
+nasm-review/examples/conversion-routines/nibblebcd2ascii.s	lib/legacy/nibblebcd2ascii	lib/conversion/bcd2ascii.s	COMPLETE
+nasm-archive/examples/conversion-routines/nibblebcd2ascii.asm	lib/legacy/nibblebcd2ascii	lib/conversion/bcd2ascii.s	COMPLETE
+nasm-review/snippets/Conversion-routines/Number-bases/nibblebcd2ascii.s	lib/legacy/nibblebcd2ascii	lib/conversion/bcd2ascii.s	COMPLETE
+nasm-archive/snippets/Conversion-routines/Number-bases/nibblebcd2ascii.asm	lib/legacy/nibblebcd2ascii	lib/conversion/bcd2ascii.s	COMPLETE
+nasm-review/examples/conversion-routines/nibblebcd2bin.s	lib/legacy/nibblebcd2bin	lib/conversion/bcd_reverse.s	COMPLETE
+nasm-archive/examples/conversion-routines/nibblebcd2bin.asm	lib/legacy/nibblebcd2bin	lib/conversion/bcd_reverse.s	COMPLETE
+nasm-review/snippets/Conversion-routines/Number-bases/nibblebcd2bin.s	lib/legacy/nibblebcd2bin	lib/conversion/bcd_reverse.s	COMPLETE
+nasm-archive/snippets/Conversion-routines/Number-bases/nibblebcd2bin.asm	lib/legacy/nibblebcd2bin	lib/conversion/bcd_reverse.s	COMPLETE
+nasm-review/examples/conversion-routines/nibblebin2bcd.s	lib/legacy/nibblebin2bcd	lib/conversion/bcd_rotate.s	COMPLETE
+nasm-archive/examples/conversion-routines/nibblebin2bcd.asm	lib/legacy/nibblebin2bcd	lib/conversion/bcd_rotate.s	COMPLETE
+nasm-review/snippets/Conversion-routines/Number-bases/nibblebin2bcd.s	lib/legacy/nibblebin2bcd	lib/conversion/bcd_rotate.s	COMPLETE
+nasm-archive/snippets/Conversion-routines/Number-bases/nibblebin2bcd.asm	lib/legacy/nibblebin2bcd	lib/conversion/bcd_rotate.s	COMPLETE
+nasm-review/examples/conversion-routines/nibblebin2hexascii.s	lib/legacy/nibblebin2hexascii	lib/conversion/hex_legacy.s	COMPLETE
+nasm-archive/examples/conversion-routines/nibblebin2hexascii.asm	lib/legacy/nibblebin2hexascii	lib/conversion/hex_legacy.s	COMPLETE
+nasm-review/snippets/Conversion-routines/Number-bases/nibblebin2hexascii.s	lib/legacy/nibblebin2hexascii	lib/conversion/hex_legacy.s	COMPLETE
+nasm-archive/snippets/Conversion-routines/Number-bases/nibblebin2hexascii.asm	lib/legacy/nibblebin2hexascii	lib/conversion/hex_legacy.s	COMPLETE
+nasm-review/examples/conversion-routines/qwordbcd2ascii.s	lib/legacy/qwordbcd2ascii	lib/conversion/bcd2ascii.s	COMPLETE
+nasm-archive/examples/conversion-routines/qwordbcd2ascii.asm	lib/legacy/qwordbcd2ascii	lib/conversion/bcd2ascii.s	COMPLETE
+nasm-review/snippets/Conversion-routines/Number-bases/qwordbcd2ascii.s	lib/legacy/qwordbcd2ascii	lib/conversion/bcd2ascii.s	COMPLETE
+nasm-archive/snippets/Conversion-routines/Number-bases/qwordbcd2ascii.asm	lib/legacy/qwordbcd2ascii	lib/conversion/bcd2ascii.s	COMPLETE
+nasm-review/examples/conversion-routines/qwordbcd2bin.s	lib/legacy/qwordbcd2bin	lib/conversion/bcd_reverse.s	COMPLETE
+nasm-archive/examples/conversion-routines/qwordbcd2bin.asm	lib/legacy/qwordbcd2bin	lib/conversion/bcd_reverse.s	COMPLETE
+nasm-review/snippets/Conversion-routines/Number-bases/qwordbcd2bin.s	lib/legacy/qwordbcd2bin	lib/conversion/bcd_reverse.s	COMPLETE
+nasm-archive/snippets/Conversion-routines/Number-bases/qwordbcd2bin.asm	lib/legacy/qwordbcd2bin	lib/conversion/bcd_reverse.s	COMPLETE
+nasm-review/examples/conversion-routines/qwordbin2bcd.s	lib/legacy/qwordbin2bcd	lib/conversion/bcd_rotate.s	COMPLETE
+nasm-archive/examples/conversion-routines/qwordbin2bcd.asm	lib/legacy/qwordbin2bcd	lib/conversion/bcd_rotate.s	COMPLETE
+nasm-review/snippets/Conversion-routines/Number-bases/qwordbin2bcd.s	lib/legacy/qwordbin2bcd	lib/conversion/bcd_rotate.s	COMPLETE
+nasm-archive/snippets/Conversion-routines/Number-bases/qwordbin2bcd.asm	lib/legacy/qwordbin2bcd	lib/conversion/bcd_rotate.s	COMPLETE
+nasm-review/examples/conversion-routines/qwordbin2hexascii.s	lib/legacy/qwordbin2hexascii	lib/conversion/hex_legacy.s	COMPLETE
+nasm-archive/examples/conversion-routines/qwordbin2hexascii.asm	lib/legacy/qwordbin2hexascii	lib/conversion/hex_legacy.s	COMPLETE
+nasm-review/snippets/Conversion-routines/Number-bases/qwordbin2hexascii.s	lib/legacy/qwordbin2hexascii	lib/conversion/hex_legacy.s	COMPLETE
+nasm-archive/snippets/Conversion-routines/Number-bases/qwordbin2hexascii.asm	lib/legacy/qwordbin2hexascii	lib/conversion/hex_legacy.s	COMPLETE
+nasm-review/examples/conversion-routines/switchcase.s	lib/legacy/switchcase	lib/strings/switchcase.s	COMPLETE
+nasm-archive/examples/conversion-routines/switchcase.asm	lib/legacy/switchcase	lib/strings/switchcase.s	COMPLETE
+nasm-review/snippets/Conversion-routines/Strings/switchcase.s	lib/legacy/switchcase	lib/strings/switchcase.s	COMPLETE
+nasm-archive/snippets/Conversion-routines/Strings/switchcase.asm	lib/legacy/switchcase	lib/strings/switchcase.s	COMPLETE
+nasm-review/examples/conversion-routines/tolower.s	lib/legacy/tolower	lib/strings/tolower.s	COMPLETE
+nasm-archive/examples/conversion-routines/tolower.asm	lib/legacy/tolower	lib/strings/tolower.s	COMPLETE
+nasm-review/snippets/Conversion-routines/Strings/tolower.s	lib/legacy/tolower	lib/strings/tolower.s	COMPLETE
+nasm-archive/snippets/Conversion-routines/Strings/tolower.asm	lib/legacy/tolower	lib/strings/tolower.s	COMPLETE
+nasm-review/examples/conversion-routines/toupper.s	lib/legacy/toupper	lib/strings/toupper.s	COMPLETE
+nasm-archive/examples/conversion-routines/toupper.asm	lib/legacy/toupper	lib/strings/toupper.s	COMPLETE
+nasm-review/snippets/Conversion-routines/Strings/toupper.s	lib/legacy/toupper	lib/strings/toupper.s	COMPLETE
+nasm-archive/snippets/Conversion-routines/Strings/toupper.asm	lib/legacy/toupper	lib/strings/toupper.s	COMPLETE
+nasm-review/examples/conversion-routines/wordbcd2ascii.s	lib/legacy/wordbcd2ascii	lib/conversion/bcd2ascii.s	COMPLETE
+nasm-archive/examples/conversion-routines/wordbcd2ascii.asm	lib/legacy/wordbcd2ascii	lib/conversion/bcd2ascii.s	COMPLETE
+nasm-review/snippets/Conversion-routines/Number-bases/wordbcd2ascii.s	lib/legacy/wordbcd2ascii	lib/conversion/bcd2ascii.s	COMPLETE
+nasm-archive/snippets/Conversion-routines/Number-bases/wordbcd2ascii.asm	lib/legacy/wordbcd2ascii	lib/conversion/bcd2ascii.s	COMPLETE
+nasm-review/examples/conversion-routines/wordbcd2bin.s	lib/legacy/wordbcd2bin	lib/conversion/bcd_reverse.s	COMPLETE
+nasm-archive/examples/conversion-routines/wordbcd2bin.asm	lib/legacy/wordbcd2bin	lib/conversion/bcd_reverse.s	COMPLETE
+nasm-review/snippets/Conversion-routines/Number-bases/wordbcd2bin.s	lib/legacy/wordbcd2bin	lib/conversion/bcd_reverse.s	COMPLETE
+nasm-archive/snippets/Conversion-routines/Number-bases/wordbcd2bin.asm	lib/legacy/wordbcd2bin	lib/conversion/bcd_reverse.s	COMPLETE
+nasm-review/examples/conversion-routines/wordbin2bcd.s	lib/legacy/wordbin2bcd	lib/conversion/bcd_rotate.s	COMPLETE
+nasm-archive/examples/conversion-routines/wordbin2bcd.asm	lib/legacy/wordbin2bcd	lib/conversion/bcd_rotate.s	COMPLETE
+nasm-review/snippets/Conversion-routines/Number-bases/wordbin2bcd.s	lib/legacy/wordbin2bcd	lib/conversion/bcd_rotate.s	COMPLETE
+nasm-archive/snippets/Conversion-routines/Number-bases/wordbin2bcd.asm	lib/legacy/wordbin2bcd	lib/conversion/bcd_rotate.s	COMPLETE
+nasm-review/examples/conversion-routines/wordbin2hexascii.s	lib/legacy/wordbin2hexascii	lib/conversion/hex_legacy.s	COMPLETE
+nasm-archive/examples/conversion-routines/wordbin2hexascii.asm	lib/legacy/wordbin2hexascii	lib/conversion/hex_legacy.s	COMPLETE
+nasm-review/snippets/Conversion-routines/Number-bases/wordbin2hexascii.s	lib/legacy/wordbin2hexascii	lib/conversion/hex_legacy.s	COMPLETE
+nasm-archive/snippets/Conversion-routines/Number-bases/wordbin2hexascii.asm	lib/legacy/wordbin2hexascii	lib/conversion/hex_legacy.s	COMPLETE
+x86_64/lib/math/fisher_yates_shuffle.s	lib/math/fisher_yates_shuffle	lib/math/fisher_yates_shuffle.s	COMPLETE
+x86_64/lib/math/merge_shuffle.s	lib/math/merge_shuffle	lib/math/merge_shuffle.s	COMPLETE
+x86_64/lib/math/nlz.s	lib/math/nlz	lib/math/nlz.s	COMPLETE
+x86_64/lib/math/popcount.s	lib/math/popcount	lib/math/popcount.s	COMPLETE
+x86_64/lib/math/sattolo_shuffle.s	lib/math/sattolo_shuffle	lib/math/sattolo_shuffle.s	COMPLETE
+x86_64/lib/math/signed_rotate.s	lib/math/signed_rotate	lib/math/signed_rotate.s	COMPLETE
+x86_64/lib/strings/strlen.s	lib/strings/strlen	lib/strings/strlen.s	COMPLETE
+x86_64/lib/strings/switchcase_gpr.s	lib/strings/switchcase_gpr	lib/strings/switchcase_gpr.s	COMPLETE
+x86_64/lib/strings/switchcase_xmm.s	lib/strings/switchcase_xmm	lib/strings/switchcase_xmm.s	COMPLETE
+x86_64/lib/strings/switchcase_xmm.s	lib/strings/switchcase_xmm	lib/strings/switchcase_branch.s	COMPLETE: original scalar branch
+x86_64/lib/strings/switchcase_ymm.s	lib/strings/switchcase_ymm	lib/strings/switchcase_ymm.s	COMPLETE
+x86_64/lib/strings/switchcase_zmm.s	lib/strings/switchcase_zmm	lib/strings/switchcase_zmm.s	COMPLETE
+x86_64/lib/strings/tolower_gpr.s	lib/strings/tolower_gpr	lib/strings/tolower_gpr.s	COMPLETE
+x86_64/lib/strings/tolower_xmm.s	lib/strings/tolower_xmm	lib/strings/tolower_xmm.s	COMPLETE
+x86_64/lib/strings/tolower_ymm.s	lib/strings/tolower_ymm	lib/strings/tolower_ymm.s	COMPLETE
+x86_64/lib/strings/tolower_zmm.s	lib/strings/tolower_zmm	lib/strings/tolower_zmm.s	COMPLETE
+x86_64/lib/strings/toupper_gpr.s	lib/strings/toupper_gpr	lib/strings/toupper_gpr.s	COMPLETE
+x86_64/lib/strings/toupper_xmm.s	lib/strings/toupper_xmm	lib/strings/toupper_xmm.s	COMPLETE
+x86_64/lib/strings/toupper_ymm.s	lib/strings/toupper_ymm	lib/strings/toupper_ymm.s	COMPLETE
+x86_64/lib/strings/toupper_zmm.s	lib/strings/toupper_zmm	lib/strings/toupper_zmm.s	COMPLETE
+nasm-review/libraries/source/datetime/daysinmonth.s	lib/system/daysinmonth	lib/time/daysinmonth.s	COMPLETE
+nasm-archive/libraries/source/datetime/daysinmonth.asm	lib/system/daysinmonth	lib/time/daysinmonth.s	COMPLETE
+nasm-review/libraries/source/c/ftok.s	lib/system/ftok	lib/system/ftok.s	COMPLETE
+nasm-archive/libraries/source/c/ftok.asm	lib/system/ftok	lib/system/ftok.s	COMPLETE
+nasm-review/snippets/C-CPP/ftok.s	lib/system/ftok	lib/system/ftok.s	COMPLETE
+nasm-archive/snippets/C-CPP/ftok.asm	lib/system/ftok	lib/system/ftok.s	COMPLETE
+x86_64/examples/library/System.Ftok/ftok.asm	lib/system/ftok	lib/system/ftok.s	COMPLETE
+x86_64/examples/tui/basics/ftok/ftok.asm	lib/system/ftok	lib/system/ftok.s	COMPLETE
+nasm-review/libraries/source/datetime/leapyear.s	lib/system/leapyear	lib/time/leapyear.s	COMPLETE
+nasm-archive/libraries/source/datetime/leapyear.asm	lib/system/leapyear	lib/time/leapyear.s	COMPLETE
+nasm-review/libraries/source/c/pagesize.s	lib/system/pagesize	lib/system/pagesize.s	COMPLETE
+nasm-archive/libraries/source/c/pagesize.asm	lib/system/pagesize	lib/system/pagesize.s	COMPLETE
+nasm-review/snippets/C-CPP/pagesize.s	lib/system/pagesize	lib/system/pagesize.s	COMPLETE
+nasm-archive/snippets/C-CPP/pagesize.asm	lib/system/pagesize	lib/system/pagesize.s	COMPLETE
+x86_64/examples/library/System.Pagesize/pagesize.asm	lib/system/pagesize	lib/system/pagesize.s	COMPLETE
+nasm-review/libraries/source/datetime/quadrimester.s	lib/system/quadrimester	lib/time/quadrimester.s	COMPLETE
+nasm-archive/libraries/source/datetime/quadrimester.asm	lib/system/quadrimester	lib/time/quadrimester.s	COMPLETE
+nasm-review/libraries/source/datetime/semester.s	lib/system/semester	lib/time/semester.s	COMPLETE
+nasm-archive/libraries/source/datetime/semester.asm	lib/system/semester	lib/time/semester.s	COMPLETE
+nasm-review/libraries/source/datetime/shiftedmonth.s	lib/system/shiftedmonth	lib/time/shiftedmonth.s	COMPLETE
+nasm-archive/libraries/source/datetime/shiftedmonth.asm	lib/system/shiftedmonth	lib/time/shiftedmonth.s	COMPLETE
+nasm-review/libraries/source/system/sleep.s	lib/system/sleep	lib/system/sleep.s	COMPLETE
+nasm-archive/libraries/source/system/sleep.asm	lib/system/sleep	lib/system/sleep.s	COMPLETE
+x86_64/examples/library/System.Sleep/sleep.asm	lib/system/sleep	lib/system/sleep.s	COMPLETE
+x86_64/examples/tui/basics/sleep/sleep.asm	tui/basics/sleep	examples/tui/basics/sleep	COMPLETE
+nasm-review/libraries/source/datetime/trimester.s	lib/system/trimester	lib/time/trimester.s	COMPLETE
+nasm-archive/libraries/source/datetime/trimester.asm	lib/system/trimester	lib/time/trimester.s	COMPLETE
+x86_64/lib/time/daysinmonth.s	lib/time/daysinmonth	lib/time/daysinmonth.s	COMPLETE
+x86_64/lib/time/leapyear.s	lib/time/leapyear	lib/time/leapyear.s	COMPLETE
+x86_64/lib/time/quadrimester.s	lib/time/quadrimester	lib/time/quadrimester.s	COMPLETE
+x86_64/lib/time/semester.s	lib/time/semester	lib/time/semester.s	COMPLETE
+x86_64/lib/time/shiftedmonth.s	lib/time/shiftedmonth	lib/time/shiftedmonth.s	COMPLETE
+x86_64/lib/time/trimester.s	lib/time/trimester	lib/time/trimester.s	COMPLETE
+x86_64/lib/time/weekend.s	lib/time/weekend	lib/time/weekend.s	COMPLETE
+x86_64/examples/tui/basics/dynamic-library/hello.asm	libraries/dynamic-library	examples/libraries/dynamic-library	COMPLETE
+x86_64/examples/tui/basics/dynamic-library/libhello.asm	libraries/dynamic-library	examples/libraries/dynamic-library	COMPLETE
+nasm-review/examples/libraries/libexample.s	libraries/libexample	examples/libraries/libexample	COMPLETE
+nasm-archive/examples/libraries/libexample.asm	libraries/libexample	examples/libraries/libexample	COMPLETE
+x86_64/examples/tui/libraries/example/libexample.asm	libraries/libexample	examples/libraries/libexample	COMPLETE
+nasm-review/examples/libraries/shared/shared.s	libraries/shared	lib/shared	COMPLETE
+nasm-archive/examples/libraries/shared/shared.asm	libraries/shared	lib/shared	COMPLETE
+x86_64/examples/tui/libraries/shared/shared.asm	libraries/shared	lib/shared	COMPLETE
+nasm-review/examples/libraries/static/static.s	libraries/static	lib/static	COMPLETE
+nasm-archive/examples/libraries/static/static.asm	libraries/static	lib/static	COMPLETE
+x86_64/examples/tui/libraries/static/static.asm	libraries/static	lib/static	COMPLETE
+x86_64/examples/tui/basics/static-library/hello.asm	libraries/static-library	examples/libraries/static-library	COMPLETE
+x86_64/examples/tui/basics/static-library/libhello.asm	libraries/static-library	examples/libraries/static-library	COMPLETE
+nasm-review/examples/avx/avxAddArrays/addarrays.s	math/addarrays	lib/math/addarrays	COMPLETE
+nasm-archive/examples/avx/avxAddArrays/addarrays.asm	math/addarrays	lib/math/addarrays	COMPLETE
+x86_64/tui/math/addarrays/avx/avx_addarrays.s	math/addarrays-avx	lib/math/addarrays/avx_addarrays.s	COMPLETE
+x86_64/tui/math/addarrays/avx/main.s	math/addarrays-avx	examples/math/addarrays-avx	COMPLETE
+x86_64/tui/math/addarrays/avx2/avx2_addarrays.s	math/addarrays-avx2	lib/math/addarrays/avx2_addarrays.s	COMPLETE
+x86_64/tui/math/addarrays/avx2/main.s	math/addarrays-avx2	examples/math/addarrays-avx2	COMPLETE
+x86_64/tui/math/addarrays/avx512/avx512_addarrays.s	math/addarrays-avx512	lib/math/addarrays/avx512_addarrays.s	COMPLETE
+x86_64/tui/math/addarrays/avx512/main.s	math/addarrays-avx512	examples/math/addarrays-avx512	COMPLETE
+x86_64/tui/math/addarrays/fpu/fpu_addarrays.s	math/addarrays-fpu	lib/math/addarrays/fpu_addarrays.s	COMPLETE
+x86_64/tui/math/addarrays/fpu/main.s	math/addarrays-fpu	examples/math/addarrays-fpu	COMPLETE
+x86_64/tui/math/addarrays/gpr/gpr_addarrays.s	math/addarrays-gpr	lib/math/addarrays/gpr_addarrays.s	COMPLETE
+x86_64/tui/math/addarrays/gpr/main.s	math/addarrays-gpr	examples/math/addarrays-gpr	COMPLETE
+x86_64/tui/math/addarrays/multithread/avx2_addarrays_float.s	math/addarrays-multithread	lib/math/addarrays/avx2_addarrays_float.s	COMPLETE
+x86_64/tui/math/addarrays/multithread/avx2_thread_bridge.s	math/addarrays-multithread	examples/math/addarrays-multithread	COMPLETE
+x86_64/tui/math/addarrays/multithread/generate_data.s	math/addarrays-multithread	lib/math/addarrays/generate_data.s	COMPLETE
+x86_64/tui/math/addarrays/multithread/main_threaded.s	math/addarrays-multithread	examples/math/addarrays-multithread	COMPLETE
+x86_64/tui/math/addarrays/scalar/main.s	math/addarrays-scalar	examples/math/addarrays-scalar	COMPLETE
+x86_64/tui/math/addarrays/scalar/scalar_addarrays.s	math/addarrays-scalar	lib/math/addarrays/scalar_addarrays.s	COMPLETE
+x86_64/tui/math/addarrays/sse/main.s	math/addarrays-sse	examples/math/addarrays-sse	COMPLETE
+x86_64/tui/math/addarrays/sse/sse_addarrays.s	math/addarrays-sse	lib/math/addarrays/sse_addarrays.s	COMPLETE
+nasm-review/projects/Easter/easter.s	math/easter	examples/math/easter	COMPLETE
+nasm-archive/projects/Easter/easter.asm	math/easter	examples/math/easter	COMPLETE
+nasm-review/examples/math/factorial/facrecursive.s	math/facrecursive	examples/math/facrecursive	COMPLETE
+nasm-archive/examples/math/factorial/facrecursive.asm	math/facrecursive	examples/math/facrecursive	COMPLETE
+x86_64/examples/tui/basics/Math/Factorial/Recursive/facrecursive.asm	math/facrecursive	examples/math/facrecursive	COMPLETE
+x86_64/examples/tui/basics/factorialrecursive/facrec.asm	math/facrecursive	examples/math/facrecursive	COMPLETE
+nasm-review/examples/math/fibonacci/fibiterative.s	math/fibiterative	examples/math/fibiterative	COMPLETE
+nasm-archive/examples/math/fibonacci/fibiterative.asm	math/fibiterative	examples/math/fibiterative	COMPLETE
+x86_64/examples/tui/basics/Math/Fibonacci/Iterative/fibiterative.asm	math/fibiterative	examples/math/fibiterative	COMPLETE
+x86_64/examples/tui/basics/fibonacciiteratively/fibonacci.asm	math/fibiterative	examples/math/fibiterative	COMPLETE
+nasm-review/examples/math/fibonacci/fibrecursive.s	math/fibrecursive	examples/math/fibrecursive	COMPLETE
+nasm-archive/examples/math/fibonacci/fibrecursive.asm	math/fibrecursive	examples/math/fibrecursive	COMPLETE
+x86_64/examples/tui/basics/Math/Fibonacci/Recursive/fibrecursive.asm	math/fibrecursive	examples/math/fibrecursive	COMPLETE
+x86_64/examples/tui/basics/fibonaccirecursively/fibrec.asm	math/fibrecursive	examples/math/fibrecursive	COMPLETE
+nasm-review/examples/math/minmax/minmax.s	math/minmax	examples/math/minmax	COMPLETE
+nasm-archive/examples/math/minmax/minmax.asm	math/minmax	examples/math/minmax	COMPLETE
+x86_64/examples/tui/basics/Math/MinMax/minmax.asm	math/minmax	examples/math/minmax	COMPLETE
+nasm-review/projects/quadraticequations/quadraticequations.s	math/quadraticequations	examples/math/quadraticequations	COMPLETE
+nasm-archive/projects/quadraticequations/quadraticequations.asm	math/quadraticequations	examples/math/quadraticequations	COMPLETE
+x86_64/examples/tui/basics/mouse-programming/gpm_mouse_client/gpm_mouse_client.asm	mouse/gpm_mouse_client	examples/mouse/gpm_mouse_client	COMPLETE
+x86_64/examples/tui/basics/mouse-programming/gpm_mouse_modifiers/gpm_mouse_modifiers.asm	mouse/gpm_mouse_modifiers	examples/mouse/gpm_mouse_modifiers	COMPLETE
+x86_64/examples/tui/basics/mouse-programming/gpm_ncurses_menu/gpm_ncurses_menu.asm	mouse/gpm_ncurses_menu	examples/mouse/gpm_ncurses_menu	COMPLETE
+x86_64/examples/tui/basics/mouse-programming/gpm_roi_windows/gpm_roi_windows.asm	mouse/gpm_roi_windows	examples/mouse/gpm_roi_windows	COMPLETE
+x86_64/examples/tui/basics/networking/ftpsocket/ftpsocket.asm	networking/ftpsocket	examples/networking/ftpsocket	COMPLETE
+nasm-review/examples/networking/sockettest.s	networking/httpclient	examples/networking/httpclient	COMPLETE
+nasm-archive/examples/networking/sockettest.asm	networking/httpclient	examples/networking/httpclient	COMPLETE
+x86_64/examples/tui/networking/HTTP/httpclient/httpclient.asm	networking/httpclient	examples/networking/httpclient	COMPLETE
+nasm-review/examples/networking/httpserver.s	networking/httpserver	examples/networking/httpserver	COMPLETE
+nasm-archive/examples/networking/httpserver.asm	networking/httpserver	examples/networking/httpserver	COMPLETE
+x86_64/examples/tui/basics/networking/httpserver/httpserver.asm	networking/httpserver	examples/networking/httpserver	COMPLETE
+x86_64/examples/tui/networking/HTTP/httpserver/httpserver.asm	networking/httpserver	examples/networking/httpserver	COMPLETE
+x86_64/examples/tui/basics/networking/httpsocket/httpsocket.asm	networking/httpsocket	examples/networking/httpsocket	COMPLETE
+x86_64/examples/tui/basics/networking/ip2hex/ip2hex.asm	networking/ip2hex	examples/networking/ip2hex;lib/networking/ipv4.s	COMPLETE
+x86_64/examples/tui/basics/networking/socket/socket.asm	networking/socket	examples/networking/socket	COMPLETE
+x86_64/examples/tui/basics/networking/httpserver/sockettest/sockettest.asm	networking/sockettest	examples/networking/sockettest	COMPLETE
+nasm-review/examples/networking/sslsocket.s	networking/sslsocket	examples/networking/sslsocket	COMPLETE
+nasm-archive/examples/networking/sslsocket.asm	networking/sslsocket	examples/networking/sslsocket	COMPLETE
+x86_64/examples/tui/networking/SSL/socket/sslsocket.asm	networking/sslsocket	examples/networking/sslsocket	COMPLETE
+nasm-review/examples/system/bootloader16/bootloader16.s	non-pie/examples/system/bootloader16/bootloader16	non-pie/bootloader16	COMPLETE: MikeOS FAT12
+nasm-archive/examples/system/bootloader16/bootloader16.asm	non-pie/examples/system/bootloader16/bootloader16	non-pie/bootloader16	COMPLETE: MikeOS FAT12
+nasm-review/examples/system/bootloader16/kernel.s	non-pie/examples/system/bootloader16/kernel	non-pie/bootloader16	COMPLETE: BIOS greeting
+nasm-archive/examples/system/bootloader16/kernel.asm	non-pie/examples/system/bootloader16/kernel	non-pie/bootloader16	COMPLETE: BIOS greeting
+nasm-review/examples/system/bootloader64/bootloader64.s	non-pie/examples/system/bootloader64/bootloader64	non-pie/bootloader64	COMPLETE: direct long mode
+nasm-archive/examples/system/bootloader64/bootloader64.asm	non-pie/examples/system/bootloader64/bootloader64	non-pie/bootloader64	COMPLETE: direct long mode
+nasm-review/examples/system/elf64header/elf64header.s	non-pie/examples/system/elf64header/elf64header	non-pie/elf64header	COMPLETE: shared
+nasm-archive/examples/system/elf64header/elf64header.asm	non-pie/examples/system/elf64header/elf64header	non-pie/elf64header	COMPLETE: shared
+x86_64/examples/tui/basics/elf64header/elf64header.asm	non-pie/examples/tui/basics/elf64header/elf64header	non-pie/elf64header	COMPLETE: separate
+x86_64/examples/tui/self_modifying_code/32bits/smc_example1/smc_example1.asm	non-pie/examples/tui/self_modifying_code/32bits/smc_example1/smc_example1	non-pie/legacy/smc_example1	COMPLETE: i386 fixed local example
+x86_64/examples/tui/self_modifying_code/32bits/smc_example2/smc_example2.asm	non-pie/examples/tui/self_modifying_code/32bits/smc_example2/smc_example2	non-pie/legacy/smc_example2	COMPLETE: i386 fixed local example
+x86_64/examples/tui/self_modifying_code/32bits/smc_example3/smc_example3.asm	non-pie/examples/tui/self_modifying_code/32bits/smc_example3/smc_example3	non-pie/legacy/smc_example3	COMPLETE: i386 fixed local example
+x86_64/examples/tui/system/bootloader16/bootloader16.asm	non-pie/examples/tui/system/bootloader16/bootloader16	non-pie/bootloader16	COMPLETE: MikeOS FAT12
+x86_64/examples/tui/system/bootloader16/kernel.asm	non-pie/examples/tui/system/bootloader16/kernel	non-pie/bootloader16	COMPLETE: BIOS greeting
+x86_64/examples/tui/system/bootloader64/bootloader64.asm	non-pie/examples/tui/system/bootloader64/bootloader64	non-pie/bootloader64	COMPLETE: direct long mode
+x86_64/examples/tui/system/elf64header/elf64header.asm	non-pie/examples/tui/system/elf64header/elf64header	non-pie/elf64header	COMPLETE: shared
+nasm-review/manuals/Agner-Fog/asmexamples/memcpySSE2.s	non-pie/manuals/Agner-Fog/asmexamples/memcpySSE2	non-pie/legacy/memcpy	COMPLETE: auto sse2 ssse3 shuffle avx
+nasm-archive/manuals/Agner-Fog/asmexamples/memcpySSE2.asm	non-pie/manuals/Agner-Fog/asmexamples/memcpySSE2	non-pie/legacy/memcpy	COMPLETE: auto sse2 ssse3 shuffle avx
+nasm-review/manuals/Agner-Fog/asmexamples/memmoveSSE2.s	non-pie/manuals/Agner-Fog/asmexamples/memmoveSSE2	non-pie/legacy/memmove	COMPLETE: auto sse2 ssse3
+nasm-archive/manuals/Agner-Fog/asmexamples/memmoveSSE2.asm	non-pie/manuals/Agner-Fog/asmexamples/memmoveSSE2	non-pie/legacy/memmove	COMPLETE: auto sse2 ssse3
+nasm-review/manuals/Agner-Fog/asmexamples/memsetSSE2.s	non-pie/manuals/Agner-Fog/asmexamples/memsetSSE2	non-pie/legacy/memset	COMPLETE: auto streaming
+nasm-archive/manuals/Agner-Fog/asmexamples/memsetSSE2.asm	non-pie/manuals/Agner-Fog/asmexamples/memsetSSE2	non-pie/legacy/memset	COMPLETE: auto streaming
+nasm-review/manuals/Agner-Fog/asmexamples/strlen32.s	non-pie/manuals/Agner-Fog/asmexamples/strlen32	non-pie/legacy/strlen	COMPLETE: scalar
+nasm-archive/manuals/Agner-Fog/asmexamples/strlen32.asm	non-pie/manuals/Agner-Fog/asmexamples/strlen32	non-pie/legacy/strlen	COMPLETE: scalar
+nasm-review/manuals/Agner-Fog/asmexamples/strlenSSE2.s	non-pie/manuals/Agner-Fog/asmexamples/strlenSSE2	non-pie/legacy/strlen	COMPLETE: sse2
+nasm-archive/manuals/Agner-Fog/asmexamples/strlenSSE2.asm	non-pie/manuals/Agner-Fog/asmexamples/strlenSSE2	non-pie/legacy/strlen	COMPLETE: sse2
+nasm-review/projects/BootCDROM/bootcat/bootcat.s	non-pie/projects/BootCDROM/bootcat/bootcat	non-pie/bootcd	COMPLETE: shell bootcat
+nasm-archive/projects/BootCDROM/bootcat/bootcat.asm	non-pie/projects/BootCDROM/bootcat/bootcat	non-pie/bootcd	COMPLETE: shell bootcat
+nasm-review/projects/BootCDROM/bootloader/bootloader.s	non-pie/projects/BootCDROM/bootloader/bootloader	non-pie/bootcd	COMPLETE: shell bootloader
+nasm-archive/projects/BootCDROM/bootloader/bootloader.asm	non-pie/projects/BootCDROM/bootloader/bootloader	non-pie/bootcd	COMPLETE: shell bootloader
+nasm-review/projects/BootCDROM/kernel/kernel.s	non-pie/projects/BootCDROM/kernel/kernel	non-pie/bootcd	COMPLETE: shell kernel
+nasm-archive/projects/BootCDROM/kernel/kernel.asm	non-pie/projects/BootCDROM/kernel/kernel	non-pie/bootcd	COMPLETE: shell kernel
+nasm-review/projects/BootCDROM/shell/shell.s	non-pie/projects/BootCDROM/shell/shell	non-pie/bootcd	COMPLETE: shell shell
+nasm-archive/projects/BootCDROM/shell/shell.asm	non-pie/projects/BootCDROM/shell/shell	non-pie/bootcd	COMPLETE: shell shell
+nasm-review/projects/boot-cdrom/bootcat/bootcat.s	non-pie/projects/boot-cdrom/bootcat/bootcat	non-pie/bootcd	COMPLETE: PEM bootcat
+nasm-archive/projects/boot-cdrom/bootcat/bootcat.asm	non-pie/projects/boot-cdrom/bootcat/bootcat	non-pie/bootcd	COMPLETE: PEM bootcat
+nasm-review/projects/boot-cdrom/bootloader/bootloader.s	non-pie/projects/boot-cdrom/bootloader/bootloader	non-pie/bootcd	COMPLETE: PEM bootloader
+nasm-archive/projects/boot-cdrom/bootloader/bootloader.asm	non-pie/projects/boot-cdrom/bootloader/bootloader	non-pie/bootcd	COMPLETE: PEM bootloader
+nasm-review/projects/boot-cdrom/kernel/kernel.s	non-pie/projects/boot-cdrom/kernel/kernel	non-pie/bootcd	COMPLETE: PEM kernel
+nasm-archive/projects/boot-cdrom/kernel/kernel.asm	non-pie/projects/boot-cdrom/kernel/kernel	non-pie/bootcd	COMPLETE: PEM kernel
+nasm-review/projects/boot-cdrom/pem1/pem1.s	non-pie/projects/boot-cdrom/pem1/pem1	non-pie/bootcd	COMPLETE: PEM pem1
+nasm-archive/projects/boot-cdrom/pem1/pem1.asm	non-pie/projects/boot-cdrom/pem1/pem1	non-pie/bootcd	COMPLETE: PEM pem1
+nasm-review/projects/boot-cdrom/pem2/pem2.s	non-pie/projects/boot-cdrom/pem2/pem2	non-pie/bootcd	COMPLETE: PEM pem2
+nasm-archive/projects/boot-cdrom/pem2/pem2.asm	non-pie/projects/boot-cdrom/pem2/pem2	non-pie/bootcd	COMPLETE: PEM pem2
+nasm-review/projects/boot-cdrom/pem3/pem3.s	non-pie/projects/boot-cdrom/pem3/pem3	non-pie/bootcd	COMPLETE: PEM pem3
+nasm-archive/projects/boot-cdrom/pem3/pem3.asm	non-pie/projects/boot-cdrom/pem3/pem3	non-pie/bootcd	COMPLETE: PEM pem3
+nasm-review/projects/OOP/Bits/bits.s	oop/bits	examples/oop/bits	COMPLETE
+nasm-archive/projects/OOP/Bits/bits.asm	oop/bits	examples/oop/bits	COMPLETE
+nasm-review/projects/OOP/Databus/databus.s	oop/databus	examples/oop/databus	COMPLETE
+nasm-archive/projects/OOP/Databus/databus.asm	oop/databus	examples/oop/databus	COMPLETE
+x86_64/examples/tui/pseudo_random/chaos_demo/chaos_demo.asm	random/chaos_demo	examples/random/chaos_demo	COMPLETE
+x86_64/tui/pseudo_random/chaos_demo/chaos_demo.asm	random/chaos_demo	examples/random/chaos_demo	COMPLETE
+x86_64/tui/pseudo_random/chaos_demo/chaos_demo.s	random/chaos_demo	examples/random/chaos_demo	COMPLETE
+nasm-review/examples/pseudo-random-generators/congruentialrng.s	random/congruentialrng	examples/random/congruentialrng	COMPLETE
+nasm-archive/examples/pseudo-random-generators/congruentialrng.asm	random/congruentialrng	examples/random/congruentialrng	COMPLETE
+x86_64/examples/tui/basics/congruentialrng/congruentialrng.asm	random/congruentialrng	examples/random/congruentialrng	COMPLETE
+x86_64/examples/tui/pseudo_random/generator_template/generator_template.asm	random/generator_template	lib/random/generator_template	COMPLETE
+x86_64/tui/pseudo_random/generator_template/generator_template.asm	random/generator_template	lib/random/generator_template	COMPLETE
+x86_64/tui/pseudo_random/libchaos/libchaos.s	random/generator_template	lib/random/generator_template	COMPLETE
+x86_64/examples/tui/pseudo_random/libchaos/libchaos.asm	random/libchaos	lib/random/libchaos	COMPLETE
+x86_64/examples/tui/pseudo_random/liblcg/liblcg.asm	random/liblcg	lib/random/liblcg	COMPLETE
+x86_64/tui/pseudo_random/liblcg/liblcg.asm	random/liblcg	lib/random/liblcg	COMPLETE
+nasm-review/projects/mersenne-twister/MT19937-32/MT19937-32.s	random/mt19937-32	examples/random/mt19937-32	COMPLETE
+nasm-archive/projects/mersenne-twister/MT19937-32/MT19937-32.asm	random/mt19937-32	examples/random/mt19937-32	COMPLETE
+x86_64/examples/tui/pseudo_random/mersenne_twister/MT19937/MT19937.asm	random/mt19937-32	examples/random/mt19937-32	COMPLETE
+x86_64/tui/pseudo_random/mersenne_twister/MT19937/MT19937.asm	random/mt19937-32	examples/random/mt19937-32	COMPLETE
+nasm-review/examples/pseudo-random-generators/MT19937-32.s	random/mt19937-32-review	examples/random/mt19937-32	COMPLETE
+nasm-archive/examples/pseudo-random-generators/MT19937-32.asm	random/mt19937-32-review	examples/random/mt19937-32	COMPLETE
+x86_64/examples/tui/pseudo_random/mersenne_twister/MT19937-64/MT19937-64.asm	random/mt19937-64	examples/random/mt19937-64	COMPLETE
+x86_64/tui/pseudo_random/mersenne_twister/MT19937-64/MT19937-64.asm	random/mt19937-64	examples/random/mt19937-64	COMPLETE
+nasm-review/projects/mersenne-twister/MT19937-64/mt19937_64.s	random/mt19937-64-review	examples/random/mt19937-64	COMPLETE
+nasm-archive/projects/mersenne-twister/MT19937-64/mt19937_64.asm	random/mt19937-64-review	examples/random/mt19937-64	COMPLETE
+nasm-review/examples/pseudo-random-generators/xorshift.s	random/xorshift	examples/random/xorshift	COMPLETE
+nasm-archive/examples/pseudo-random-generators/xorshift.asm	random/xorshift	examples/random/xorshift	COMPLETE
+x86_64/examples/tui/basics/xorshift/xorshift.asm	random/xorshift	examples/random/xorshift	COMPLETE
+x86_64/examples/tui/pseudo_random/xor_shift/xorshift.asm	random/xorshift	examples/random/xorshift	COMPLETE
+x86_64/tui/pseudo_random/xor_shift/xorshift.asm	random/xorshift	examples/random/xorshift	COMPLETE
+x86_64/examples/tui/self_modifying_code/64bits/example1/smc_example1.asm	system/smc_example1	examples/system/smc_example1	COMPLETE
+x86_64/examples/tui/self_modifying_code/64bits/example4/smc_example4.asm	system/smc_example4	examples/system/smc_example4	COMPLETE
+nasm-review/examples/basics/arguments.s	tui/arguments	examples/tui/arguments	COMPLETE
+nasm-archive/examples/basics/arguments.asm	tui/arguments	examples/tui/arguments	COMPLETE
+x86_64/tui/basics/arguments/arguments.s	tui/arguments	examples/tui/arguments	COMPLETE
+nasm-review/projects/biorhythm/biorhythm.s	tui/biorhythm	examples/tui/biorhythm	COMPLETE
+nasm-archive/projects/biorhythm/biorhythm.asm	tui/biorhythm	examples/tui/biorhythm	COMPLETE
+nasm-review/support/Examples/Builds/cmake/src/asm/hello.s	tui/cmake-hello	examples/tui/cmake-hello	COMPLETE
+nasm-archive/support/Examples/Builds/cmake/src/asm/hello.asm	tui/cmake-hello	examples/tui/cmake-hello	COMPLETE
+nasm-review/examples/basics/cpuid.s	tui/cpuid	examples/tui/cpuid	COMPLETE
+nasm-archive/examples/basics/cpuid.asm	tui/cpuid	examples/tui/cpuid	COMPLETE
+x86_64/tui/basics/cpuid/cpuid.s	tui/cpuid	examples/tui/cpuid	COMPLETE
+nasm-review/examples/basics/cwd.s	tui/cwd	examples/tui/cwd	COMPLETE
+nasm-archive/examples/basics/cwd.asm	tui/cwd	examples/tui/cwd	COMPLETE
+x86_64/tui/basics/cwd/cwd.s	tui/cwd	examples/tui/cwd	COMPLETE
+nasm-review/examples/basics/dealcards.s	tui/dealcards	examples/tui/dealcards	COMPLETE
+nasm-archive/examples/basics/dealcards.asm	tui/dealcards	examples/tui/dealcards	COMPLETE
+x86_64/tui/basics/dealcards/dealcards.s	tui/dealcards	examples/tui/dealcards	COMPLETE
+nasm-review/examples/basics/dirinfo.s	tui/dirinfo	examples/tui/dirinfo	COMPLETE
+nasm-archive/examples/basics/dirinfo.asm	tui/dirinfo	examples/tui/dirinfo	COMPLETE
+x86_64/tui/basics/dirinfo/dirinfo.s	tui/dirinfo	examples/tui/dirinfo	COMPLETE
+nasm-review/examples/basics/hello.s	tui/hello	examples/tui/hello	COMPLETE
+nasm-archive/examples/basics/hello.asm	tui/hello	examples/tui/hello	COMPLETE
+x86_64/tui/basics/hello/hello.s	tui/hello	examples/tui/hello	COMPLETE
+nasm-review/support/Examples/Builds/automake/hello/main.s	tui/hello-functions	examples/tui/hello-functions	COMPLETE
+nasm-archive/support/Examples/Builds/automake/hello/main.asm	tui/hello-functions	examples/tui/hello-functions	COMPLETE
+nasm-review/support/Examples/Builds/automake/hello/print.s	tui/hello-functions	examples/tui/hello-functions	COMPLETE
+nasm-archive/support/Examples/Builds/automake/hello/print.asm	tui/hello-functions	examples/tui/hello-functions	COMPLETE
+nasm-review/examples/basics/inputdemo.s	tui/inputdemo	examples/tui/inputdemo	COMPLETE
+nasm-archive/examples/basics/inputdemo.asm	tui/inputdemo	examples/tui/inputdemo	COMPLETE
+x86_64/tui/basics/inputdemo/inputdemo.s	tui/inputdemo	examples/tui/inputdemo	COMPLETE
+nasm-review/projects/IsaTTy/isatty.s	tui/isatty	examples/tui/isatty	COMPLETE
+nasm-archive/projects/IsaTTy/isatty.asm	tui/isatty	examples/tui/isatty	COMPLETE
+nasm-review/projects/isatty/isatty.s	tui/isatty	examples/tui/isatty	COMPLETE
+nasm-archive/projects/isatty/isatty.asm	tui/isatty	examples/tui/isatty	COMPLETE
+nasm-review/examples/basics/keyfilter.s	tui/keyfilter	examples/tui/keyfilter	COMPLETE
+nasm-archive/examples/basics/keyfilter.asm	tui/keyfilter	examples/tui/keyfilter	COMPLETE
+nasm-review/projects/Keyfilter/keyfilter.s	tui/keyfilter	examples/tui/keyfilter	COMPLETE
+nasm-archive/projects/Keyfilter/keyfilter.asm	tui/keyfilter	examples/tui/keyfilter	COMPLETE
+x86_64/tui/basics/keyfilter/keyfilter.s	tui/keyfilter	examples/tui/keyfilter	COMPLETE
+nasm-review/examples/basics/palindrome.s	tui/palindrome	examples/tui/palindrome	COMPLETE
+nasm-archive/examples/basics/palindrome.asm	tui/palindrome	examples/tui/palindrome	COMPLETE
+x86_64/tui/basics/palindrome/palindrome.s	tui/palindrome	examples/tui/palindrome	COMPLETE
+nasm-review/examples/basics/printenv.s	tui/printenv	examples/tui/printenv	COMPLETE
+nasm-archive/examples/basics/printenv.asm	tui/printenv	examples/tui/printenv	COMPLETE
+x86_64/tui/basics/printenv/printenv.s	tui/printenv	examples/tui/printenv	COMPLETE
+nasm-review/support/Examples/Builds/qmake/hello/hello.s	tui/hello-main	examples/tui/hello-main	COMPLETE; qmake RETIRED (obsolete NASM build generator)
+nasm-archive/support/Examples/Builds/qmake/hello/hello.asm	tui/hello-main	examples/tui/hello-main	COMPLETE; qmake RETIRED (obsolete NASM build generator)
+nasm-review/examples/basics/readfile.s	tui/readfile	examples/tui/readfile	COMPLETE
+nasm-archive/examples/basics/readfile.asm	tui/readfile	examples/tui/readfile	COMPLETE
+x86_64/tui/basics/readfile/readfile.s	tui/readfile	examples/tui/readfile	COMPLETE
+nasm-review/examples/basics/rotatebits.s	tui/rotatebits	examples/tui/rotatebits	COMPLETE
+nasm-archive/examples/basics/rotatebits.asm	tui/rotatebits	examples/tui/rotatebits	COMPLETE
+x86_64/tui/basics/rotatebits/rotatebits.s	tui/rotatebits	examples/tui/rotatebits	COMPLETE
+nasm-review/examples/basics/uuid.s	tui/uuid	examples/tui/uuid	COMPLETE
+nasm-archive/examples/basics/uuid.asm	tui/uuid	examples/tui/uuid	COMPLETE
+x86_64/tui/basics/uuid/uuid.s	tui/uuid	examples/tui/uuid	COMPLETE
+nasm-review/examples/basics/waitforenterkeypress.s	tui/waitforenterkeypress	examples/tui/waitforenterkeypress	COMPLETE
+nasm-archive/examples/basics/waitforenterkeypress.asm	tui/waitforenterkeypress	examples/tui/waitforenterkeypress	COMPLETE
+x86_64/tui/basics/waitforenterkeypress/waitforenterkeypress.s	tui/waitforenterkeypress	examples/tui/waitforenterkeypress	COMPLETE
+nasm-review/examples/basics/waitforkeypress.s	tui/waitforkeypress	examples/tui/waitforkeypress	COMPLETE
+nasm-archive/examples/basics/waitforkeypress.asm	tui/waitforkeypress	examples/tui/waitforkeypress	COMPLETE
+x86_64/tui/basics/waitforkeypress/waitforkeypress.s	tui/waitforkeypress	examples/tui/waitforkeypress	COMPLETE
+nasm-review/examples/basics/winsize.s	tui/winsize	examples/tui/winsize	COMPLETE
+nasm-archive/examples/basics/winsize.asm	tui/winsize	examples/tui/winsize	COMPLETE
+x86_64/tui/basics/winsize/winsize.s	tui/winsize	examples/tui/winsize	COMPLETE
+nasm-review/projects/modulo97/bebankacc.s	validation/bebankacc	examples/validation/bebankacc	COMPLETE
+nasm-archive/projects/modulo97/bebankacc.asm	validation/bebankacc	examples/validation/bebankacc	COMPLETE
+x86_64/examples/tui/basics/bebankaccount/bebankacc.asm	validation/bebankacc	examples/validation/bebankacc	COMPLETE
+x86_64/examples/tui/modulo97/bebankacc.asm	validation/bebankacc	examples/validation/bebankacc	COMPLETE
+nasm-review/projects/modulo97/bedrvrlic.s	validation/bedrvrlic	examples/validation/bedrvrlic	COMPLETE
+nasm-archive/projects/modulo97/bedrvrlic.asm	validation/bedrvrlic	examples/validation/bedrvrlic	COMPLETE
+x86_64/examples/tui/basics/bedriverlicense/bedrvrlic.asm	validation/bedrvrlic	examples/validation/bedrvrlic	COMPLETE
+x86_64/examples/tui/modulo97/bedrvrlic.asm	validation/bedrvrlic	examples/validation/bedrvrlic	COMPLETE
+nasm-review/projects/modulo97/beidcard.s	validation/beidcard	examples/validation/beidcard	COMPLETE
+nasm-archive/projects/modulo97/beidcard.asm	validation/beidcard	examples/validation/beidcard	COMPLETE
+x86_64/examples/tui/basics/beidcard/beidcard.asm	validation/beidcard	examples/validation/beidcard	COMPLETE
+x86_64/examples/tui/modulo97/beidcard.asm	validation/beidcard	examples/validation/beidcard	COMPLETE
+nasm-review/projects/modulo97/berrn.s	validation/berrn	examples/validation/berrn	COMPLETE
+nasm-archive/projects/modulo97/berrn.asm	validation/berrn	examples/validation/berrn	COMPLETE
+x86_64/examples/tui/basics/berijksregisternr/berrn.asm	validation/berrn	examples/validation/berrn	COMPLETE
+x86_64/examples/tui/modulo97/berrn.asm	validation/berrn	examples/validation/berrn	COMPLETE
+nasm-review/projects/modulo97/besiscard.s	validation/besiscard	examples/validation/besiscard	COMPLETE
+nasm-archive/projects/modulo97/besiscard.asm	validation/besiscard	examples/validation/besiscard	COMPLETE
+x86_64/examples/tui/basics/besiscard/besiscard.asm	validation/besiscard	examples/validation/besiscard	COMPLETE
+x86_64/examples/tui/modulo97/besiscard.asm	validation/besiscard	examples/validation/besiscard	COMPLETE
+nasm-review/projects/modulo97/bevatnr.s	validation/bevatnr	examples/validation/bevatnr	COMPLETE
+nasm-archive/projects/modulo97/bevatnr.asm	validation/bevatnr	examples/validation/bevatnr	COMPLETE
+x86_64/examples/tui/basics/bevatnr/bevatnr.asm	validation/bevatnr	examples/validation/bevatnr	COMPLETE
+x86_64/examples/tui/modulo97/bevatnr.asm	validation/bevatnr	examples/validation/bevatnr	COMPLETE
+nasm-review/projects/modulo97/libmodulo97.s	validation/libmodulo97	lib/modulo97	COMPLETE
+nasm-archive/projects/modulo97/libmodulo97.asm	validation/libmodulo97	lib/modulo97	COMPLETE
+x86_64/examples/tui/basics/libmodulo97/libmodulo97.asm	validation/libmodulo97	lib/modulo97	COMPLETE
+x86_64/examples/tui/modulo97/libmodulo97.asm	validation/libmodulo97	lib/modulo97	COMPLETE
+nasm-review/projects/modulo97/mod97template.s	validation/mod97template	examples/validation/mod97template	COMPLETE
+nasm-archive/projects/modulo97/mod97template.asm	validation/mod97template	examples/validation/mod97template	COMPLETE
+x86_64/examples/tui/modulo97/mod97template.asm	validation/mod97template	examples/validation/mod97template	COMPLETE
+nasm-review/projects/modulo97/structmsg.s	validation/structmsg	examples/validation/structmsg	COMPLETE
+nasm-archive/projects/modulo97/structmsg.asm	validation/structmsg	examples/validation/structmsg	COMPLETE
+x86_64/examples/tui/basics/structmsg/structmsg.asm	validation/structmsg	examples/validation/structmsg	COMPLETE
+x86_64/examples/tui/modulo97/structmsg.asm	validation/structmsg	examples/validation/structmsg	COMPLETE
+nasm-review/projects/vatchecker/vatchecker.s	validation/vatchecker	examples/validation/vatchecker	COMPLETE
+nasm-archive/projects/vatchecker/vatchecker.asm	validation/vatchecker	examples/validation/vatchecker	COMPLETE
+nasm-review/projects/vatchecker/vatchecker-cgi.s	validation/vatchecker-cgi	examples/validation/vatchecker-cgi	COMPLETE
+nasm-archive/projects/vatchecker/vatchecker-cgi.asm	validation/vatchecker-cgi	examples/validation/vatchecker-cgi	COMPLETE
+nasm-review/projects/viesvatchecker/viesvatchecker.s	validation/viesvatchecker	examples/validation/viesvatchecker	COMPLETE
+nasm-archive/projects/viesvatchecker/viesvatchecker.asm	validation/viesvatchecker	examples/validation/viesvatchecker	COMPLETE
+nasm-archive/manuals/Agner-Fog/asmexamples/strlenSSE2.asm	lib/strings/strlen	lib/strings/strlen_sse2.s	COMPLETE: Linux AMD64 alternative only
+x86_64_consolidated/math/addarrays/addarrays.s	math/addarrays	lib/math/addarrays	COMPLETE: staging reference
+x86_64_consolidated/validation/libmodulo97/libmodulo97.s	validation/libmodulo97	lib/modulo97	COMPLETE: staging reference
+x86_64_consolidated/gui/qchar/qchar.s	gui/qchar	lib/qchar	COMPLETE: staging reference
+x86_64_consolidated/random/generator_template/generator_template.s	random/generator_template	lib/random/generator_template	COMPLETE: staging reference
+x86_64_consolidated/random/generator_template/math.s	random/generator_template	lib/random/generator_template	COMPLETE: staging reference
+x86_64_consolidated/random/libchaos/libchaos.s	random/libchaos	lib/random/libchaos	COMPLETE: staging reference
+x86_64_consolidated/random/liblcg/liblcg.s	random/liblcg	lib/random/liblcg	COMPLETE: staging reference
+x86_64_consolidated/gui/sayhello/sayhello.s	gui/sayhello	lib/sayhello	COMPLETE: staging reference; qmake RETIRED (obsolete NASM build generator)
+x86_64_consolidated/libraries/shared/shared.s	libraries/shared	lib/shared	COMPLETE: staging reference
+x86_64_consolidated/libraries/static/static.s	libraries/static	lib/static	COMPLETE: staging reference
+x86_64_consolidated/common/start.s	common/start	lib/system/start_main.s	COMPLETE: staging reference
+x86_64_consolidated/ipc/hello/hello.s	ipc/hello	examples/ipc/hello	COMPLETE: staging reference
+x86_64_consolidated/bindings/libpyfunctions/libpyfunctions.s	bindings/libpyfunctions	examples/bindings/libpyfunctions	COMPLETE: staging reference
+x86_64_consolidated/bluetooth/hci_inquiry_scan/hci_inquiry_scan.s	bluetooth/hci_inquiry_scan	examples/bluetooth/hci_inquiry_scan	OWNER_IMPLEMENTATION_PENDING, NOT_RUN / OWNER_TEST_PENDING, offline decoder retained
+x86_64_consolidated/bluetooth/l2cap-client/l2cap-client.s	bluetooth/l2cap-client	examples/bluetooth/l2cap-client	COMPLETE: staging reference
+x86_64_consolidated/bluetooth/rfcomm_client/rfcomm_client.s	bluetooth/rfcomm_client	examples/bluetooth/rfcomm_client;lib/bluetooth	COMPLETE: staging reference
+x86_64_consolidated/bluetooth/rfcomm_server/rfcomm_server.s	bluetooth/rfcomm_server	examples/bluetooth/rfcomm_server	COMPLETE: staging reference
+x86_64_consolidated/bluetooth/set_flush_timeout/set_flush_timout.s	bluetooth/set_flush_timeout	examples/bluetooth/set_flush_timeout	COMPLETE: staging reference
+x86_64_consolidated/cgi/cgiroot/cgiroot.s	cgi/cgiroot	examples/cgi/cgiroot	COMPLETE: staging reference
+x86_64_consolidated/cgi/cookies/cookies.s	cgi/cookies	examples/cgi/cookies	COMPLETE: staging reference
+x86_64_consolidated/cgi/downloaddata/downloaddata.s	cgi/downloaddata	examples/cgi/downloaddata	COMPLETE: staging reference
+x86_64_consolidated/cgi/downloadfile/downloadfile.s	cgi/downloadfile	examples/cgi/downloadfile	COMPLETE: staging reference
+x86_64_consolidated/cgi/hexdump/hexdump.s	cgi/hexdump	examples/cgi/hexdump	COMPLETE: staging reference
+x86_64_consolidated/cgi/jsonobject/jsonobject.s	cgi/jsonobject	examples/cgi/jsonobject	COMPLETE: staging reference
+x86_64_consolidated/cgi/parsejsonobject/parsejsonobject.s	cgi/parsejsonobject	examples/cgi/parsejsonobject	COMPLETE: staging reference
+x86_64_consolidated/cgi/postrequest/postrequest.s	cgi/postrequest	examples/cgi/postrequest	COMPLETE: staging reference
+x86_64_consolidated/cgi/querystring/querystring.s	cgi/querystring	examples/cgi/querystring	COMPLETE: staging reference
+x86_64_consolidated/cgi/rawpostdata/rawpostdata.s	cgi/rawpostdata	examples/cgi/rawpostdata;lib/cgi	COMPLETE: staging reference
+x86_64_consolidated/cgi/webvars/webvars.s	cgi/webvars	examples/cgi/webvars	COMPLETE: staging reference
+x86_64_consolidated/compression/unzip/unzip.s	compression/unzip	examples/compression/unzip	COMPLETE: staging reference
+x86_64_consolidated/compression/unzip_docx_hack/unzip_docx_hack.s	compression/unzip_docx_hack	examples/compression/unzip_docx_hack	COMPLETE: staging reference
+x86_64_consolidated/compression/zip/zip.s	compression/zip	examples/compression/zip	COMPLETE: staging reference
+x86_64_consolidated/compression/zip_docx_hack/zip_docx_hack.s	compression/zip_docx_hack	examples/compression/zip_docx_hack	COMPLETE: staging reference
+x86_64_consolidated/conversion/bcd2bin/bcd2bin.s	conversion/bcd2bin	examples/conversion/bcd2bin	COMPLETE: staging reference
+x86_64_consolidated/conversion/bin2bcd/bin2bcd.s	conversion/bin2bcd	examples/conversion/bin2bcd	COMPLETE: staging reference
+x86_64_consolidated/conversion/bits128tobinary/bits128tobinary.s	conversion/bits128tobinary	examples/conversion/bits128tobinary	COMPLETE: staging reference
+x86_64_consolidated/conversion/bits128todecimal/bits128todecimal.s	conversion/bits128todecimal	examples/conversion/bits128todecimal	COMPLETE: staging reference
+x86_64_consolidated/conversion/bits128tohexadecimal/bits128tohexadecimal.s	conversion/bits128tohexadecimal	examples/conversion/bits128tohexadecimal	COMPLETE: staging reference
+x86_64_consolidated/conversion/bits128tooctal/bits128tooctal.s	conversion/bits128tooctal	examples/conversion/bits128tooctal	COMPLETE: staging reference
+x86_64_consolidated/conversion/rotatenbitsleft/rotatenbitsleft.s	conversion/rotatenbitsleft	examples/conversion/rotatenbitsleft	COMPLETE: staging reference
+x86_64_consolidated/database/mysqlclientinfo/mysqlclientinfo.s	database/mysqlclientinfo	examples/database/mysqlclientinfo	COMPLETE: staging reference
+x86_64_consolidated/database/mysqldatabase/mysqldatabase.s	database/mysqldatabase	examples/database/mysqldatabase	COMPLETE: staging reference
+x86_64_consolidated/database/mysqlserverinfo/mysqlserverinfo.s	database/mysqlserverinfo	examples/database/mysqlserverinfo	COMPLETE: staging reference
+x86_64_consolidated/database/mysqluuid/mysqluuid.s	database/mysqluuid	examples/database/mysqluuid	COMPLETE: staging reference
+x86_64_consolidated/database/qmake-mysqlversion/mysqlversion.s	database/mysqlversion	examples/database/mysqlversion	COMPLETE: staging reference; qmake RETIRED (obsolete NASM build generator)
+x86_64_consolidated/database/sqlite-opendatabase/sqlite-opendatabase.s	database/sqlite-opendatabase	examples/database/sqlite-opendatabase	COMPLETE: staging reference
+x86_64_consolidated/ecc/calculateparity/calculateparity.s	ecc/calculateparity	examples/ecc/calculateparity	COMPLETE: staging reference
+x86_64_consolidated/ecc/checkparitybit/checkparitybit.s	ecc/checkparitybit	examples/ecc/checkparitybit	COMPLETE: staging reference
+x86_64_consolidated/ecc/hammingcode/hammingcode.s	ecc/hammingcode	examples/ecc/hammingcode;lib/ecc	COMPLETE: staging reference
+x86_64_consolidated/glib/hash/hash.s	glib/hash	examples/glib/hash	COMPLETE: staging reference
+x86_64_consolidated/glib/list/list.s	glib/list	examples/glib/list	COMPLETE: staging reference
+x86_64_consolidated/glib/tree/tree.s	glib/tree	examples/glib/tree	COMPLETE: staging reference
+x86_64_consolidated/gui/aboutbox/aboutbox.s	gui/aboutbox	examples/gui/aboutbox	COMPLETE: staging reference
+x86_64_consolidated/gui/appiconmemory/appiconmemory.s	gui/appiconmemory	examples/gui/appiconmemory	COMPLETE: staging reference
+x86_64_consolidated/gui/applicationicon/applicationicon.s	gui/applicationicon	examples/gui/applicationicon	COMPLETE: staging reference
+x86_64_consolidated/gui/centeredwindow/centeredwindow.s	gui/centeredwindow	examples/gui/centeredwindow	COMPLETE: staging reference
+x86_64_consolidated/gui/colorselection/colorselection.s	gui/colorselection	examples/gui/colorselection	COMPLETE: staging reference
+x86_64_consolidated/gui/disconncallback/disconncallback.s	gui/disconncallback	examples/gui/disconncallback	COMPLETE: staging reference
+x86_64_consolidated/gui/dragndrop/dragndrop.s	gui/dragndrop	examples/gui/dragndrop	COMPLETE: staging reference
+x86_64_consolidated/gui/entersignal/entersignal.s	gui/entersignal	examples/gui/entersignal	COMPLETE: staging reference
+x86_64_consolidated/gui/eventssignals/eventssignals.s	gui/eventssignals	examples/gui/eventssignals	COMPLETE: staging reference
+x86_64_consolidated/gui/fontselection/fontselection.s	gui/fontselection	examples/gui/fontselection	COMPLETE: staging reference
+x86_64_consolidated/gui/gtk3-window/main.s	gui/gtk3-window	examples/gui/gtk3-window	COMPLETE: staging reference
+x86_64_consolidated/gui/gtk3-window/mainwindow.s	gui/gtk3-window	examples/gui/gtk3-window	COMPLETE: staging reference
+x86_64_consolidated/gui/gtkalignment/gtkalignment.s	gui/gtkalignment	examples/gui/gtkalignment	COMPLETE: staging reference
+x86_64_consolidated/gui/gtkbutton/gtkbutton.s	gui/gtkbutton	examples/gui/gtkbutton	COMPLETE: staging reference
+x86_64_consolidated/gui/gtkcheckbutton/gtkcheckbutton.s	gui/gtkcheckbutton	examples/gui/gtkcheckbutton	COMPLETE: staging reference
+x86_64_consolidated/gui/gtkcombobox/gtkcombobox.s	gui/gtkcombobox	examples/gui/gtkcombobox	COMPLETE: staging reference
+x86_64_consolidated/gui/gtkentry/gtkentry.s	gui/gtkentry	examples/gui/gtkentry	COMPLETE: staging reference
+x86_64_consolidated/gui/gtkfixed/gtkfixed.s	gui/gtkfixed	examples/gui/gtkfixed	COMPLETE: staging reference
+x86_64_consolidated/gui/gtkframe/gtkframe.s	gui/gtkframe	examples/gui/gtkframe	COMPLETE: staging reference
+x86_64_consolidated/gui/gtkiconview/gtkiconview.s	gui/gtkiconview	examples/gui/gtkiconview	COMPLETE: staging reference
+x86_64_consolidated/gui/gtkmarkuplabel/gtkmarkuplabel.s	gui/gtkmarkuplabel	examples/gui/gtkmarkuplabel	COMPLETE: staging reference
+x86_64_consolidated/gui/gtkseparators/gtkseparators.s	gui/gtkseparators	examples/gui/gtkseparators	COMPLETE: staging reference
+x86_64_consolidated/gui/gtkstatusbar/gtkstatusbar.s	gui/gtkstatusbar	examples/gui/gtkstatusbar	COMPLETE: staging reference
+x86_64_consolidated/gui/gtktable/gtktable.s	gui/gtktable	examples/gui/gtktable	COMPLETE: staging reference
+x86_64_consolidated/gui/gtkvbox/gtkvbox.s	gui/gtkvbox	examples/gui/gtkvbox	COMPLETE: staging reference
+x86_64_consolidated/gui/imagemenu/imagemenu.s	gui/imagemenu	examples/gui/imagemenu	COMPLETE: staging reference
+x86_64_consolidated/gui/inc-dec/inc-dec.s	gui/inc-dec	examples/gui/inc-dec	COMPLETE: staging reference
+x86_64_consolidated/gui/move-event/move-event.s	gui/move-event	examples/gui/move-event	COMPLETE: staging reference
+x86_64_consolidated/gui/msgdialogs/msgdialogs.s	gui/msgdialogs	examples/gui/msgdialogs	COMPLETE: staging reference
+x86_64_consolidated/gui/simplemenu/simplemenu.s	gui/simplemenu	examples/gui/simplemenu	COMPLETE: staging reference
+x86_64_consolidated/gui/simplewindow/simplewindow.s	gui/simplewindow	examples/gui/simplewindow	COMPLETE: staging reference
+x86_64_consolidated/gui/statusbar/statusbar.s	gui/statusbar	examples/gui/statusbar	COMPLETE: staging reference
+x86_64_consolidated/gui/timer/timer.s	gui/timer	examples/gui/timer	COMPLETE: staging reference
+x86_64_consolidated/gui/toolbar/toolbar.s	gui/toolbar	examples/gui/toolbar	COMPLETE: staging reference
+x86_64_consolidated/gui/undoredo/undoredo.s	gui/undoredo	examples/gui/undoredo	COMPLETE: staging reference
+x86_64_consolidated/gui/windows/windows.s	gui/windows	examples/gui/windows	COMPLETE: staging reference
+x86_64_consolidated/gui/x11hello/x11hello.s	gui/x11hello	examples/gui/x11hello	COMPLETE: staging reference
+x86_64_consolidated/gui/x11info/x11info.s	gui/x11info	examples/gui/x11info	COMPLETE: staging reference
+x86_64_consolidated/ipc/exeapp1/exeapp1.s	ipc/exeapp1	examples/ipc/exeapp1	COMPLETE: staging reference
+x86_64_consolidated/ipc/exeapp2/exeapp2.s	ipc/exeapp2	examples/ipc/exeapp2	COMPLETE: staging reference
+x86_64_consolidated/ipc/exeapp3/exeapp3.s	ipc/exeapp3	examples/ipc/exeapp3	COMPLETE: staging reference
+x86_64_consolidated/ipc/exeapp4/exeapp4.s	ipc/exeapp4	examples/ipc/exeapp4	COMPLETE: staging reference
+x86_64_consolidated/ipc/extxterm/extxterm.s	ipc/extxterm	examples/ipc/extxterm	COMPLETE: staging reference; qmake RETIRED (obsolete NASM build generator)
+x86_64_consolidated/ipc/speak/speak.s	ipc/speak	examples/ipc/fifo	COMPLETE: staging reference
+x86_64_consolidated/ipc/tick/tick.s	ipc/tick	examples/ipc/fifo	COMPLETE: staging reference
+x86_64_consolidated/ipc/forkdemo/forkdemo.s	ipc/forkdemo	examples/ipc/forkdemo	COMPLETE: staging reference
+x86_64_consolidated/ipc/forkprimer/forkprimer.s	ipc/forkprimer	examples/ipc/forkprimer;lib/ipc	COMPLETE: staging reference
+x86_64_consolidated/ipc/lockdemo/lockdemo.s	ipc/lockdemo	examples/ipc/lockdemo	COMPLETE: staging reference
+x86_64_consolidated/ipc/notify/notify.s	ipc/notify	examples/ipc/notify	COMPLETE: staging reference
+x86_64_consolidated/ipc/pipedemo1/pipedemo1.s	ipc/pipedemo1	examples/ipc/pipedemo1	COMPLETE: staging reference
+x86_64_consolidated/ipc/pipedemo2/pipedemo2.s	ipc/pipedemo2	examples/ipc/pipedemo2	COMPLETE: staging reference
+x86_64_consolidated/ipc/pipedemo3/pipedemo3.s	ipc/pipedemo3	examples/ipc/pipedemo3	COMPLETE: staging reference
+x86_64_consolidated/ipc/pipedemo4/pipedemo4.s	ipc/pipedemo4	examples/ipc/pipedemo4	COMPLETE: staging reference
+x86_64_consolidated/ipc/pipedemo5/pipedemo5.s	ipc/pipedemo5	examples/ipc/pipedemo5	COMPLETE: staging reference
+x86_64_consolidated/ipc/pipedemo6/pipedemo6.s	ipc/pipedemo6	examples/ipc/pipedemo6;lib/io/read_exact.s	COMPLETE: staging reference
+x86_64_consolidated/ipc/kirk/kirk.s	ipc/kirk	examples/ipc/queues	COMPLETE: staging reference
+x86_64_consolidated/ipc/spock/spock.s	ipc/spock	examples/ipc/queues	COMPLETE: staging reference
+x86_64_consolidated/ipc/semdemo/semdemo.s	ipc/semdemo	examples/ipc/semaphores	COMPLETE: staging reference
+x86_64_consolidated/ipc/semrm/semrm.s	ipc/semrm	examples/ipc/semaphores	COMPLETE: staging reference
+x86_64_consolidated/ipc/sigfpe/sigfpe.s	ipc/sigfpe	examples/ipc/sigfpe	COMPLETE: staging reference
+x86_64_consolidated/ipc/sigint/sigint.s	ipc/sigint	examples/ipc/sigint	COMPLETE: staging reference
+x86_64_consolidated/ipc/sigusr/sigusr.s	ipc/sigusr	examples/ipc/sigusr	COMPLETE: staging reference
+x86_64_consolidated/ipc/threads/threads.s	ipc/threads	examples/ipc/threads	COMPLETE: staging reference
+x86_64_consolidated/libraries/dynamic-library/hello.s	libraries/dynamic-library	examples/libraries/dynamic-library	COMPLETE: staging reference
+x86_64_consolidated/libraries/dynamic-library/libhello.s	libraries/dynamic-library	examples/libraries/dynamic-library	COMPLETE: staging reference
+x86_64_consolidated/libraries/libexample/libexample.s	libraries/libexample	examples/libraries/libexample	COMPLETE: staging reference
+x86_64_consolidated/libraries/static-library/hello.s	libraries/static-library	examples/libraries/static-library	COMPLETE: staging reference
+x86_64_consolidated/libraries/static-library/libhello.s	libraries/static-library	examples/libraries/static-library	COMPLETE: staging reference
+x86_64_consolidated/math/addarrays-avx/avx_addarrays.s	math/addarrays-avx	lib/math/addarrays/avx_addarrays.s	COMPLETE: staging reference
+x86_64_consolidated/math/addarrays-avx/main.s	math/addarrays-avx	examples/math/addarrays-avx	COMPLETE: staging reference
+x86_64_consolidated/math/addarrays-avx2/avx2_addarrays.s	math/addarrays-avx2	lib/math/addarrays/avx2_addarrays.s	COMPLETE: staging reference
+x86_64_consolidated/math/addarrays-avx2/main.s	math/addarrays-avx2	examples/math/addarrays-avx2	COMPLETE: staging reference
+x86_64_consolidated/math/addarrays-avx512/avx512_addarrays.s	math/addarrays-avx512	lib/math/addarrays/avx512_addarrays.s	COMPLETE: staging reference
+x86_64_consolidated/math/addarrays-avx512/main.s	math/addarrays-avx512	examples/math/addarrays-avx512	COMPLETE: staging reference
+x86_64_consolidated/math/addarrays-fpu/fpu_addarrays.s	math/addarrays-fpu	lib/math/addarrays/fpu_addarrays.s	COMPLETE: staging reference
+x86_64_consolidated/math/addarrays-fpu/main.s	math/addarrays-fpu	examples/math/addarrays-fpu	COMPLETE: staging reference
+x86_64_consolidated/math/addarrays-gpr/gpr_addarrays.s	math/addarrays-gpr	lib/math/addarrays/gpr_addarrays.s	COMPLETE: staging reference
+x86_64_consolidated/math/addarrays-gpr/main.s	math/addarrays-gpr	examples/math/addarrays-gpr	COMPLETE: staging reference
+x86_64_consolidated/math/addarrays-multithread/avx2_addarrays_float.s	math/addarrays-multithread	lib/math/addarrays/avx2_addarrays_float.s	COMPLETE: staging reference
+x86_64_consolidated/math/addarrays-multithread/avx2_thread_bridge.s	math/addarrays-multithread	examples/math/addarrays-multithread	COMPLETE: staging reference
+x86_64_consolidated/math/addarrays-multithread/generate_data.s	math/addarrays-multithread	lib/math/addarrays/generate_data.s	COMPLETE: staging reference
+x86_64_consolidated/math/addarrays-multithread/main_threaded.s	math/addarrays-multithread	examples/math/addarrays-multithread	COMPLETE: staging reference
+x86_64_consolidated/math/addarrays-scalar/main.s	math/addarrays-scalar	examples/math/addarrays-scalar	COMPLETE: staging reference
+x86_64_consolidated/math/addarrays-scalar/scalar_addarrays.s	math/addarrays-scalar	lib/math/addarrays/scalar_addarrays.s	COMPLETE: staging reference
+x86_64_consolidated/math/addarrays-sse/main.s	math/addarrays-sse	examples/math/addarrays-sse	COMPLETE: staging reference
+x86_64_consolidated/math/addarrays-sse/sse_addarrays.s	math/addarrays-sse	lib/math/addarrays/sse_addarrays.s	COMPLETE: staging reference
+x86_64_consolidated/math/easter/easter.s	math/easter	examples/math/easter	COMPLETE: staging reference
+x86_64_consolidated/math/facrecursive/facrecursive.s	math/facrecursive	examples/math/facrecursive	COMPLETE: staging reference
+x86_64_consolidated/math/fibiterative/fibiterative.s	math/fibiterative	examples/math/fibiterative	COMPLETE: staging reference
+x86_64_consolidated/math/fibrecursive/fibrecursive.s	math/fibrecursive	examples/math/fibrecursive	COMPLETE: staging reference
+x86_64_consolidated/math/minmax/minmax.s	math/minmax	examples/math/minmax	COMPLETE: staging reference
+x86_64_consolidated/math/quadraticequations/quadraticequations.s	math/quadraticequations	examples/math/quadraticequations	COMPLETE: staging reference
+x86_64_consolidated/mouse/gpm_mouse_client/gpm_mouse_client.s	mouse/gpm_mouse_client	examples/mouse/gpm_mouse_client	COMPLETE: staging reference
+x86_64_consolidated/mouse/gpm_mouse_modifiers/gpm_mouse_modifiers.s	mouse/gpm_mouse_modifiers	examples/mouse/gpm_mouse_modifiers	COMPLETE: staging reference
+x86_64_consolidated/mouse/gpm_ncurses_menu/gpm_ncurses_menu.s	mouse/gpm_ncurses_menu	examples/mouse/gpm_ncurses_menu	COMPLETE: staging reference
+x86_64_consolidated/mouse/gpm_roi_windows/gpm_roi_windows.s	mouse/gpm_roi_windows	examples/mouse/gpm_roi_windows	COMPLETE: staging reference
+x86_64_consolidated/networking/ftpsocket/ftpsocket.s	networking/ftpsocket	examples/networking/ftpsocket	COMPLETE: staging reference
+x86_64_consolidated/networking/httpclient/httpclient.s	networking/httpclient	examples/networking/httpclient	COMPLETE: staging reference
+x86_64_consolidated/networking/httpserver/httpserver.s	networking/httpserver	examples/networking/httpserver	COMPLETE: staging reference
+x86_64_consolidated/networking/httpsocket/httpsocket.s	networking/httpsocket	examples/networking/httpsocket;lib/networking	COMPLETE: staging reference
+x86_64_consolidated/networking/ip2hex/ip2hex.s	networking/ip2hex	examples/networking/ip2hex;lib/networking/ipv4.s	COMPLETE: staging reference
+x86_64_consolidated/networking/socket/socket.s	networking/socket	examples/networking/socket	COMPLETE: staging reference
+x86_64_consolidated/networking/sockettest/sockettest.s	networking/sockettest	examples/networking/sockettest	COMPLETE: staging reference
+x86_64_consolidated/networking/sslsocket/sslsocket.s	networking/sslsocket	examples/networking/sslsocket	COMPLETE: staging reference
+x86_64_consolidated/oop/bits/bits.s	oop/bits	examples/oop/bits;lib/oop	COMPLETE: staging reference
+x86_64_consolidated/oop/databus/databus.s	oop/databus	examples/oop/databus	COMPLETE: staging reference
+x86_64_consolidated/random/chaos_demo/chaos_demo.s	random/chaos_demo	examples/random/chaos_demo	COMPLETE: staging reference
+x86_64_consolidated/random/congruentialrng/congruentialrng.s	random/congruentialrng	examples/random/congruentialrng	COMPLETE: staging reference
+x86_64_consolidated/random/mt19937-32-review/MT19937-32.s	random/mt19937-32-review	examples/random/mt19937-32	COMPLETE: staging reference
+x86_64_consolidated/random/mt19937-32/MT19937.s	random/mt19937-32	examples/random/mt19937-32	COMPLETE: staging reference
+x86_64_consolidated/random/mt19937-64-review/mt19937_64.s	random/mt19937-64-review	examples/random/mt19937-64	COMPLETE: staging reference
+x86_64_consolidated/random/mt19937-64/MT19937-64.s	random/mt19937-64	examples/random/mt19937-64	COMPLETE: staging reference
+x86_64_consolidated/random/xorshift/xorshift.s	random/xorshift	examples/random/xorshift	COMPLETE: staging reference
+x86_64_consolidated/system/smc_example1/smc_example1.s	system/smc_example1	examples/system/smc_example1	COMPLETE: staging reference
+x86_64_consolidated/system/smc_example4/smc_example4.s	system/smc_example4	examples/system/smc_example4	COMPLETE: staging reference
+x86_64_consolidated/tui/biorhythm/biorhythm.s	tui/biorhythm	examples/tui/biorhythm	COMPLETE: staging reference
+x86_64_consolidated/tui/dealcards/dealcards.s	tui/dealcards	examples/tui/dealcards	COMPLETE: staging reference
+x86_64_consolidated/tui/dirinfo/dirinfo.s	tui/dirinfo	examples/tui/dirinfo	COMPLETE: staging reference
+x86_64_consolidated/tui/isatty/isatty.s	tui/isatty	examples/tui/isatty	COMPLETE: staging reference
+x86_64_consolidated/tui/keyfilter/keyfilter.s	tui/keyfilter	examples/tui/keyfilter	COMPLETE: staging reference
+x86_64_consolidated/tui/waitforenterkeypress/waitforenterkeypress.s	tui/waitforenterkeypress	examples/tui/waitforenterkeypress	COMPLETE: staging reference
+x86_64_consolidated/tui/waitforkeypress/waitforkeypress.s	tui/waitforkeypress	examples/tui/waitforkeypress	COMPLETE: staging reference
+x86_64_consolidated/validation/bebankacc/bebankacc.s	validation/bebankacc	examples/validation/bebankacc	COMPLETE: staging reference
+x86_64_consolidated/validation/bedrvrlic/bedrvrlic.s	validation/bedrvrlic	examples/validation/bedrvrlic	COMPLETE: staging reference
+x86_64_consolidated/validation/beidcard/beidcard.s	validation/beidcard	examples/validation/beidcard	COMPLETE: staging reference
+x86_64_consolidated/validation/berrn/berrn.s	validation/berrn	examples/validation/berrn	COMPLETE: staging reference
+x86_64_consolidated/validation/besiscard/besiscard.s	validation/besiscard	examples/validation/besiscard	COMPLETE: staging reference
+x86_64_consolidated/validation/bevatnr/bevatnr.s	validation/bevatnr	examples/validation/bevatnr	COMPLETE: staging reference
+x86_64_consolidated/validation/structmsg/structmsg.s	validation/structmsg	examples/validation/structmsg	COMPLETE: staging reference
+x86_64_consolidated/validation/vatchecker/vatchecker.s	validation/vatchecker	examples/validation/vatchecker	COMPLETE: staging reference
+x86_64_consolidated/validation/vatchecker-cgi/vatchecker-cgi.s	validation/vatchecker-cgi	examples/validation/vatchecker-cgi	COMPLETE: staging reference
+x86_64_consolidated/validation/viesvatchecker/viesvatchecker.s	validation/viesvatchecker	examples/validation/viesvatchecker	COMPLETE: staging reference
+x86_64_consolidated/algorithms/bubblesort/bubblesort.s	algorithms/bubblesort	examples/algorithms/bubblesort	COMPLETE: staging reference
+x86_64_consolidated/algorithms/josephus/josephus.s	algorithms/josephus	examples/algorithms/josephus	COMPLETE: staging reference
+x86_64_consolidated/algorithms/sudoku_solver/sudoku_solver.s	algorithms/sudoku_solver	examples/algorithms/sudoku_solver;lib/algorithms	COMPLETE: staging reference
+x86_64_consolidated/lib/conversion/bcd2ascii/bcd2ascii_uint4.s	lib/conversion/bcd2ascii	lib/conversion/bcd2ascii.s	COMPLETE: staging reference
+x86_64_consolidated/lib/conversion/bcd2bin_uint128/bcd2bin_uint128.s	lib/conversion/bcd2bin_uint128	lib/conversion/bcd2bin_uint128.s	COMPLETE: staging reference
+x86_64_consolidated/lib/conversion/bcd2bin_uint16/bcd2bin_uint16.s	lib/conversion/bcd2bin_uint16	lib/conversion/bcd2bin_uint16.s	COMPLETE: staging reference
+x86_64_consolidated/lib/conversion/bcd2bin_uint32/bcd2bin_uint32.s	lib/conversion/bcd2bin_uint32	lib/conversion/bcd2bin_uint32.s	COMPLETE: staging reference
+x86_64_consolidated/lib/conversion/bcd2bin_uint4/bcd2bin_uint4.s	lib/conversion/bcd2bin_uint4	lib/conversion/bcd2bin_uint4.s	COMPLETE: staging reference
+x86_64_consolidated/lib/conversion/bcd2bin_uint64/bcd2bin_uint64.s	lib/conversion/bcd2bin_uint64	lib/conversion/bcd2bin_uint64.s	COMPLETE: staging reference
+x86_64_consolidated/lib/conversion/bcd2bin_uint8/bcd2bin_uint8.s	lib/conversion/bcd2bin_uint8	lib/conversion/bcd2bin_uint8.s	COMPLETE: staging reference
+x86_64_consolidated/lib/conversion/bin2bcd_big/bin2bcd_big.s	lib/conversion/bin2bcd_big	lib/conversion/bin2bcd_big.s	COMPLETE: staging reference
+x86_64_consolidated/lib/conversion/bin2bcd_uint128/bin2bcd_uint128.s	lib/conversion/bin2bcd_uint128	lib/conversion/bin2bcd_lanes.s	COMPLETE: staging reference
+x86_64_consolidated/lib/conversion/bin2bcd_uint16/bin2bcd_uint16.s	lib/conversion/bin2bcd_uint16	lib/conversion/bin2bcd.s;lib/conversion/bin2bcd_lanes.s	COMPLETE: staging reference
+x86_64_consolidated/lib/conversion/bin2bcd_uint256/bin2bcd_uint256.s	lib/conversion/bin2bcd_uint256	lib/conversion/bin2bcd_lanes.s	COMPLETE: staging reference
+x86_64_consolidated/lib/conversion/bin2bcd_uint4/bin2bcd_uint4.s	lib/conversion/bin2bcd_uint4	lib/conversion/bin2bcd.s	COMPLETE: staging reference
+x86_64_consolidated/lib/conversion/bin2bcd_uint64/bin2bcd_uint64.s	lib/conversion/bin2bcd_uint64	lib/conversion/bin2bcd.s;lib/conversion/bin2bcd_lanes.s	COMPLETE: staging reference
+x86_64_consolidated/lib/conversion/bin2bcd_uint8/bin2bcd_uint8.s	lib/conversion/bin2bcd_uint8	lib/conversion/bin2bcd.s	COMPLETE: staging reference
+x86_64_consolidated/lib/conversion/bin2bcd_uint8_unpacked/bin2bcdU_uint128.s	lib/conversion/bin2bcd_uint8_unpacked	lib/conversion/bin2bcdU.s	COMPLETE: staging reference
+x86_64_consolidated/lib/conversion/bin2bcdp_uint16/bin2bcdP_uint16.s	lib/conversion/bin2bcdp_uint16	lib/conversion/bin2bcdP.s	COMPLETE: staging reference
+x86_64_consolidated/lib/conversion/bin2bcdp_uint32/bin2bcdP_uint32.s	lib/conversion/bin2bcdp_uint32	lib/conversion/bin2bcdP.s	COMPLETE: staging reference
+x86_64_consolidated/lib/conversion/bin2bcdp_uint4/bin2bcdP_uint4.s	lib/conversion/bin2bcdp_uint4	lib/conversion/bin2bcdP.s	COMPLETE: staging reference
+x86_64_consolidated/lib/conversion/bin2bcdp_uint64/bin2bcdP_uint64.s	lib/conversion/bin2bcdp_uint64	lib/conversion/bin2bcdP.s	COMPLETE: staging reference
+x86_64_consolidated/lib/conversion/bin2bcdp_uint8/bin2bcdP_uint8.s	lib/conversion/bin2bcdp_uint8	lib/conversion/bin2bcdP.s	COMPLETE: staging reference
+x86_64_consolidated/lib/conversion/bin2bcdu_uint16/bin2bcdU_uint16.s	lib/conversion/bin2bcdu_uint16	lib/conversion/bin2bcdU.s	COMPLETE: staging reference
+x86_64_consolidated/lib/conversion/bin2bcdu_uint32/bin2bcdU_uint32.s	lib/conversion/bin2bcdu_uint32	lib/conversion/bin2bcdU.s	COMPLETE: staging reference
+x86_64_consolidated/lib/conversion/bin2bcdu_uint4/bin2bcdU_uint4.s	lib/conversion/bin2bcdu_uint4	lib/conversion/bin2bcdU.s	COMPLETE: staging reference
+x86_64_consolidated/lib/conversion/bin2bcdu_uint64/bin2bcdU_uint64.s	lib/conversion/bin2bcdu_uint64	lib/conversion/bin2bcdU.s	COMPLETE: staging reference
+x86_64_consolidated/lib/conversion/bin2bcdu_uint8/bin2bcdU_uint8.s	lib/conversion/bin2bcdu_uint8	lib/conversion/bin2bcdU.s	COMPLETE: staging reference
+x86_64_consolidated/lib/conversion/bin2hex_uint128/bin2hex_uint128.s	lib/conversion/bin2hex_uint128	lib/conversion/bin2hex_vectors.s	COMPLETE: staging reference
+x86_64_consolidated/lib/conversion/bin2hex_uint256/bin2hex_uint256.s	lib/conversion/bin2hex_uint256	lib/conversion/bin2hex_vectors.s	COMPLETE: staging reference
+x86_64_consolidated/lib/conversion/bin2hexascii_uint128/bin2hexascii_uint128.s	lib/conversion/bin2hexascii_uint128	lib/conversion/bin2hex_vectors.s	COMPLETE: staging reference
+x86_64_consolidated/lib/conversion/bin2hexascii_uint16/bin2hexascii_uint16.s	lib/conversion/bin2hexascii_uint16	lib/conversion/bin2hexascii.s	COMPLETE: staging reference
+x86_64_consolidated/lib/conversion/bin2hexascii_uint256/bin2hexascii_uint256.s	lib/conversion/bin2hexascii_uint256	lib/conversion/bin2hex_vectors.s	COMPLETE: staging reference
+x86_64_consolidated/lib/conversion/bin2hexascii_uint32/bin2hexascii_uint32.s	lib/conversion/bin2hexascii_uint32	lib/conversion/bin2hexascii.s	COMPLETE: staging reference
+x86_64_consolidated/lib/conversion/bin2hexascii_uint4/bin2hexascii_uint4.s	lib/conversion/bin2hexascii_uint4	lib/conversion/bin2hexascii.s;lib/conversion/bin2hexascii_uint8.s;lib/conversion/bin2hex_vectors.s	COMPLETE: staging reference
+x86_64_consolidated/lib/conversion/bin2hexascii_uint64/bin2hexascii_uint64.s	lib/conversion/bin2hexascii_uint64	lib/conversion/bin2hexascii.s	COMPLETE: staging reference
+x86_64_consolidated/lib/conversion/bin2hexascii_uint8/bin2hexascii_uint8.s	lib/conversion/bin2hexascii_uint8	lib/conversion/bin2hexascii_uint8.s	COMPLETE: staging reference
+x86_64_consolidated/lib/conversion/u64toa/u64toa.s	lib/conversion/u64toa	lib/conversion/u64toa.s	COMPLETE: staging reference
+x86_64_consolidated/lib/conversion/u64tobin/u64tobin.s	lib/conversion/u64tobin	lib/conversion/u64tobin.s	COMPLETE: staging reference
+x86_64_consolidated/lib/conversion/u64tohex/u64tohex.s	lib/conversion/u64tohex	lib/conversion/u64tohex.s	COMPLETE: staging reference
+x86_64_consolidated/lib/io/print_stringz/print_stringz.s	lib/io/print_stringz	lib/io/print_stringz.s;lib/io/write_span.s	COMPLETE: staging reference
+x86_64_consolidated/lib/io/print_uint8array/print_uint8array.s	lib/io/print_uint8array	lib/io/print_uint8array.s;lib/io/write_span.s	COMPLETE: staging reference
+x86_64_consolidated/lib/legacy/bytebcd2ascii/bytebcd2ascii.s	lib/legacy/bytebcd2ascii	lib/conversion/bcd2ascii.s	COMPLETE: staging reference
+x86_64_consolidated/lib/legacy/bytebcd2bin/bytebcd2bin.s	lib/legacy/bytebcd2bin	lib/conversion/bcd_reverse.s	COMPLETE: staging reference
+x86_64_consolidated/lib/legacy/bytebin2bcd/bytebin2bcd.s	lib/legacy/bytebin2bcd	lib/conversion/bcd_rotate.s	COMPLETE: staging reference
+x86_64_consolidated/lib/legacy/bytebin2hexascii/bytebin2hexascii.s	lib/legacy/bytebin2hexascii	lib/conversion/hex_legacy.s	COMPLETE: staging reference
+x86_64_consolidated/lib/legacy/dwordbcd2ascii/dwordbcd2ascii.s	lib/legacy/dwordbcd2ascii	lib/conversion/bcd2ascii.s	COMPLETE: staging reference
+x86_64_consolidated/lib/legacy/dwordbcd2bin/dwordbcd2bin.s	lib/legacy/dwordbcd2bin	lib/conversion/bcd_reverse.s	COMPLETE: staging reference
+x86_64_consolidated/lib/legacy/dwordbin2bcd/dwordbin2bcd.s	lib/legacy/dwordbin2bcd	lib/conversion/bcd_rotate.s	COMPLETE: staging reference
+x86_64_consolidated/lib/legacy/dwordbin2hexascii/dwordbin2hexascii.s	lib/legacy/dwordbin2hexascii	lib/conversion/hex_legacy.s	COMPLETE: staging reference
+x86_64_consolidated/lib/legacy/fpubcd2hex/fpubcd2hex.s	lib/legacy/fpubcd2hex	lib/conversion/bcd_x87.s	COMPLETE: staging reference
+x86_64_consolidated/lib/legacy/fpuhex2bcd/fpuhex2bcd.s	lib/legacy/fpuhex2bcd	lib/conversion/bcd_x87.s	COMPLETE: staging reference
+x86_64_consolidated/lib/legacy/nibblebcd2ascii/nibblebcd2ascii.s	lib/legacy/nibblebcd2ascii	lib/conversion/bcd2ascii.s	COMPLETE: staging reference
+x86_64_consolidated/lib/legacy/nibblebcd2bin/nibblebcd2bin.s	lib/legacy/nibblebcd2bin	lib/conversion/bcd_reverse.s	COMPLETE: staging reference
+x86_64_consolidated/lib/legacy/nibblebin2bcd/nibblebin2bcd.s	lib/legacy/nibblebin2bcd	lib/conversion/bcd_rotate.s	COMPLETE: staging reference
+x86_64_consolidated/lib/legacy/nibblebin2hexascii/nibblebin2hexascii.s	lib/legacy/nibblebin2hexascii	lib/conversion/hex_legacy.s	COMPLETE: staging reference
+x86_64_consolidated/lib/legacy/qwordbcd2ascii/qwordbcd2ascii.s	lib/legacy/qwordbcd2ascii	lib/conversion/bcd2ascii.s	COMPLETE: staging reference
+x86_64_consolidated/lib/legacy/qwordbcd2bin/qwordbcd2bin.s	lib/legacy/qwordbcd2bin	lib/conversion/bcd_reverse.s	COMPLETE: staging reference
+x86_64_consolidated/lib/legacy/qwordbin2bcd/qwordbin2bcd.s	lib/legacy/qwordbin2bcd	lib/conversion/bcd_rotate.s	COMPLETE: staging reference
+x86_64_consolidated/lib/legacy/qwordbin2hexascii/qwordbin2hexascii.s	lib/legacy/qwordbin2hexascii	lib/conversion/hex_legacy.s	COMPLETE: staging reference
+x86_64_consolidated/lib/legacy/switchcase/switchcase.s	lib/legacy/switchcase	lib/strings/switchcase.s	COMPLETE: staging reference
+x86_64_consolidated/lib/legacy/tolower/tolower.s	lib/legacy/tolower	lib/strings/tolower.s	COMPLETE: staging reference
+x86_64_consolidated/lib/legacy/toupper/toupper.s	lib/legacy/toupper	lib/strings/toupper.s	COMPLETE: staging reference
+x86_64_consolidated/lib/legacy/wordbcd2ascii/wordbcd2ascii.s	lib/legacy/wordbcd2ascii	lib/conversion/bcd2ascii.s	COMPLETE: staging reference
+x86_64_consolidated/lib/legacy/wordbcd2bin/wordbcd2bin.s	lib/legacy/wordbcd2bin	lib/conversion/bcd_reverse.s	COMPLETE: staging reference
+x86_64_consolidated/lib/legacy/wordbin2bcd/wordbin2bcd.s	lib/legacy/wordbin2bcd	lib/conversion/bcd_rotate.s	COMPLETE: staging reference
+x86_64_consolidated/lib/legacy/wordbin2hexascii/wordbin2hexascii.s	lib/legacy/wordbin2hexascii	lib/conversion/hex_legacy.s	COMPLETE: staging reference
+x86_64_consolidated/lib/math/fisher_yates_shuffle/fisher_yates_shuffle.s	lib/math/fisher_yates_shuffle	lib/math/fisher_yates_shuffle.s	COMPLETE: staging reference
+x86_64_consolidated/lib/math/merge_shuffle/merge_shuffle.s	lib/math/merge_shuffle	lib/math/merge_shuffle.s	COMPLETE: staging reference
+x86_64_consolidated/lib/math/nlz/nlz.s	lib/math/nlz	lib/math/nlz.s	COMPLETE: staging reference
+x86_64_consolidated/lib/math/popcount/popcount.s	lib/math/popcount	lib/math/popcount.s	COMPLETE: staging reference
+x86_64_consolidated/lib/math/sattolo_shuffle/sattolo_shuffle.s	lib/math/sattolo_shuffle	lib/math/sattolo_shuffle.s	COMPLETE: staging reference
+x86_64_consolidated/lib/math/signed_rotate/signed_rotate.s	lib/math/signed_rotate	lib/math/signed_rotate.s	COMPLETE: staging reference
+x86_64_consolidated/lib/strings/strlen/strlen.s	lib/strings/strlen	lib/strings/strlen.s	COMPLETE: staging reference
+x86_64_consolidated/lib/strings/switchcase_gpr/switchcase_gpr.s	lib/strings/switchcase_gpr	lib/strings/switchcase_gpr.s	COMPLETE: staging reference
+x86_64_consolidated/lib/strings/switchcase_xmm/switchcase_xmm.s	lib/strings/switchcase_xmm	lib/strings/switchcase_branch.s	COMPLETE: staging reference
+x86_64_consolidated/lib/strings/switchcase_ymm/switchcase_ymm.s	lib/strings/switchcase_ymm	lib/strings/switchcase_ymm.s	COMPLETE: staging reference
+x86_64_consolidated/lib/strings/switchcase_zmm/switchcase_zmm.s	lib/strings/switchcase_zmm	lib/strings/switchcase_zmm.s	COMPLETE: staging reference
+x86_64_consolidated/lib/strings/tolower_gpr/tolower_gpr.s	lib/strings/tolower_gpr	lib/strings/tolower_gpr.s	COMPLETE: staging reference
+x86_64_consolidated/lib/strings/tolower_xmm/tolower_xmm.s	lib/strings/tolower_xmm	lib/strings/tolower_xmm.s	COMPLETE: staging reference
+x86_64_consolidated/lib/strings/tolower_ymm/tolower_ymm.s	lib/strings/tolower_ymm	lib/strings/tolower_ymm.s	COMPLETE: staging reference
+x86_64_consolidated/lib/strings/tolower_zmm/tolower_zmm.s	lib/strings/tolower_zmm	lib/strings/tolower_zmm.s	COMPLETE: staging reference
+x86_64_consolidated/lib/strings/toupper_gpr/toupper_gpr.s	lib/strings/toupper_gpr	lib/strings/toupper_gpr.s	COMPLETE: staging reference
+x86_64_consolidated/lib/strings/toupper_xmm/toupper_xmm.s	lib/strings/toupper_xmm	lib/strings/toupper_xmm.s	COMPLETE: staging reference
+x86_64_consolidated/lib/strings/toupper_ymm/toupper_ymm.s	lib/strings/toupper_ymm	lib/strings/toupper_ymm.s	COMPLETE: staging reference
+x86_64_consolidated/lib/strings/toupper_zmm/toupper_zmm.s	lib/strings/toupper_zmm	lib/strings/toupper_zmm.s	COMPLETE: staging reference
+x86_64_consolidated/lib/system/daysinmonth/daysinmonth.s	lib/system/daysinmonth	lib/time/daysinmonth.s	COMPLETE: staging reference
+x86_64_consolidated/lib/system/ftok/ftok.s	lib/system/ftok	lib/system/ftok.s	COMPLETE: staging reference
+x86_64_consolidated/lib/system/leapyear/leapyear.s	lib/system/leapyear	lib/time/leapyear.s	COMPLETE: staging reference
+x86_64_consolidated/lib/system/pagesize/pagesize.s	lib/system/pagesize	lib/system/pagesize.s	COMPLETE: staging reference
+x86_64_consolidated/lib/system/quadrimester/quadrimester.s	lib/system/quadrimester	lib/time/quadrimester.s	COMPLETE: staging reference
+x86_64_consolidated/lib/system/semester/semester.s	lib/system/semester	lib/time/semester.s	COMPLETE: staging reference
+x86_64_consolidated/lib/system/shiftedmonth/shiftedmonth.s	lib/system/shiftedmonth	lib/time/shiftedmonth.s	COMPLETE: staging reference
+x86_64_consolidated/lib/system/sleep/sleep.s	lib/system/sleep	lib/system/sleep.s	COMPLETE: staging reference
+x86_64_consolidated/lib/system/trimester/trimester.s	lib/system/trimester	lib/time/trimester.s	COMPLETE: staging reference
+x86_64_consolidated/lib/time/daysinmonth/daysinmonth.s	lib/time/daysinmonth	lib/time/daysinmonth.s	COMPLETE: staging reference
+x86_64_consolidated/lib/time/leapyear/leapyear.s	lib/time/leapyear	lib/time/leapyear.s	COMPLETE: staging reference
+x86_64_consolidated/lib/time/quadrimester/quadrimester.s	lib/time/quadrimester	lib/time/quadrimester.s	COMPLETE: staging reference
+x86_64_consolidated/lib/time/semester/semester.s	lib/time/semester	lib/time/semester.s	COMPLETE: staging reference
+x86_64_consolidated/lib/time/shiftedmonth/shiftedmonth.s	lib/time/shiftedmonth	lib/time/shiftedmonth.s	COMPLETE: staging reference
+x86_64_consolidated/lib/time/trimester/trimester.s	lib/time/trimester	lib/time/trimester.s	COMPLETE: staging reference
+x86_64_consolidated/lib/time/weekend/weekend.s	lib/time/weekend	lib/time/weekend.s	COMPLETE: staging reference
+x86_64_consolidated/tui/arguments/arguments.s	tui/arguments	examples/tui/arguments	COMPLETE: staging reference
+x86_64_consolidated/tui/cmake-hello/hello.s	tui/cmake-hello	examples/tui/cmake-hello	COMPLETE: staging reference
+x86_64_consolidated/tui/cpuid/cpuid.s	tui/cpuid	examples/tui/cpuid	COMPLETE: staging reference
+x86_64_consolidated/tui/cwd/cwd.s	tui/cwd	examples/tui/cwd	COMPLETE: staging reference
+x86_64_consolidated/tui/hello-functions/main.s	tui/hello-functions	examples/tui/hello-functions	COMPLETE: staging reference
+x86_64_consolidated/tui/hello-functions/print.s	tui/hello-functions	examples/tui/hello-functions	COMPLETE: staging reference
+x86_64_consolidated/tui/hello/hello.s	tui/hello	examples/tui/hello	COMPLETE: staging reference
+x86_64_consolidated/tui/inputdemo/inputdemo.s	tui/inputdemo	examples/tui/inputdemo	COMPLETE: staging reference
+x86_64_consolidated/tui/palindrome/palindrome.s	tui/palindrome	examples/tui/palindrome	COMPLETE: staging reference
+x86_64_consolidated/tui/printenv/printenv.s	tui/printenv	examples/tui/printenv	COMPLETE: staging reference
+x86_64_consolidated/tui/qmake-hello/hello.s	tui/hello-main	examples/tui/hello-main	COMPLETE: staging reference; qmake RETIRED (obsolete NASM build generator)
+x86_64_consolidated/tui/readfile/readfile.s	tui/readfile	examples/tui/readfile	COMPLETE: staging reference
+x86_64_consolidated/tui/rotatebits/rotatebits.s	tui/rotatebits	examples/tui/rotatebits	COMPLETE: staging reference
+x86_64_consolidated/tui/uuid/uuid.s	tui/uuid	examples/tui/uuid	COMPLETE: staging reference
+x86_64_consolidated/tui/winsize/winsize.s	tui/winsize	examples/tui/winsize	COMPLETE: staging reference
+nasm-archive/examples/qt/qtwidgetnasm/qtwidgetnasm.pro	gui/sayhello	lib/sayhello	COMPLETE: RETIRED obsolete NASM-era qmake generator, assembly retained
+nasm-archive/libraries/functions/functions.pro	build/functions	lib/system;lib/time	COMPLETE: RETIRED obsolete NASM-era qmake generator, assembly retained
+nasm-archive/projects/extxterm/extxterm.pro	ipc/extxterm	examples/ipc/extxterm	COMPLETE: RETIRED obsolete NASM-era qmake generator, assembly retained
+nasm-archive/support/Examples/Builds/qmake/hello/hello.pro	tui/hello-main	examples/tui/hello-main	COMPLETE: RETIRED obsolete NASM-era qmake generator, assembly retained
+nasm-archive/support/Examples/Builds/qmake/mysqlversion/mysqlversion.pro	database/mysqlversion	examples/database/mysqlversion	COMPLETE: RETIRED obsolete NASM-era qmake generator, assembly retained
+x86_64/examples/tui/basics/QT/qtwidgetnasm/qtwidgetnasm.pro	gui/sayhello	lib/sayhello	COMPLETE: RETIRED obsolete NASM-era qmake generator, assembly retained

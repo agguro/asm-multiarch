@@ -1,0 +1,21 @@
+# gtkfixed on AArch64
+
+Place three buttons at fixed offsets inside a centered window.
+
+The original GTK 3 subtree example requests 80 by 35 buttons at
+(150, 50), (15, 15) and (100, 100) in that order. Their upper-left
+positions should remain unchanged as the window grows.
+
+See [the maintained x86_64 version](../../../../x86_64/examples/gui/gtkfixed/README.md)
+for historical references and asset provenance.
+Use `make variants` for default in release and debug with
+GNU cross binutils. Objects target Armv8-A Linux AAPCS64. The shared
+rules check ELF sections, relocations and disassembly. On this host
+target GTK 3 and GObject are missing. Linking failed and GUI tests
+remain unrun.
+
+With the target libraries and loader in SYSROOT, run `make gui-test`
+for one selection under QEMU user mode. The shared Python harness uses
+a disposable HOME, Xvfb, xauth, xdotool, xprop and host Xlib. It also
+checks initialization without DISPLAY. Use `make link` to require a
+complete executable without opening a display.

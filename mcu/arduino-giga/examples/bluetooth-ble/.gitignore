@@ -1,0 +1,4 @@
+/build/
+/backups/
+/.venv/
+__pycache__/

@@ -1,0 +1,2 @@
+ebx: 04h
+No endless loop here!

@@ -1,0 +1,62 @@
+// ==============================================================================
+// File:        gpu_pointertest.ptx
+// Author:      agguro
+// Date:        August 20, 2026 
+// Description: CUDA PTX kernel to test and verify 64-bit pointer passing and storage.
+// Architecture: NVIDIA PTX sm_61
+//
+// Copyright 2026 agguro
+//
+// Licensed under the Apache License, Version 2.0 (the "License");
+// you may not use this file except in compliance with the License.
+// You may obtain a copy of the License at
+//
+//        http://www.apache.org/licenses/LICENSE-2.0
+//
+// Unless required by applicable law or agreed to in writing, software
+// distributed under the License is distributed on an "AS IS" BASIS,
+// WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+// See the License for the specific language governing permissions and
+// limitations under the License.
+// ==============================================================================
+
+.version 7.8
+.target sm_61
+.address_size 64
+
+.file 1 "gpu_pointertest.ptx"
+
+.visible .entry pointertest(
+    .param .u64 a,
+    .param .u64 b,
+    .param .u64 c,
+    .param .u64 n
+) {
+    /* --- Register Declarations --- */
+    .reg .b64     %ra;
+    .reg .b64     %rb;
+    .reg .b64     %rc;
+    .reg .b64     %rd_out;
+
+    /* --- STEP 1: Load pointer 'a' from parameter space --- *
+     * Fetch the 64-bit memory address passed as parameter 'a'. */
+    ld.param.u64  %ra, [a];
+
+    /* --- STEP 2: Load pointer 'b' from parameter space --- *
+     * Fetch the 64-bit memory address passed as parameter 'b'. */
+    ld.param.u64  %rb, [b];
+
+    /* --- STEP 3: Load pointer 'c' from parameter space --- *
+     * Fetch the 64-bit memory address passed as parameter 'c'. */
+    ld.param.u64  %rc, [c];
+
+    /* --- STEP 4: Store pointers sequentially into global VRAM --- *
+     * Use pointer 'c' as the destination to store all three addresses *
+     * as an 8-byte (64-bit) value sequence.                          */
+    st.global.u64 [%rc],    %ra;
+    st.global.u64 [%rc+8],  %rb;
+    st.global.u64 [%rc+16], %rc;
+
+    /* --- STEP 5: Terminate thread execution --- */
+    ret;
+}

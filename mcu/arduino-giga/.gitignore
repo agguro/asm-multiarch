@@ -1,0 +1,72 @@
+# Generated library catalog and older library-build workspace
+/catalog/
+/library-build/
+
+# Central imported libraries (all imported profiles and metadata)
+/lib/m4/*
+/lib/m7/*
+!/lib/m4/.gitkeep
+!/lib/m7/.gitkeep
+
+# Legacy per-project imported libraries
+**/lib/m4/*
+**/lib/m7/*
+!**/lib/m4/.gitkeep
+!**/lib/m7/.gitkeep
+
+# Build output, flash backups and migration backups
+#**/build/
+**/backups/
+/migration-backups/
+/library-backup-*/
+/.central-libs-migration.lock
+.import-libraries.lock
+
+# Generated outputs
+*.o
+*.aa
+*.elf
+*.bin
+#*.hex
+#*.map
+#*.lst
+*.d
+#*.log
+
+# Editor files
+*.tmp
+*.bak
+*.swp
+*~
+
+# Project configurations and embedded image assets
+!/examples/**/config.mk
+!**/assets/image.bin
+
+# GIGA reverse engineering database
+inventory-giga.sqlite
+inventory-giga.sqlite-*
+
+# Local reverse-engineering knowledge base
+/reversing/*.sqlite
+/reversing/*.sqlite-*
+/reversing/documentation/
+
+# Codex generated artifacts
+#/codex/build/
+#/codex/checkpoints/
+/codex/watchdog/
+/codex/**/__pycache__/
+
+# Watchdog runtime
+/watchdog/
+
+
+# Preserve Codex research and build artifacts
+!/codex/**/build/
+!/codex/**/*.o
+!/codex/**/*.aa
+!/codex/**/*.elf
+!/codex/**/*.bin
+!/codex/**/*.d
+!/codex/checkpoints/

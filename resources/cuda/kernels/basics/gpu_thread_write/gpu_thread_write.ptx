@@ -1,0 +1,52 @@
+/*
+ * gpu_thread_write.ptx
+ *
+ * This kernel calculates a unique global index for each thread across 
+ * the entire grid (multi-block support) and writes that index as a 
+ * float value to the corresponding position in global memory.
+ */
+
+.version 6.5
+.target sm_61
+.address_size 64
+
+.visible .entry gpu_thread_write(
+    .param .u64 a,    // Unused source pointer
+    .param .u64 b,    // Unused source pointer
+    .param .u64 c,    // Destination pointer (output buffer)
+    .param .u32 n     // Size of the buffer (limit check recommended for production)
+) {
+    .reg .u32 %block_id, %block_dim, %thread_id, %global_idx;
+    .reg .u64 %base_ptr, %byte_offset, %dest_ptr;
+    .reg .f32 %val_f32;
+
+    // 1. Calculate Global Thread ID
+    // Logic: i = (blockIdx.x * blockDim.x) + threadIdx.x
+    mov.u32 %block_id, %ctaid.x;   // Get Block ID
+    mov.u32 %block_dim, %ntid.x;  // Get Number of Threads per Block
+    mov.u32 %thread_id, %tid.x;   // Get Thread ID within the current block
+    
+    // mad.lo.u32: Multiply-Add (low 32-bits)
+    // %global_idx = (%block_id * %block_dim) + %thread_id
+    mad.lo.u32 %global_idx, %block_id, %block_dim, %thread_id;
+
+    // 2. Load the destination base address from parameters
+    ld.param.u64 %base_ptr, [c];
+
+    // 3. Calculate Memory Offset
+    // Each float is 4 bytes. We promote the 32-bit index to 64-bit for safe arithmetic.
+    mul.wide.u32 %byte_offset, %global_idx, 4;
+    add.u64 %dest_ptr, %base_ptr, %byte_offset;
+
+    // 4. Data Transformation
+    // Convert the integer index to a 32-bit float (e.g., index 5 becomes 5.0f)
+    // .rn = round to nearest even
+    cvt.rn.f32.u32 %val_f32, %global_idx;
+
+    // 5. Store the result to Global Memory
+    // The pointer arithmetic ensures each thread writes to a unique 4-byte slot.
+    st.global.f32 [%dest_ptr], %val_f32;
+
+    // 6. Exit
+    ret;
+}

@@ -1,0 +1,12 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>CGI root directory</title>
+<h1>CGI root directory</h1>
+<button type="button">Get the CGI root directory</button>
+<output></output>
+<script>
+document.querySelector("button").onclick = async () => {
+    const response = await fetch("/bin/cgiroot")
+    document.querySelector("output").textContent = (await response.text()).replace(/\0$/, "")
+}
+</script>

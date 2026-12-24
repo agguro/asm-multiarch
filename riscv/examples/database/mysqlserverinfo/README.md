@@ -1,0 +1,24 @@
+# mysqlserverinfo on RISC-V 64
+
+Print the server version returned by mysql_get_server_info, for example `MySQL server info: fixture-9`.
+
+Based on `nasm-archive/examples/database/mysqlserverinfo.asm` and
+[the maintained session example](../../../../x86_64/examples/database/mysqlserverinfo/README.md).
+The RV64GC Linux PIE passes all eight mysql_real_connect arguments in
+a0 through a7 under LP64D. A failed operation exits 1 after releasing
+acquired resources. The runtime loader rejects missing or extra arguments
+with status 2 before opening the client.
+
+Use `make` for runtime binding to a target client via glibc. Run
+`make test-all` with cross binutils, target glibc and qemu-riscv64 for
+release and DWARF tests using a private synthetic client. Both runtime
+and direct fixture builds check output, failures and cleanup order in
+a temporary directory. No database or network is needed.
+
+For a system link only, adjust the installed SONAME in
+`make CONFIG=system CLIENT_SONAME=libmysqlclient.so.21 check`.
+The development library was unavailable here. No live session was tested.
+Only inside a disposable isolated fixture with its own ./mysql.sock
+and synthetic asm_fixture account with empty password, the invocation is
+`build/release/runtime/mysqlserverinfo --local`. Query examples also require an
+asm_fixture schema.

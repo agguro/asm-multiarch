@@ -1,0 +1,218 @@
+# ============================================================
+# Arduino GIGA R1 WiFi - GNU as dual-core template (STM32H747)
+# ============================================================
+SHELL := /bin/bash
+.DEFAULT_GOAL := all
+.DELETE_ON_ERROR:
+
+# The system toolchain is sufficient for the bare-metal template.
+# For the existing Arduino libraries: make CROSS=.../arm-none-eabi-
+CROSS ?= arm-none-eabi-
+AS      = $(CROSS)as
+LD      = $(CROSS)ld
+CXX     = $(CROSS)g++
+OBJCOPY = $(CROSS)objcopy
+OBJDUMP = $(CROSS)objdump
+READELF = $(CROSS)readelf
+SIZE    = $(CROSS)size
+NM      = $(CROSS)nm
+
+BUILD := build
+BACKUPS ?= backups
+PORT ?=
+SERIAL ?=
+DFU_UTIL ?= dfu-util
+DFU_TIMEOUT ?= 15
+
+M7_ASFLAGS := -mcpu=cortex-m7 -mthumb -mfpu=fpv5-d16 -mfloat-abi=softfp
+M4_ASFLAGS := -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=softfp
+M7_STARTUP := src/common/startup.s
+M4_STARTUP := src/common/startup.s
+COMMON_SRC := $(filter-out src/common/startup.s,$(wildcard src/common/*.s))
+
+M7_SRC := src/m7.s $(wildcard src/*.m7.s)
+M4_SRC := src/m4.s $(wildcard src/*.m4.s)
+M7_LINKER := linker/m7.ld
+M4_LINKER := linker/m4.ld
+M7_LINK = $(LD)
+M4_LINK = $(LD)
+M7_LDFLAGS := --gc-sections
+M4_LDFLAGS := --gc-sections
+M7_SCRIPT_FLAG = -T $(M7_LINKER)
+M4_SCRIPT_FLAG = -T $(M4_LINKER)
+M7_MAP_FLAG = -Map $(BUILD)/m7.map
+M4_MAP_FLAG = -Map $(BUILD)/m4.map
+M7_LIBS :=
+M4_LIBS :=
+M7_LIB_DEPS :=
+M4_LIB_DEPS :=
+M7_EXTRA_DEPS := linker/sections.ld
+M4_EXTRA_DEPS := linker/sections.ld
+
+# Optional per-lab overrides for a precompiled Arduino/Mbed runtime.
+-include config.mk
+CONFIG := $(wildcard config.mk)
+INCLUDES := $(sort $(wildcard include/*.inc include/*/*.inc))
+
+M7_SOURCES := $(M7_SRC) $(M7_STARTUP) $(COMMON_SRC)
+M4_SOURCES := $(M4_SRC) $(M4_STARTUP) $(COMMON_SRC)
+M7_OBJ := $(patsubst src/%.s,$(BUILD)/%.m7.o,$(M7_SOURCES))
+M4_OBJ := $(patsubst src/%.s,$(BUILD)/%.m4.o,$(M4_SOURCES))
+# Main objects: build/m7.o, build/m4.o (no repeated suffix).
+M7_OBJ := $(subst $(BUILD)/m7.m7.o,$(BUILD)/m7.o,$(M7_OBJ))
+M4_OBJ := $(subst $(BUILD)/m4.m4.o,$(BUILD)/m4.o,$(M4_OBJ))
+# Core-specific modules already have the suffix in the source filename.
+M7_OBJ := $(subst .m7.m7.o,.m7.o,$(M7_OBJ))
+M4_OBJ := $(subst .m4.m4.o,.m4.o,$(M4_OBJ))
+
+M7_ELF := $(BUILD)/m7.elf
+M4_ELF := $(BUILD)/m4.elf
+M7_BIN := $(BUILD)/m7.bin
+M4_BIN := $(BUILD)/m4.bin
+
+# A single Bash DFU process selects and locks the device serial per action.
+DFU = env DFU_UTIL="$(DFU_UTIL)" PORT="$(PORT)" SERIAL="$(SERIAL)" DFU_TIMEOUT="$(DFU_TIMEOUT)" BACKUPS="$(BACKUPS)" bash scripts/dfu.sh
+
+.PHONY: all m7 m4 check check-m7 check-m4 flash flash-m7 flash-m4 \
+        upload upload-m7 upload-m4 download download-m7 download-m4 backup \
+        verify verify-m7 verify-m4 disasm disasm-m7 disasm-m4 info info-m7 info-m4 \
+        symbols devices dfu enter-dfu setup udev clean help
+
+all: m7 m4
+m7: $(M7_BIN)
+m4: $(M4_BIN)
+
+# ------------------------------------------------------------
+# Assemble; common source is assembled separately for each CPU.
+# ------------------------------------------------------------
+$(BUILD)/m7.o: src/m7.s $(INCLUDES) Makefile $(CONFIG)
+	@mkdir -p "$(@D)"
+	"$(AS)" $(M7_ASFLAGS) -o "$@" "$<"
+
+$(BUILD)/m4.o: src/m4.s $(INCLUDES) Makefile $(CONFIG)
+	@mkdir -p "$(@D)"
+	"$(AS)" $(M4_ASFLAGS) -o "$@" "$<"
+
+$(BUILD)/%.m7.o: src/%.m7.s $(INCLUDES) Makefile $(CONFIG)
+	@mkdir -p "$(@D)"
+	"$(AS)" $(M7_ASFLAGS) -o "$@" "$<"
+
+$(BUILD)/%.m4.o: src/%.m4.s $(INCLUDES) Makefile $(CONFIG)
+	@mkdir -p "$(@D)"
+	"$(AS)" $(M4_ASFLAGS) -o "$@" "$<"
+
+$(BUILD)/common/%.m7.o: src/common/%.s $(INCLUDES) Makefile $(CONFIG)
+	@mkdir -p "$(@D)"
+	"$(AS)" $(M7_ASFLAGS) -o "$@" "$<"
+
+$(BUILD)/common/%.m4.o: src/common/%.s $(INCLUDES) Makefile $(CONFIG)
+	@mkdir -p "$(@D)"
+	"$(AS)" $(M4_ASFLAGS) -o "$@" "$<"
+
+# ------------------------------------------------------------
+# Link and produce raw binary.
+# ------------------------------------------------------------
+$(M7_ELF): $(M7_OBJ) $(M7_LINKER) $(M7_EXTRA_DEPS) $(M7_LIB_DEPS) Makefile $(CONFIG)
+	"$(M7_LINK)" $(M7_LDFLAGS) $(M7_SCRIPT_FLAG) $(M7_MAP_FLAG) -o "$@" $(M7_OBJ) $(M7_LIBS)
+
+$(M4_ELF): $(M4_OBJ) $(M4_LINKER) $(M4_EXTRA_DEPS) $(M4_LIB_DEPS) Makefile $(CONFIG)
+	"$(M4_LINK)" $(M4_LDFLAGS) $(M4_SCRIPT_FLAG) $(M4_MAP_FLAG) -o "$@" $(M4_OBJ) $(M4_LIBS)
+
+$(BUILD)/%.bin: $(BUILD)/%.elf
+	"$(OBJCOPY)" -O binary "$<" "$@"
+
+# Check actual linked flash addresses as well as binary size and vectors.
+check: check-m7 check-m4
+check-m7: $(M7_BIN)
+	bash scripts/check-image.sh "$(OBJDUMP)" "$(OBJCOPY)" m7 "$(M7_ELF)" "$(M7_BIN)"
+check-m4: $(M4_BIN)
+	bash scripts/check-image.sh "$(OBJDUMP)" "$(OBJCOPY)" m4 "$(M4_ELF)" "$(M4_BIN)"
+
+# ------------------------------------------------------------
+# Flash / read back. No erase of the bootloader or external flash.
+# ------------------------------------------------------------
+flash: upload
+upload: check
+	$(DFU) write-both "$(M7_BIN)" "$(M4_BIN)"
+flash-m7: upload-m7
+upload-m7: check-m7
+	$(DFU) write-m7 "$(M7_BIN)"
+flash-m4: upload-m4
+upload-m4: check-m4
+	$(DFU) write-m4 "$(M4_BIN)"
+
+download:
+	$(DFU) read-all
+backup: download
+download-m7:
+	$(DFU) read-m7
+download-m4:
+	$(DFU) read-m4
+
+verify: check
+	$(DFU) verify-both "$(M7_BIN)" "$(M4_BIN)"
+verify-m7: check-m7
+	$(DFU) verify-m7 "$(M7_BIN)"
+verify-m4: check-m4
+	$(DFU) verify-m4 "$(M4_BIN)"
+
+# ------------------------------------------------------------
+# Analysis
+# ------------------------------------------------------------
+disasm: disasm-m7 disasm-m4
+disasm-m7: $(M7_ELF)
+	"$(OBJDUMP)" -d -C "$<" > "$(BUILD)/m7.disasm"
+disasm-m4: $(M4_ELF)
+	"$(OBJDUMP)" -d -C "$<" > "$(BUILD)/m4.disasm"
+
+info: info-m7 info-m4
+info-m7: $(M7_ELF)
+	"$(SIZE)" "$<"
+	"$(READELF)" -h -l -A "$<"
+info-m4: $(M4_ELF)
+	"$(SIZE)" "$<"
+	"$(READELF)" -h -l -A "$<"
+
+symbols: $(M7_ELF) $(M4_ELF)
+	"$(NM)" -n -C "$(M7_ELF)" > "$(BUILD)/m7.symbols"
+	"$(NM)" -n -C "$(M4_ELF)" > "$(BUILD)/m4.symbols"
+
+devices:
+	lsusb -d 2341:
+dfu:
+	"$(DFU_UTIL)" -d 2341:0366 -l
+enter-dfu:
+	$(DFU) enter
+
+setup:
+	sudo apt install -y make binutils-arm-none-eabi gcc-arm-none-eabi dfu-util usbutils
+udev:
+	@printf '%s\n' \
+	 'SUBSYSTEM=="usb", ATTR{idVendor}=="2341", ATTR{idProduct}=="0266", MODE="0660", GROUP="dialout"' \
+	 'SUBSYSTEM=="usb", ATTR{idVendor}=="2341", ATTR{idProduct}=="0366", MODE="0660", GROUP="dialout"' \
+	 | sudo tee /etc/udev/rules.d/99-arduino-giga.rules >/dev/null
+	sudo usermod -aG dialout "$$(id -un)"
+	sudo udevadm control --reload-rules
+	sudo udevadm trigger --subsystem-match=usb
+	sudo udevadm settle
+	@echo "Log in again if dialout membership was changed."
+
+clean:
+	rm -rf -- "$(BUILD)"
+help:
+	@printf '%s\n' \
+	 'make               Build M7 and M4' \
+	 'make m7 / m4       Build one CPU' \
+	 'make check         Check ELF addresses, vectors and binaries' \
+	 'make flash         Write M4, then M7; verify, reset manually' \
+	 'make flash-m7      Write M7 only; verify, reset manually' \
+	 'make flash-m4      Write M4 only; stay in DFU, reset manually' \
+	 'make download      Back up internal and external flash' \
+	 'make download-m7 / download-m4   Read one partition' \
+	 'make verify        Read back and compare both firmware images' \
+	 'make disasm        Generate per-core disassembly' \
+	 'make info          Inspect ELF headers, segments and size' \
+	 'make symbols       Generate symbol listings' \
+	 'make devices / dfu / enter-dfu   USB and bootloader tools' \
+	 'make setup / udev  One-time Linux configuration' \
+	 'make clean         Remove build/ only'
